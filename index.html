@@ -188,7 +188,8 @@ a{color:inherit}
 /* Phones: brand and Play Free on the first row, section links on a swipeable second row */
 @media(max-width:760px){
   .nav-bar{flex-wrap:wrap;row-gap:10px;padding:12px 16px}
-  .nav-brand{gap:8px;min-height:28px}
+  .nav-brand{gap:8px;min-height:28px;max-width:calc(100% - 148px);min-width:0}
+  .nav-logo-text{font-size:13.5px;letter-spacing:.12em}
   .nav-brand > :nth-child(3){display:none}
   .nav-links{
     order:3;flex:1 1 100%;flex-wrap:nowrap;gap:14px;overflow-x:auto;
@@ -198,14 +199,14 @@ a{color:inherit}
   .nav-link{flex:none;white-space:nowrap;font-size:10.5px;letter-spacing:.1em}
   .nav-btn{
     position:absolute;top:12px;right:16px;height:28px;
-    display:inline-flex;align-items:center;padding:0 12px;
+    display:inline-flex;align-items:center;padding:0 12px;white-space:nowrap;
   }
 }
-@media(max-width:360px){
-  .nav-brand{gap:6px}
-  .nav-logo-text{font-size:12px;letter-spacing:.1em}
-  .nav-vs-badge{font-size:9px;letter-spacing:.12em;padding:2px 5px}
-  .nav-btn{font-size:9px;padding:0 10px}
+@media(max-width:440px){
+  .nav-brand{gap:6px;max-width:calc(100% - 122px)}
+  .nav-logo-text{font-size:11.5px;letter-spacing:.07em}
+  .nav-vs-badge{font-size:8.5px;letter-spacing:.12em;padding:2px 5px}
+  .nav-btn{font-size:8.5px;letter-spacing:.08em;padding:0 9px}
 }
 
 .band{
@@ -629,7 +630,7 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 .signup-input-wrap input[type=email]:focus-visible{
   outline:2px solid var(--spec-cyan);outline-offset:2px;border-color:var(--spec-cyan);
 }
-.signup-input-wrap input[aria-invalid="true"],.rsvp-fields input[aria-invalid="true"]{
+.signup-input-wrap input[aria-invalid="true"],.rsvp-fields input[aria-invalid="true"],.rsvp-fields input:user-invalid{
   border-color:#FF6B7A;box-shadow:0 0 0 2px rgba(255,42,66,.25);
 }
 .btn-signup{
@@ -641,14 +642,17 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 .btn-signup:hover{background:#fff;transform:translateY(-1px);box-shadow:0 4px 16px rgba(255,255,255,.2)}
 .btn-signup:disabled{opacity:.6;cursor:not-allowed;transform:none}
 .signup-feedback{
-  display:none;margin-top:16px;padding:12px 18px;border-radius:8px;
-  font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;
+  display:none;margin-top:14px;padding:12px 18px;border-radius:8px;
+  font-family:var(--mono);font-size:12.5px;letter-spacing:.04em;line-height:1.55;
 }
 .signup-feedback--success{
   color:#7FE3B0;background:rgba(127,227,176,.1);border:1px solid rgba(127,227,176,.35);
 }
 .signup-feedback--error{
   color:#FF6B7A;background:rgba(255,42,66,.1);border:1px solid rgba(255,42,66,.35);
+}
+.signup-feedback--error a{
+  color:#fff;text-decoration:underline;text-underline-offset:2px;font-weight:700;
 }
 .signup-subnote{
   display:block;margin-top:12px;font-family:var(--mono);font-size:10.5px;
@@ -794,9 +798,18 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
   .championship-links-bar{padding:18px 20px}
   .champ-rsvp-actions .champ-link,.champ-bar-actions .champ-link{width:100%}
 }
-.rsvp-roles{border:0;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.rsvp-roles{
+  border:1px solid transparent;border-radius:10px;margin:0 0 14px;padding:0;
+  display:flex;flex-wrap:wrap;gap:10px;transition:border-color .18s ease,background .18s ease,padding .18s ease;
+}
+.rsvp-roles.is-invalid{
+  border-color:#FF6B7A;background:rgba(255,42,66,.08);padding:10px 12px;
+  box-shadow:0 0 0 2px rgba(255,42,66,.2);
+}
+.rsvp-roles:focus{outline:none}
+.rsvp-roles:focus-visible{outline:2px solid var(--spec-cyan);outline-offset:3px}
 .rsvp-roles legend{
-  padding:0;margin-bottom:8px;font-family:var(--mono);font-size:10px;letter-spacing:.16em;
+  padding:0 6px;margin-left:-6px;margin-bottom:8px;font-family:var(--mono);font-size:10px;letter-spacing:.16em;
   text-transform:uppercase;color:var(--d-mute);
 }
 .rsvp-chip{position:relative;cursor:pointer}
@@ -812,15 +825,27 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 .rsvp-chip input:checked + span{border-color:var(--spec-yellow);background:rgba(255,208,0,.12);color:var(--spec-yellow)}
 .rsvp-chip input:checked + span::before{background:var(--spec-yellow);border-color:var(--spec-yellow)}
 .rsvp-chip input:focus-visible + span{box-shadow:0 0 0 3px rgba(0,229,255,.3)}
-.rsvp-fields{display:flex;flex-wrap:wrap;gap:10px}
+.rsvp-fields{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.rsvp-field{flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.rsvp-field[hidden]{display:none}
+.rsvp-field-label{
+  font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--d-sub);display:block;
+}
 .rsvp-fields input{
-  flex:1 1 200px;min-width:0;min-height:48px;border-radius:8px;padding:12px 16px;
+  width:100%;min-width:0;min-height:48px;border-radius:8px;padding:12px 16px;
   font-family:var(--mono);font-size:max(1rem,1em);
   background:rgba(5,5,9,.85);border:1px solid rgba(255,255,255,.24);color:#F5F5F7;
   transition:border-color .18s ease,box-shadow .18s ease;
 }
 .rsvp-fields input:focus-visible{outline:2px solid var(--spec-cyan);outline-offset:2px;border-color:var(--spec-cyan)}
 .rsvp-fields input[hidden]{display:none}
+.rsvp-actions-row{margin-top:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media (max-width:640px){
+  .rsvp-fields{flex-direction:column;align-items:stretch}
+  .rsvp-field{flex:1 1 auto;width:100%}
+  .rsvp-actions-row .btn-signup{width:100%}
+}
 @media (pointer:coarse){
   .signup-input-wrap input[type=email],.rsvp-fields input,.btn-signup,.btn{min-height:52px}
   .rsvp-chip span{min-height:44px}
@@ -829,7 +854,7 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
   .rsvp-chip span{min-height:44px}
 }
 .rsvp-note{margin:12px 0 0;font-family:var(--mono);font-size:10.5px;line-height:1.6;letter-spacing:.08em;text-transform:uppercase;color:var(--d-mute)}
-.champ-rsvp-form.is-success .rsvp-roles,.champ-rsvp-form.is-success .rsvp-fields,.champ-rsvp-form.is-success .rsvp-note{display:none}
+.champ-rsvp-form.is-success .rsvp-roles,.champ-rsvp-form.is-success .rsvp-fields,.champ-rsvp-form.is-success .rsvp-actions-row,.champ-rsvp-form.is-success .rsvp-note,.champ-rsvp-form.is-success .signup-feedback--error{display:none}
 .champ-rsvp-form.is-success .signup-feedback--success{display:block}
 .champ-rsvp-form.is-error .signup-feedback--error{display:block}
 
@@ -981,7 +1006,8 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     <strong class="eb-narrow">Valleyball Championship</strong>
     <span>Sun, Dec 27</span>
     <span class="eb-wide">1 to 7 PM</span>
-    <span>Eugene, OR</span>
+    <span>Claim 52 Brewing</span>
+    <span class="eb-wide">Eugene, OR</span>
     <span class="eb-count" data-champ-countdown="short"></span>
   </span>
   <span class="event-banner-cta">RSVP →</span>
@@ -1065,12 +1091,12 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
                 Sunday · Dec 27, 2026
               </span>
               <span style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--d-mute);text-transform:uppercase">
-                Eugene, Oregon · 1:00 to 7:00 PM PST
+                Claim 52 Brewing · 232 Lincoln St, Eugene · 1:00 to 7:00 PM PST
               </span>
             </div>
             <h2 class="championship-title">The Inaugural Valleyball Championship</h2>
             <p class="championship-desc">
-              <strong data-champ-countdown></strong> The first official Valleyball Championship comes to Eugene, Oregon on <strong>Sunday, December 27, 2026, from 1 to 7 PM</strong>. Both 1v1 and 2v2 duos competitions (up to 16 entries each, with final bracket structure scaled to day-of turnout) on the tuned Valleyball Versus v0.4.3 competition build. Five-minute timed matches, sudden-death Golden Goal overtime, Standard assist, and the 1.0m Medium Ball (Big Ball optional for casual and 2v2 rounds). USB gamepads and arcade fight-sticks supported, with loaner controllers on site. Come to play, come to watch for free, or catch the live stream. Venue announced soon.
+              <strong data-champ-countdown></strong> Hosted at <strong>Claim 52 Brewing</strong> (<code>232 Lincoln St, Eugene, OR 97401</code>) in the <strong>upstairs mezzanine with 3 TVs</strong> on <strong>Sunday, December 27, 2026, from 1 to 7 PM</strong> (doors and warm-ups open at 12:30 PM PST). Features 2 local PC match stations plus 1 free-play showcase display for 1v1 and 2v2 duos competitions (up to 16 entries each, solo 2v2 signups welcome) on the tuned Valleyball Versus v0.4.3 build: 5-minute matches, sudden-death Golden Goal overtime, Standard assist, and 1.0m Medium Ball. USB gamepads, arcade fight-sticks, and loaner controllers are ready on site. Full Claim 52 food and craft drink menu available, with live music starting at 2:00 PM. Competitor entry is <strong>$10 suggested</strong> (payable at check-in on site); <strong>spectator admission is free</strong>, or watch live online.
             </p>
           </div>
 
@@ -1078,7 +1104,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             <div class="champ-stat">
               <span class="champ-stat-label">Competitions</span>
               <span class="champ-stat-val">1v1 + 2v2 Duos</span>
-              <span class="champ-stat-sub">Up to 16 Entries Each</span>
+              <span class="champ-stat-sub">Suggested $10 · Up to 16 Each</span>
             </div>
             <div class="champ-stat">
               <span class="champ-stat-label">Match Rules</span>
@@ -1087,8 +1113,8 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             </div>
             <div class="champ-stat">
               <span class="champ-stat-label">Where</span>
-              <span class="champ-stat-val">Eugene, Oregon</span>
-              <span class="champ-stat-sub">Venue Announced Soon</span>
+              <span class="champ-stat-val">Claim 52 Brewing</span>
+              <span class="champ-stat-sub">232 Lincoln St, Eugene · Mezzanine</span>
             </div>
             <div class="champ-stat">
               <span class="champ-stat-label">Live Stream</span>
@@ -1103,15 +1129,15 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
           <div class="champ-rsvp-intro">
             <span class="champ-stat-label">Registration &amp; Free RSVP</span>
             <h3 id="rsvp-heading">Coming to play or watch?</h3>
-            <p>Entering the Dec 27 1v1 or 2v2 brackets? Register on start.gg to lock your bracket spot, and use the free RSVP form for Monday playtests, spectator headcount, and Eugene venue updates.</p>
+            <p>Entering the Dec 27 1v1 or 2v2 brackets? Register on start.gg ($10 suggested competitor entry payable on site at check-in; select Pay at Venue with no card required online), and use the free RSVP form for spectators and Monday playtests.</p>
             <div class="champ-rsvp-actions">
-              <a class="champ-link champ-link-primary" href="https://www.start.gg/tournament/the-inaugural-valleyball-championship" target="_blank" rel="noopener noreferrer" data-cta="startgg_register" data-cta-loc="championship_rsvp">
+              <a class="champ-link champ-link-primary" href="https://www.start.gg/tournament/the-inaugural-valleyball-championship/register" target="_blank" rel="noopener noreferrer" data-cta="startgg_register" data-cta-loc="championship_rsvp">
                 Register on start.gg <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in new tab)</span>
               </a>
             </div>
           </div>
           <form class="champ-rsvp-form" id="rsvp-form" aria-labelledby="rsvp-heading" novalidate>
-            <fieldset class="rsvp-roles" aria-describedby="rsvp-error">
+            <fieldset class="rsvp-roles" tabindex="-1" aria-describedby="rsvp-error">
               <legend>I'm coming to</legend>
               <label class="rsvp-chip"><input type="checkbox" name="role" value="Coming to a Monday playtest"><span>Monday playtests</span></label>
               <label class="rsvp-chip"><input type="checkbox" name="role" value="Playing in the 1v1 bracket"><span>Play 1v1</span></label>
@@ -1119,17 +1145,25 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
               <label class="rsvp-chip"><input type="checkbox" name="role" value="Watching"><span>Watch Dec 27</span></label>
             </fieldset>
             <div class="rsvp-fields">
-              <label for="rsvp-email" class="visually-hidden">Email address</label>
-              <input id="rsvp-email" type="email" name="rsvp-email" placeholder="you@example.com" required autocomplete="email" inputmode="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-describedby="rsvp-error">
-              <label for="rsvp-tag" class="visually-hidden">Name or gamer tag (optional)</label>
-              <input id="rsvp-tag" type="text" name="rsvp-tag" placeholder="Name or tag (optional)" autocomplete="nickname" enterkeyhint="send">
-              <label for="rsvp-partner" class="visually-hidden">2v2 partner name or tag (optional)</label>
-              <input id="rsvp-partner" type="text" name="rsvp-partner" placeholder="2v2 partner (optional)" enterkeyhint="send" hidden>
+              <div class="rsvp-field">
+                <label for="rsvp-email" class="rsvp-field-label">Email *</label>
+                <input id="rsvp-email" type="email" name="rsvp-email" placeholder="you@example.com" required autocomplete="email" inputmode="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" aria-describedby="rsvp-error">
+              </div>
+              <div class="rsvp-field">
+                <label for="rsvp-tag" class="rsvp-field-label">Name or gamer tag (optional)</label>
+                <input id="rsvp-tag" type="text" name="rsvp-tag" placeholder="Name or tag" autocomplete="nickname" enterkeyhint="next">
+              </div>
+              <div class="rsvp-field" id="rsvp-partner-field" hidden>
+                <label for="rsvp-partner" class="rsvp-field-label">2v2 partner (optional)</label>
+                <input id="rsvp-partner" type="text" name="rsvp-partner" placeholder="Partner name or tag" enterkeyhint="done">
+              </div>
+            </div>
+            <div class="signup-feedback signup-feedback--error" id="rsvp-error" role="alert">Enter a valid email address and pick at least one option above.</div>
+            <div class="rsvp-actions-row">
               <button type="submit" class="btn-signup">RSVP Free</button>
             </div>
-            <div class="signup-feedback signup-feedback--success" role="status">You're on the list. We'll email Eugene venue and bracket details before Dec 27.</div>
-            <div class="signup-feedback signup-feedback--error" id="rsvp-error" role="alert">Add a valid email and pick at least one option above.</div>
-            <p class="rsvp-note">Eugene venue and venue-specific age policy for Dec 27 announced soon (Monday playtests at The Wetlands are 21+). <a href="/privacy/">Privacy</a></p>
+            <div class="signup-feedback signup-feedback--success" role="status">You're on the list. Claim 52 Brewing (232 Lincoln St, Eugene, upstairs mezzanine) doors open at 12:30 PM PST on Sun, Dec 27.</div>
+            <p class="rsvp-note">Upstairs mezzanine at Claim 52 Brewing (232 Lincoln St, Eugene; Monday playtests at The Wetlands are 21+). <a href="https://docs.google.com/forms/d/e/1FAIpQLSeI0lpm6mKgoU4tcKOp4piAQjMT7dfA45ASzIBizbM5y297zQ/viewform" target="_blank" rel="noopener noreferrer">Open direct RSVP form ↗</a> · <a href="/privacy/">Privacy</a></p>
           </form>
         </div>
 
@@ -1850,22 +1884,42 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
 
   // "Valleyball Championship RSVP" Google Form
   const RSVP_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSeI0lpm6mKgoU4tcKOp4piAQjMT7dfA45ASzIBizbM5y297zQ/formResponse';
+  const DIRECT_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSeI0lpm6mKgoU4tcKOp4piAQjMT7dfA45ASzIBizbM5y297zQ/viewform';
   const FIELDS = {
     email: 'entry.708295810',
     role: 'entry.1600040140',     // checkboxes: Watching / Playing in the 1v1 bracket / Playing in the 2v2 duos bracket / Coming to a Monday playtest
+    roleSentinel: 'entry.1600040140_sentinel',
     tag: 'entry.1707592933',
     partner: 'entry.1028383612'
   };
 
+  const rolesFieldset = form.querySelector('.rsvp-roles');
   const emailInput = form.querySelector('input[name="rsvp-email"]');
   const tagInput = form.querySelector('input[name="rsvp-tag"]');
+  const partnerField = document.getElementById('rsvp-partner-field');
   const partnerInput = form.querySelector('input[name="rsvp-partner"]');
   const roleBoxes = form.querySelectorAll('input[name="role"]');
   const duoBox = form.querySelector('input[name="role"][value="Playing in the 2v2 duos bracket"]');
+  const errorEl = document.getElementById('rsvp-error');
   const btn = form.querySelector('button[type="submit"]');
   const originalText = btn.textContent;
   let rsvpStarted = false;
   let isSubmitting = false;
+
+  function clearErrors() {
+    form.classList.remove('is-error');
+    if (rolesFieldset) rolesFieldset.classList.remove('is-invalid');
+    emailInput.removeAttribute('aria-invalid');
+  }
+
+  function setErrorText(message) {
+    if (errorEl) errorEl.textContent = message;
+  }
+
+  function setNetworkError() {
+    if (!errorEl) return;
+    errorEl.innerHTML = 'Connection blocked by browser or ad blocker. Use our <a href="' + DIRECT_FORM_URL + '" target="_blank" rel="noopener noreferrer">Direct Google Form ↗</a> or email <a href="mailto:contact@valleyball.org">contact@valleyball.org</a>.';
+  }
 
   function trackRsvpStart(firstField) {
     if (rsvpStarted) return;
@@ -1878,8 +1932,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   emailInput.addEventListener('focus', function() { trackRsvpStart('email'); });
   emailInput.addEventListener('input', function() {
     trackRsvpStart('email');
-    form.classList.remove('is-error');
-    emailInput.removeAttribute('aria-invalid');
+    clearErrors();
   });
 
   if (tagInput) {
@@ -1889,28 +1942,42 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   roleBoxes.forEach(function(box) {
     box.addEventListener('change', function() {
       trackRsvpStart('role');
-      form.classList.remove('is-error');
-      emailInput.removeAttribute('aria-invalid');
+      clearErrors();
     });
   });
 
   duoBox.addEventListener('change', function() {
-    partnerInput.hidden = !duoBox.checked;
+    if (partnerField) partnerField.hidden = !duoBox.checked;
+    else partnerInput.hidden = !duoBox.checked;
   });
 
   form.addEventListener('submit', async function(e) {
     e.preventDefault();
     if (isSubmitting || form.classList.contains('is-success')) return;
-    form.classList.remove('is-error');
-    emailInput.removeAttribute('aria-invalid');
+    clearErrors();
     const email = (emailInput.value || '').trim();
     const roles = Array.from(form.querySelectorAll('input[name="role"]:checked')).map(function(i) { return i.value; });
     const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
     if (!emailValid || !roles.length) {
       form.classList.add('is-error');
-      if (!emailValid) emailInput.setAttribute('aria-invalid', 'true');
-      (!emailValid ? emailInput : form.querySelector('input[name="role"]')).focus();
+      if (!emailValid && !roles.length) {
+        if (rolesFieldset) rolesFieldset.classList.add('is-invalid');
+        emailInput.setAttribute('aria-invalid', 'true');
+        setErrorText('Enter a valid email address and pick at least one option above.');
+        emailInput.focus();
+      } else if (!emailValid) {
+        emailInput.setAttribute('aria-invalid', 'true');
+        setErrorText('Enter a valid email address (for example, name@email.com).');
+        emailInput.focus();
+      } else {
+        if (rolesFieldset) {
+          rolesFieldset.classList.add('is-invalid');
+          rolesFieldset.focus();
+        }
+        setErrorText('Pick at least one option above (Monday playtests, 1v1, 2v2, or Watch Dec 27).');
+      }
+      if (errorEl) errorEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
       if (typeof window.vbTrack === 'function') {
         const reason = (!emailValid && !roles.length) ? 'both' : (!emailValid ? 'invalid_email' : 'no_role');
         window.vbTrack('rsvp_form_error', { error_reason: reason });
@@ -1925,6 +1992,9 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     const body = new URLSearchParams();
     body.append(FIELDS.email, email);
     roles.forEach(function(r) { body.append(FIELDS.role, r); });
+    body.append(FIELDS.roleSentinel, '');
+    body.append('fvv', '1');
+    body.append('pageHistory', '0');
     const tag = (tagInput.value || '').trim();
     const partner = (partnerInput.value || '').trim();
     if (tag) body.append(FIELDS.tag, tag);
@@ -1965,7 +2035,9 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     } catch (err) {
       btn.disabled = false;
       btn.textContent = originalText;
+      setNetworkError();
       form.classList.add('is-error');
+      if (errorEl) errorEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
       if (typeof window.vbTrack === 'function') {
         window.vbTrack('rsvp_form_error', { error_reason: 'network' });
       }
