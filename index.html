@@ -397,6 +397,7 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 
 /* Swatch Palette Row */
 .swatch-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.swatch{width:22px;height:22px;border-radius:5px;border:1px solid rgba(255,255,255,.18);flex-shrink:0}
 /* ============================== ROSTER & ATHLETES ============================== */
 .roster-wall-card{
   border:1px solid var(--d-edge2);border-radius:16px;overflow:hidden;background:var(--d-raise);
@@ -1234,10 +1235,10 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <!-- ==================== PLAYABLE ROSTER & VALLEYBALL LOCKER ==================== -->
   <section class="band" id="roster">
     <div class="wrap">
-      <p class="eyebrow eyebrow--yellow">Playable Athletes // The 10 Rainbow Colorways</p>
+      <p class="eyebrow eyebrow--yellow">Playable Athletes // The 10 Colorways</p>
       <h2>10 Athletes. 10 Accents. Identical Physics.</h2>
       <p class="lede">
-        In Valleyball Versus, raw player skill is the only divider. Every athlete shares identical weight, bounce, hitboxes, and recovery speed. Zero stat tiers or pay-to-win perks: your timing, angle reads, and slope momentum decide the rally.
+        In Valleyball Versus, timing and court positioning decide every rally. All 10 kits share identical weight, sprint speed, jump height, and hitboxes, with zero stat tiers or pay-to-win perks.
       </p>
 
       <!-- Rainbow Lineup Banner -->
@@ -1303,14 +1304,14 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         <div class="athlete-detail" id="athlete-card" style="--active-color:#F8FAFC">
           <div class="athlete-detail-visual">
             <div class="athlete-color-glow" id="athlete-glow"></div>
-            <img id="athlete-img" src="img/roster/white_action.png" alt="John Valleyball - Action Pose in Game Engine" loading="lazy">
+            <img id="athlete-img" src="img/roster/white_action.png" alt="John Valleyball Action Pose in Game Engine" loading="lazy">
           </div>
           <div class="athlete-detail-info">
             <div class="athlete-tagline" id="athlete-tagline">
               <span>01 // White Accent Kit</span>
             </div>
             <h3 class="athlete-title-main" id="athlete-name">John Valleyball</h3>
-            <div class="athlete-role-badge" id="athlete-role">The Manager // Founding Captain</div>
+            <div class="athlete-role-badge" id="athlete-role">#1 VALLEYBALL // Home Dark Kit (#383B42)</div>
 
             <div class="athlete-metrics-row">
               <div class="metric-box">
@@ -1322,23 +1323,23 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
                 <span class="metric-val">100% Uniform Regulation</span>
               </div>
               <div class="metric-box">
-                <span class="metric-label">Heritage Lineage</span>
-                <span class="metric-val" id="athlete-lineage">Cascadia Tradition</span>
+                <span class="metric-label">Default Silhouette</span>
+                <span class="metric-val" id="athlete-lineage">Classic Silhouette</span>
               </div>
             </div>
 
             <div class="athlete-tech-block">
-              <span class="tech-label" id="athlete-tech-title">Signature Technique // The Baseline Reset</span>
-              <p class="tech-desc" id="athlete-tech-desc">High-trajectory scoop lunge that absorbs aggressive downhill momentum and restores defensive shape.</p>
+              <span class="tech-label" id="athlete-tech-title">Signature Headwear // Manager Classic Cap</span>
+              <p class="tech-desc" id="athlete-tech-desc">Six-panel white cap with curved bill, league globe mark, and dark trim. Purely visual with zero hitbox change.</p>
             </div>
 
             <blockquote class="athlete-quote-box" id="athlete-quote">
-              "Run the incline, trust the bounce."
+              Classic pickup captain look built for sharp contrast against the dark home jersey.
             </blockquote>
 
             <div class="athlete-cta-actions">
               <a class="btn-athlete-lore" id="athlete-lore-link" href="https://valleyball.org/athletes.html#athlete-white" target="_blank" rel="noopener" data-cta="athlete_lore" data-cta-loc="roster">
-                View 3D Collector Card & Lore on valleyball.org ↗
+                View All 10 Athlete Kits on valleyball.org ↗
               </a>
             </div>
           </div>
@@ -1350,60 +1351,60 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         <p class="eyebrow eyebrow--cyan">Live in v0.4.3 // The Valleyball Locker</p>
         <h2>Modular Headwear. Zero Collision Impact.</h2>
         <p class="lede" style="max-width:62ch">
-          Playable right now in <strong>Valleyball Versus v0.4.3</strong>: personalize your athlete in the lobby with 10 heritage-inspired headwear pieces. Every hat is purely cosmetic with zero impact on ball collisions, keeping every tournament match 100% fair.
+          Customize your athlete in the lobby with 10 signature headwear pieces. Every hat is purely visual with zero impact on ball collisions or reach, keeping every match 100% fair.
         </p>
 
         <!-- Modular Headwear Highlightable Card Stack -->
         <div class="headgear-showcase">
           <div class="headgear-grid">
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/white_headgear.png" alt="Captain's Peak Visor" loading="lazy">
-              <div class="headgear-name">Captain's Peak Visor</div>
+              <img class="headgear-card-img" src="img/roster/white_headgear.png" alt="Manager Classic Cap" loading="lazy">
+              <div class="headgear-name">Manager Classic Cap</div>
               <div class="headgear-tag">White // John</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/black_headgear.png" alt="Umpire Sensor Cowl" loading="lazy">
-              <div class="headgear-name">Sensor Cowl</div>
+              <img class="headgear-card-img" src="img/roster/black_headgear.png" alt="Sensor VISOR" loading="lazy">
+              <div class="headgear-name">Sensor VISOR</div>
               <div class="headgear-tag">Black // Umpire Bot</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/blue_headgear.png" alt="Wicket Keep Grill" loading="lazy">
-              <div class="headgear-name">Wicket Keep Grill</div>
+              <img class="headgear-card-img" src="img/roster/blue_headgear.png" alt="Wicketkeeper Helmet" loading="lazy">
+              <div class="headgear-name">Wicketkeeper Helmet</div>
               <div class="headgear-tag">Blue // Bhavin</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/red_headgear.png" alt="Arena Combat Ram Horns" loading="lazy">
-              <div class="headgear-name">Combat Horns</div>
+              <img class="headgear-card-img" src="img/roster/red_headgear.png" alt="Gridiron Horns" loading="lazy">
+              <div class="headgear-name">Gridiron Horns</div>
               <div class="headgear-tag">Red // Malik</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/green_headgear.png" alt="Terracing Chullo Cap" loading="lazy">
-              <div class="headgear-name">Terracing Chullo</div>
+              <img class="headgear-card-img" src="img/roster/green_headgear.png" alt="Terrace Montera" loading="lazy">
+              <div class="headgear-name">Terrace Montera</div>
               <div class="headgear-tag">Green // Tupac</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/purple_headgear.png" alt="Artiste Wool Beret" loading="lazy">
-              <div class="headgear-name">Artiste Beret</div>
+              <img class="headgear-card-img" src="img/roster/purple_headgear.png" alt="Silk Road Diadem" loading="lazy">
+              <div class="headgear-name">Silk Road Diadem</div>
               <div class="headgear-tag">Purple // Parisa</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/teal_headgear.png" alt="Wayfinder Crest & Toki" loading="lazy">
-              <div class="headgear-name">Wayfinder Crest</div>
+              <img class="headgear-card-img" src="img/roster/teal_headgear.png" alt="Wayfinder Cord" loading="lazy">
+              <div class="headgear-name">Wayfinder Cord</div>
               <div class="headgear-tag">Teal // Kahu</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/yellow_headgear.png" alt="Calavera Floral Crown" loading="lazy">
-              <div class="headgear-name">Calavera Crown</div>
+              <img class="headgear-card-img" src="img/roster/yellow_headgear.png" alt="Stadium Headset" loading="lazy">
+              <div class="headgear-name">Stadium Headset</div>
               <div class="headgear-tag">Yellow // Catarina</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/orange_headgear.png" alt="Roman Courier Cap" loading="lazy">
-              <div class="headgear-name">Courier Cap</div>
+              <img class="headgear-card-img" src="img/roster/orange_headgear.png" alt="Winged Courier Cap" loading="lazy">
+              <div class="headgear-name">Winged Courier Cap</div>
               <div class="headgear-tag">Orange // Vinny</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/pink_headgear.png" alt="Ouendan Superfan Hachimaki" loading="lazy">
-              <div class="headgear-name">Ouendan Hachimaki</div>
+              <img class="headgear-card-img" src="img/roster/pink_headgear.png" alt="Bleacher Hachimaki" loading="lazy">
+              <div class="headgear-name">Bleacher Hachimaki</div>
               <div class="headgear-tag">Pink // Kimi</div>
             </div>
           </div>
@@ -1414,7 +1415,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
           <div class="commitment-card" style="border-left:3px solid var(--spec-cyan)">
             <span style="font-family:var(--mono);font-size:10px;color:var(--spec-cyan);letter-spacing:.2em;text-transform:uppercase">01 // Purely Cosmetic</span>
             <div class="commitment-title">Zero Hitbox Change</div>
-            <p class="commitment-desc">Headwear is purely visual. Equipping a visor, crown, or horns never changes your reach, bounce, or collision shape.</p>
+            <p class="commitment-desc">Headwear is purely visual. Equipping a visor, helmet, or cap never changes your reach, bounce, or collision shape.</p>
           </div>
           <div class="commitment-card" style="border-left:3px solid var(--spec-yellow)">
             <span style="font-family:var(--mono);font-size:10px;color:var(--spec-yellow);letter-spacing:.2em;text-transform:uppercase">02 // Fair Competition</span>
@@ -1422,9 +1423,9 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             <p class="commitment-desc">Every kit and headwear option plays identically on court, so you pick what looks best without giving up an edge.</p>
           </div>
           <div class="commitment-card" style="border-left:3px solid var(--spec-magenta)">
-            <span style="font-family:var(--mono);font-size:10px;color:var(--spec-magenta);letter-spacing:.2em;text-transform:uppercase">03 // Distinct Personalities</span>
-            <div class="commitment-title">Living Traditions &amp; Flair</div>
-            <p class="commitment-desc">Each piece of headwear reflects an athlete's heritage and clubhouse spirit: Mesoamerican floral crowns, Andean chullos, West African arena horns, and Ouendan rally headbands.</p>
+            <span style="font-family:var(--mono);font-size:10px;color:var(--spec-magenta);letter-spacing:.2em;text-transform:uppercase">03 // Visual Variety</span>
+            <div class="commitment-title">10 Distinct Kits</div>
+            <p class="commitment-desc">Mix any of the 10 colorways and signature headwear pieces with Home Dark or Away Light uniforms across all three athlete builds.</p>
           </div>
         </div>
 
@@ -1439,12 +1440,11 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
       <div class="signup-card">
         <div class="signup-content">
           <p class="eyebrow eyebrow--cyan" style="justify-content:center">The Valleyball Dispatch // Updates &amp; Tournaments</p>
-          <h2 id="dispatch-heading">Be Ready When The Incline Calls</h2>
+          <h2 id="dispatch-heading">Get Playtest &amp; Tournament Updates</h2>
           <p>
-            Get tournament broadcast alerts, major build releases, and playtest dates in your inbox. Zero spam, unsubscribe anytime.
+            Get tournament stream alerts, new build drops, and playtest dates in your inbox. No spam, unsubscribe anytime.
           </p>
         </div>
-        <!-- NOTE: Verify Google Form ownership for this Dispatch endpoint in Jac's account before promoting heavily. -->
         <form class="signup-form" id="signup-dispatch" aria-labelledby="dispatch-heading" novalidate>
           <div class="signup-input-wrap">
             <label for="signup-email" class="visually-hidden">Email address</label>
@@ -1487,18 +1487,18 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             <div class="custom-item-title">
               <span style="color:var(--spec-yellow)">02 //</span> 10 Team Colorways
             </div>
-            <p class="custom-item-desc">Equip regulation athletic accents:</p>
+            <p class="custom-item-desc">Pick from 10 athlete accent colors (Red, Blue, Yellow, Green, Purple, Orange, Teal, Pink, White, Black):</p>
             <div class="swatch-row">
-              <div class="swatch" style="background:#FF2A42" title="Crimson"></div>
-              <div class="swatch" style="background:#1F65FF" title="Azure"></div>
-              <div class="swatch" style="background:#FFD000" title="Gold"></div>
-              <div class="swatch" style="background:#10E56A" title="Emerald"></div>
-              <div class="swatch" style="background:#6B11FF" title="Violet"></div>
-              <div class="swatch" style="background:#FF6B00" title="Orange"></div>
-              <div class="swatch" style="background:#00E5FF" title="Cyan"></div>
-              <div class="swatch" style="background:#E000B8" title="Magenta"></div>
-              <div class="swatch" style="background:#FFFFFF" title="White"></div>
-              <div class="swatch" style="background:#22252A" title="Obsidian"></div>
+              <div class="swatch" style="background:#D90429" title="Red"></div>
+              <div class="swatch" style="background:#1D4ED8" title="Blue"></div>
+              <div class="swatch" style="background:#FFD60A" title="Yellow"></div>
+              <div class="swatch" style="background:#15803D" title="Green"></div>
+              <div class="swatch" style="background:#8B5CF6" title="Purple"></div>
+              <div class="swatch" style="background:#EA580C" title="Orange"></div>
+              <div class="swatch" style="background:#06B6D4" title="Teal"></div>
+              <div class="swatch" style="background:#EC4899" title="Pink"></div>
+              <div class="swatch" style="background:#F8FAFC" title="White"></div>
+              <div class="swatch" style="background:#0F172A;border-color:rgba(255,255,255,.35)" title="Black"></div>
             </div>
           </div>
 
@@ -1620,7 +1620,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             data-src="img/video_cam_broadcast.mp4"
             data-poster="img/06_2v2_broadcast_big_ball_rally.png"
             data-title="CH 02 // STADIUM BROADCAST"
-            data-desc="Elevation 28.4M · Full Coliseum Kinetic Spatial Tracking"
+            data-desc="Elevation 28.4M · Full Court Broadcast Tracking"
           >
             <div class="switcher-header">
               <span class="switcher-tally"><span class="switcher-led"></span> CH 02</span>
@@ -2057,120 +2057,120 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
       color: '#F8FAFC',
       tag: '01 // White Accent Kit',
       name: 'John Valleyball',
-      role: 'The Manager // Founding Captain',
-      lineage: 'Cascadia Tradition',
+      role: '#1 VALLEYBALL // Home Dark Kit (#383B42)',
+      lineage: 'Classic Silhouette',
       img: 'img/roster/white_action.png',
-      techTitle: 'Signature Technique // The Baseline Reset',
-      techDesc: 'High-trajectory scoop lunge that absorbs aggressive downhill momentum and restores defensive shape.',
-      quote: '"Run the incline, trust the bounce."',
+      techTitle: 'Signature Headwear // Manager Classic Cap',
+      techDesc: 'Six-panel white cap with curved bill, league globe mark, and dark trim. Purely visual with zero hitbox change.',
+      quote: 'Classic pickup captain look built for sharp contrast against the dark home jersey.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-white'
     },
     black: {
       color: '#94A3B8',
       tag: '02 // Black Accent Kit',
       name: 'Umpire Bot',
-      role: 'The Officiant // Autonomous Match Arbiter',
-      lineage: 'Silicon Core Lattice',
+      role: '#0 UMPIRE // Away Light Kit (#FFFFFF)',
+      lineage: 'Classic Silhouette',
       img: 'img/roster/black_action.png',
-      techTitle: 'Signature Technique // Zero-Tolerance Deflection',
-      techDesc: 'Microsecond collision calculation executed via flat-angle header off steep perimeter banks.',
-      quote: '"Zero whistles. Play through contact."',
+      techTitle: 'Signature Headwear // Sensor VISOR',
+      techDesc: 'Slim matte-black eye band with a glowing cool-white scanner slit and brow mark. Purely visual with zero hitbox change.',
+      quote: 'Monochrome officiating kit with zero whistles, suited up for full-contact court play.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-black'
     },
     blue: {
       color: '#1D4ED8',
       tag: '03 // Blue Accent Kit',
-      name: 'Bhavin "The Anchor" Bhasin',
-      role: 'The Keeper // Simulation Architect',
-      lineage: 'South Asian Wicket Sim',
+      name: 'Bhavin Bhasin',
+      role: '#3 BHASIN // Away Light Kit (#FFFFFF)',
+      lineage: 'Masculine Silhouette',
       img: 'img/roster/blue_action.png',
-      techTitle: 'Signature Technique // The Wicket Parry',
-      techDesc: 'Rapid horizontal wrist redirect that preserves low-ground baseline defense under heavy fire.',
-      quote: '"You don\'t fight the slope, you anchor it."',
+      techTitle: 'Signature Headwear // Wicketkeeper Helmet',
+      techDesc: 'Royal-blue cricket helmet tilted back off the brow with ear marks and chin grille. Purely visual with zero hitbox change.',
+      quote: 'Inspired by cricket wicketkeeping, pairing bold cobalt trim with the white away uniform.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-blue'
     },
     red: {
       color: '#D90429',
       tag: '04 // Red Accent Kit',
-      name: 'Malik "Striker" Modou',
-      role: 'The Striker // Offensive Spearhead',
-      lineage: 'West African Arena Combat',
+      name: 'Malik Modou',
+      role: '#10 MODOU // Home Dark Kit (#383B42)',
+      lineage: 'Masculine Silhouette',
       img: 'img/roster/red_action.png',
-      techTitle: 'Signature Technique // Apex Hammer Spike',
-      techDesc: 'Explosive vertical bound off elevated goal decks delivering downward kinetic spikes.',
-      quote: '"Hit the crest with everything you have."',
+      techTitle: 'Signature Headwear // Gridiron Horns',
+      techDesc: 'Open-face crimson football helmet with twin stripes, double-bar guard, and short ear horns. Purely visual with zero hitbox change.',
+      quote: 'Full-contact gridiron helmet paired with bright crimson club hands and cleats.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-red'
     },
     green: {
       color: '#15803D',
       tag: '05 // Green Accent Kit',
-      name: 'Tupac "The Terrace" Quispe',
-      role: 'Groundskeeper // Incline Physicist',
-      lineage: 'Andean High-Altitude Terracing',
+      name: 'Tupac Quispe',
+      role: '#5 QUISPE // Home Dark Kit (#383B42)',
+      lineage: 'Classic Silhouette',
       img: 'img/roster/green_action.png',
-      techTitle: 'Signature Technique // Highland Terrace Sweep',
-      techDesc: 'Low-center slide tackle sweeping loose basin balls back into upward running lanes.',
-      quote: '"Respect the earth beneath your cleats."',
+      techTitle: 'Signature Headwear // Terrace Montera',
+      techDesc: 'Forest-green Andean montera hat with flat upturned brim, beaded trim, and league mark. Purely visual with zero hitbox change.',
+      quote: 'Andean highland hat inspiration paired with clean forest-green trim on the dark home jersey.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-green'
     },
     purple: {
       color: '#8B5CF6',
       tag: '06 // Purple Accent Kit',
-      name: 'Parisa "The Palette" Shirin',
-      role: 'The Costumer // Artistic Director',
-      lineage: 'Persian Aesthetic Craft',
+      name: 'Parisa Shirin',
+      role: '#8 SHIRIN // Away Light Kit (#FFFFFF)',
+      lineage: 'Feminine Silhouette',
       img: 'img/roster/purple_action.png',
-      techTitle: 'Signature Technique // Prismatic Volley Cut',
-      techDesc: 'Deceptive spin stroke carving tight parabolic arcs that dip sharply over the goal rim.',
-      quote: '"A clean strike is geometry in motion."',
+      techTitle: 'Signature Headwear // Silk Road Diadem',
+      techDesc: 'Slim metallic band with three rounded petals, pearl details, and violet jewels. Purely visual with zero hitbox change.',
+      quote: 'Sharp violet trim on the white away kit, easy to spot across long airborne rallies.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-purple'
     },
     teal: {
       color: '#06B6D4',
       tag: '07 // Teal Accent Kit',
-      name: 'Kahu "The Toki" Manaaki',
-      role: 'The Rigger // Release Warden',
-      lineage: 'Polynesian Wayfinding',
+      name: 'Kahu Manaaki',
+      role: '#6 MANAAKI // Home Dark Kit (#383B42)',
+      lineage: 'Masculine Silhouette',
       img: 'img/roster/teal_action.png',
-      techTitle: 'Signature Technique // Wayfinder Line Drive',
-      techDesc: 'Laser-straight baseline strike piercing directly between closing defenders into high goal space.',
-      quote: '"Read the wind before you launch the craft."',
+      techTitle: 'Signature Headwear // Wayfinder Cord',
+      techDesc: 'Wide teal headband with twin trailing cords knotted at the back and a jade toki pendant. Purely visual with zero hitbox change.',
+      quote: 'Pacific wayfinding style with bright cyan-teal accents and a greenstone toki toggle.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-teal'
     },
     yellow: {
       color: '#FFD60A',
       tag: '08 // Yellow Accent Kit',
       name: 'Doña Catarina Sol',
-      role: 'The Announcer // Voice of the Valley',
-      lineage: 'Mesoamerican Tradition & Día de los Muertos',
+      role: '#7 SOL // Home Dark Kit (#383B42)',
+      lineage: 'Feminine Silhouette',
       img: 'img/roster/yellow_action.png',
-      techTitle: 'Signature Technique // Cempasúchil Sky Serve',
-      techDesc: 'Steep high-loft drop serve plummeting straight down into the basin with dead rebound.',
-      quote: '"Honor those who climbed the mountain before you."',
+      techTitle: 'Signature Headwear // Stadium Headset',
+      techDesc: 'Golden broadcast headset with league-marked ear cups, boom mic, and marigold accent. Purely visual with zero hitbox change.',
+      quote: 'Bright gold announcer headphones with a marigold flower accent that pop against the dark home kit.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-yellow'
     },
     orange: {
       color: '#EA580C',
       tag: '09 // Orange Accent Kit',
-      name: 'Vincente "Vinny" Valerius',
-      role: 'The Scout // Tactical Analyst',
-      lineage: 'Classical Mediterranean Antiquity',
+      name: 'Vinny Valerius',
+      role: '#9 VALERIUS // Away Light Kit (#FFFFFF)',
+      lineage: 'Classic Silhouette',
       img: 'img/roster/orange_action.png',
-      techTitle: 'Signature Technique // Appian Way Slide Tackle',
-      techDesc: 'Committed full-length sliding intercept converting errant shots into instant counter-drives.',
-      quote: '"Find the gap in the line and drive through it."',
+      techTitle: 'Signature Headwear // Winged Courier Cap',
+      techDesc: 'Low runner cap worn backwards with flipped bill, swept side fins, and league mark. Purely visual with zero hitbox change.',
+      quote: 'High-visibility orange runner kit built around a reversed cap on the light away uniform.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-orange'
     },
     pink: {
       color: '#EC4899',
       tag: '10 // Pink Accent Kit',
-      name: 'Kimi "Hana" Kizuna',
-      role: 'The Fan\'s Voice // Community Custodian',
-      lineage: 'East Asian Ouendan Spirit',
+      name: 'Kimi Kizuna',
+      role: '#2 KIZUNA // Away Light Kit (#FFFFFF)',
+      lineage: 'Feminine Silhouette',
       img: 'img/roster/pink_action.png',
-      techTitle: 'Signature Technique // Ouendan Echo Lunge',
-      techDesc: 'High-extension diving tip that keeps impossible baseline balls alive during continuous rallies.',
-      quote: '"One more rally. Give everything to the ball."',
+      techTitle: 'Signature Headwear // Bleacher Hachimaki',
+      techDesc: 'Bright pink headband with a canted league-marked front panel and knotted back. Purely visual with zero hitbox change.',
+      quote: 'Inspired by Japanese stadium cheering sections, pairing vivid pink trim with the white away kit.',
       loreUrl: 'https://valleyball.org/athletes.html#athlete-pink'
     }
   };
@@ -2201,7 +2201,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
 
     card.style.setProperty('--active-color', data.color);
     img.src = data.img;
-    img.alt = `${data.name} - Action Pose in Game Engine`;
+    img.alt = `${data.name} Action Pose in Game Engine`;
     tagline.textContent = data.tag;
     name.textContent = data.name;
     role.textContent = data.role;
