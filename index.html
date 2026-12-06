@@ -45,20 +45,20 @@
 <script defer fetchpriority="low" src="vb-analytics.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Valleyball Versus (v0.4.3): 2v2 team play and 1v1 duels with quad split-screen in a sloped arena. Real physics, zero referees, and a ball that never leaves play. Download free for Windows, macOS, and Linux or play instantly in your browser, plus weekly playtests and the Dec 27 Championship in Eugene, Oregon.">
-<meta property="og:title" content="Valleyball Versus (v0.4.3): 2v2 Physics Sports Game & Eugene Championship">
-<meta property="og:description" content="Four players, one screen, real physics, and zero whistles. Download free for Windows, macOS, and Linux, play in your browser, join free Monday playtests in Eugene, or RSVP for the Dec 27 Inaugural Championship.">
+<meta name="description" content="Valleyball Versus (v0.5.0): 2v2 team play and 1v1 duels in bold Poster Cel visuals across 4 arena environments. Real physics, zero referees, hold-to-release Power Spikes, and Clear-the-Circle buzzer drama. Download free for Windows, macOS, and Linux or play in your browser.">
+<meta property="og:title" content="Valleyball Versus (v0.5.0): 2v2 Ragdoll Physics Sport & Dec 27 Championship">
+<meta property="og:description" content="Four players, one screen, real physics, Poster Cel visuals, and 4 arenas. Download free for Windows, macOS, and Linux, play in your browser, or RSVP for the Dec 27 Inaugural Championship.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://valleyballvs.com/">
-<meta property="og:image" content="https://valleyballvs.com/hero_valley.jpg">
+<meta property="og:image" content="https://valleyballvs.com/img/v050_hero_classic_valley.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Valleyball Versus (v0.4.3): 2v2 Physics Sports Game & Eugene Championship">
-<meta name="twitter:description" content="Four players, one screen, real physics, and zero whistles. Download free for Windows, macOS, and Linux, play in your browser, join Monday playtests in Eugene, or RSVP for Dec 27.">
-<meta name="twitter:image" content="https://valleyballvs.com/hero_valley.jpg">
+<meta name="twitter:title" content="Valleyball Versus (v0.5.0): 2v2 Ragdoll Physics Sport & Dec 27 Championship">
+<meta name="twitter:description" content="Four players, one screen, real physics, Poster Cel visuals, and 4 arenas. Download free for Windows, macOS, and Linux, play in your browser, or RSVP for Dec 27.">
+<meta name="twitter:image" content="https://valleyballvs.com/img/v050_hero_classic_valley.png">
 <link rel="icon" href="mark-sm.png">
 <link rel="canonical" href="https://valleyballvs.com/">
-<link rel="preload" as="image" href="hero_valley.jpg" fetchpriority="high">
-<title>Valleyball Versus (v0.4.3) | 2v2 Physics Sport & Dec 27 Eugene Championship</title>
+<link rel="preload" as="image" href="img/v050_hero_classic_valley.png" fetchpriority="high">
+<title>Valleyball Versus (v0.5.0) | 2v2 Physics Sport & Dec 27 Championship</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;700&family=Syncopate:wght@400;700&display=swap">
@@ -382,7 +382,7 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
   overflow:hidden;margin-top:clamp(28px,3.8vw,42px);box-shadow:0 14px 40px rgba(0,0,0,.6);
 }
 .custom-lobby-img{
-  width:100%;aspect-ratio:16/7.8;object-fit:cover;display:block;
+  width:100%;height:auto;aspect-ratio:16/7.8;object-fit:cover;display:block;
 }
 .custom-grid{
   display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;
@@ -530,7 +530,7 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 .shots{display:grid;gap:clamp(14px,1.8vw,18px);grid-template-columns:1fr;margin-top:clamp(26px,3.4vw,34px)}
 @media(min-width:720px){.shots{grid-template-columns:1fr 1fr}}
 .shot{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--edge);background:var(--deep)}
-.shot img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.shot img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 .shot figcaption{
   position:absolute;left:0;right:0;bottom:0;margin:0;padding:22px 16px 12px;color:#E8EEF5;
   background:linear-gradient(180deg,rgba(3,5,10,0) 0%,rgba(3,5,10,.88) 100%);
@@ -1019,7 +1019,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <a class="nav-brand" href="/">
     <span class="nav-logo-text">Valleyball</span>
     <span class="nav-vs-badge">VERSUS</span>
-    <span class="nav-vs-badge" style="background:rgba(16,229,106,.15);color:var(--spec-green);border-color:rgba(16,229,106,.35)">v0.4.3 · 2v2</span>
+    <span class="nav-vs-badge" style="background:rgba(16,229,106,.15);color:var(--spec-green);border-color:rgba(16,229,106,.35)">v0.5.0 · 2v2</span>
   </a>
   <nav class="nav-links" aria-label="Primary">
     <a class="nav-link" href="#championship" data-cta="nav_dec27">Dec 27</a>
@@ -1035,7 +1035,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <!-- ============================ HERO ============================ -->
   <section class="hero" data-track-section="hero">
     <div class="hero-bg">
-      <video id="hero-video" class="hero-video" autoplay loop muted playsinline width="1920" height="1080" poster="hero_valley.jpg" aria-hidden="true">
+      <video id="hero-video" class="hero-video" autoplay loop muted playsinline width="1920" height="1080" poster="img/v050_hero_classic_valley.png" aria-hidden="true">
         <source src="img/video_hero_reel.mp4" type="video/mp4">
       </video>
       <button id="hero-sound-toggle" class="hero-sound-toggle" type="button" aria-label="Toggle hero background video sound" aria-pressed="false">
@@ -1048,16 +1048,16 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
 
       <!-- Distinct Textless Versus Ball Mark - NO halo/border ring -->
       <div class="hero-mark-wrap">
-        <img src="mark.png" width="160" height="160" alt="Valleyball Versus Match Ball">
+        <img src="mark.png" width="160" height="160" fetchpriority="high" alt="Valleyball Versus Match Ball">
       </div>
 
       <div class="wordmark hero-word">Valleyball</div>
       <div class="hero-versus">VERSUS</div>
-      <div class="hero-release-pill">v0.4.3 Live · Free on Windows, macOS, Linux &amp; Browser</div>
+      <div class="hero-release-pill">v0.5.0 Live · Poster Cel · 4 Arenas · Win, Mac, Linux &amp; Browser</div>
 
       <h1 class="hero-thesis">Compete In A Brand-New Sport</h1>
       <p class="hero-sub">
-        Four players on one screen, real physics, sloped walls, zero referees, and a ball that never leaves play. Download free on Windows, macOS, and Linux, play instantly in your browser, or drop into free Monday playtests in Eugene.
+        Four players on one screen, real active-ragdoll physics, sloped walls, zero referees, and a ball that never leaves play. Version 0.5.0 brings bold Poster Cel visuals, 4 arena environments, hold-to-release Power Spikes, and Clear-the-Circle buzzer drama free on Windows, macOS, Linux, and browser.
       </p>
 
       <div class="hero-actions">
@@ -1065,7 +1065,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         <a class="btn btn-guide" href="https://cascadiajac.itch.io/valleyball-versus" data-cta-loc="hero">Download &amp; Play Free on itch.io</a>
         <a class="btn btn-guide" href="how-to-play.html" data-cta="hero_how_to_play" data-cta-loc="hero">How to Play</a>
       </div>
-      <span class="play-meta">v0.4.3 Tuned Release · Windows, macOS, Linux &amp; Web · 1v1 &amp; 2v2 Up to 4 Controllers</span>
+      <span class="play-meta">v0.5.0 Playtester Overhaul · Windows, macOS, Linux &amp; Web · 1v1 &amp; 2v2 Up to 4 Controllers</span>
     </div>
   </section>
 
@@ -1097,7 +1097,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             </div>
             <h2 class="championship-title">The Inaugural Valleyball Championship</h2>
             <p class="championship-desc">
-              <strong data-champ-countdown></strong> Hosted at <strong>Claim 52 Brewing</strong> (<code>232 Lincoln St, Eugene, OR 97401</code>) in the <strong>upstairs mezzanine with 3 TVs</strong> on <strong>Sunday, December 27, 2026, from 1 to 7 PM</strong> (doors and warm-ups open at 12:30 PM PST). Features 2 local PC match stations plus 1 free-play showcase display for 1v1 and 2v2 duos competitions (up to 16 entries each, solo 2v2 signups welcome) on the tuned Valleyball Versus v0.4.3 build: 5-minute matches, sudden-death Golden Goal overtime, Standard assist, and 1.0m Medium Ball. USB gamepads, arcade fight-sticks, and loaner controllers are ready on site. All ages welcome (13+ to compete; players under 18 require parent/guardian permission), with full Claim 52 food and craft drink menu available and live music starting at 2:00 PM. Competitor entry is <strong>$10 suggested</strong> (payable at check-in on site); <strong>spectator admission is free</strong>, or watch live online.
+              <strong data-champ-countdown></strong> Hosted at <strong>Claim 52 Brewing</strong> (<code>232 Lincoln St, Eugene, OR 97401</code>) in the <strong>upstairs mezzanine with 3 TVs</strong> on <strong>Sunday, December 27, 2026, from 1 to 7 PM</strong> (doors and warm-ups open at 12:30 PM PST). Features 2 local PC match stations plus 1 free-play showcase display for 1v1 and 2v2 duos competitions (up to 16 entries each, solo 2v2 signups welcome) on the brand-new Valleyball Versus v0.5.0 build: 5-minute matches, Clear-the-Circle buzzer extension, sudden-death Golden Goal overtime, Standard assist, and 1.0m Medium Ball. USB gamepads, arcade fight-sticks, and loaner controllers are ready on site. All ages welcome (13+ to compete; players under 18 require parent/guardian permission), with full Claim 52 food and craft drink menu available and live music starting at 2:00 PM. Competitor entry is <strong>$10 suggested</strong> (payable at check-in on site); <strong>spectator admission is free</strong>, or watch live online.
             </p>
           </div>
 
@@ -1346,12 +1346,12 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         </div>
       </div>
 
-      <!-- ==================== THE VALLEYBALL LOCKER (LIVE IN v0.4.3) ==================== -->
+      <!-- ==================== THE VALLEYBALL LOCKER (LIVE IN v0.5.0) ==================== -->
       <div class="locker-section">
-        <p class="eyebrow eyebrow--cyan">Live in v0.4.3 // The Valleyball Locker</p>
-        <h2>Modular Headwear. Zero Collision Impact.</h2>
+        <p class="eyebrow eyebrow--cyan">Live in v0.5.0 // The Valleyball Locker</p>
+        <h2>17 Headwear Styles. Zero Collision Impact.</h2>
         <p class="lede" style="max-width:62ch">
-          Customize your athlete in the lobby with 10 signature headwear pieces. Every hat is purely visual with zero impact on ball collisions or reach, keeping every match 100% fair.
+          Customize your athlete in the lobby with all 10 signature headwear pieces plus 7 expanded favorites including Club Beanie, Regal Crown, Crystal Crown, Sunset Aviators, and Cap + Aviators. Every hat is purely visual with zero impact on ball collisions or reach, keeping every match 100% fair.
         </p>
 
         <!-- Modular Headwear Highlightable Card Stack -->
@@ -1424,8 +1424,8 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
           </div>
           <div class="commitment-card" style="border-left:3px solid var(--spec-magenta)">
             <span style="font-family:var(--mono);font-size:10px;color:var(--spec-magenta);letter-spacing:.2em;text-transform:uppercase">03 // Visual Variety</span>
-            <div class="commitment-title">10 Distinct Kits</div>
-            <p class="commitment-desc">Mix any of the 10 colorways and signature headwear pieces with Home Dark or Away Light uniforms across all three athlete builds.</p>
+            <div class="commitment-title">17 Hats &amp; 10 Kits</div>
+            <p class="commitment-desc">Mix any of the 10 colorways and 17 headwear styles with Home Dark or Away Light uniforms across all three athlete builds.</p>
           </div>
         </div>
 
@@ -1466,15 +1466,15 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <!-- ==================== TEAM & ATHLETE CUSTOMIZATION ==================== -->
   <section class="band" id="customization">
     <div class="wrap">
-      <p class="eyebrow eyebrow--cyan">Match Setup // 2v2 Team Loadouts &amp; Customization</p>
+      <p class="eyebrow eyebrow--cyan">Poster Ink &amp; Chalk Menus // 2v2 Team Loadouts &amp; 4 Arenas</p>
       <h2>Your Squad. Your Colors. Your Arena.</h2>
       <p class="lede" style="max-width:60ch">
-        Configure 1v1 duels or full 2v2 squads right from the Match Setup Lobby. High-contrast Home and Away kits keep every rally readable, with independent athlete loadouts, 4-controller assignment, fighting-pad D-Pad mode, and selectable ball sizes.
+        Configure 1v1 duels or full 2v2 squads right from the redesigned Poster Ink &amp; Chalk Setup Lobby. High-contrast Home and Away kits keep every rally readable, with 17 headwear styles, 4 arena environments, 4-controller assignment, fighting-pad D-Pad mode, and selectable ball sizes.
       </p>
 
       <!-- Match Lobby Visual -->
       <div class="custom-lobby-card">
-        <img class="custom-lobby-img" src="img/02_2v2_team_lobby_loadouts.png" alt="Valleyball Versus v0.4.3 2v2 Match Setup Lobby screen showing 4 athlete loadout panels, team colorways, and controller assignments" loading="lazy">
+        <img class="custom-lobby-img" src="img/v050_menu_player_setup.png" width="1920" height="1080" alt="Valleyball Versus v0.5.0 Poster Ink and Chalk 2v2 Player Setup Lobby showing 4 cel-shaded athletes, team colorways, headwear, and controller slots" loading="lazy">
         <div class="custom-grid">
           <div class="custom-item">
             <div class="custom-item-title">
@@ -1511,9 +1511,9 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
 
           <div class="custom-item">
             <div class="custom-item-title">
-              <span style="color:var(--spec-magenta)">04 //</span> Ball Spec Selection
+              <span style="color:var(--spec-magenta)">04 //</span> 4 Arenas &amp; 3 Ball Specs
             </div>
-            <p class="custom-item-desc">Compete with the regulation 1.0m Medium Ball, test tight footwork with the 0.4m Foot Ball, or launch skyward rallies with the 1.5m Big Ball.</p>
+            <p class="custom-item-desc">Switch live between Classic Valley, Arena of Frost, Sunset Coast, and Valley Farm, and choose the 1.0m Medium Ball, 0.4m Foot Ball, or 1.5m Big Ball.</p>
           </div>
         </div>
       </div>
@@ -1523,10 +1523,10 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <!-- ==================== WHAT IT LOOKS LIKE: DARK ==================== -->
   <section class="band" id="gameplay">
     <div class="wrap">
-      <p class="eyebrow eyebrow--green">Physics-first gameplay // v0.4.3 in action</p>
-      <h2>Real Physics. Honest Momentum. Nothing Scripted.</h2>
+      <p class="eyebrow eyebrow--green">Poster Cel Visuals // v0.5.0 in action</p>
+      <h2>Real Physics. Honest Momentum. Four Distinct Arenas.</h2>
       <p class="lede" style="max-width:58ch">
-        Traditional sports games rely on canned animations and magnetic ball-snapping. Valleyball strips all of that away. Every strike, slide tackle, and diving save is a real physics collision. In 2v2, teamwork and court spacing turn momentum into pure athletic spectacle.
+        Traditional sports games rely on canned animations and magnetic ball-snapping. Valleyball strips all of that away. Every hold-to-release Power Spike, slide tackle, and diving save is a live 60 Hz physics collision, now rendered in crisp Poster Cel across four selectable environments.
       </p>
 
       <!-- Multi-Camera Broadcast Console (Interactive 60fps Channel Switcher) -->
@@ -1557,7 +1557,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             preload="none"
             width="1920"
             height="1080"
-            poster="img/04_2v2_quad_splitscreen_multiplayer.png"
+            poster="img/v050_splitscreen_4p.png"
           >
             <source id="console-video-src" src="img/video_2v2_quad.mp4" type="video/mp4">
           </video>
@@ -1599,7 +1599,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             aria-selected="true"
             data-channel="ch1"
             data-src="img/video_2v2_quad.mp4"
-            data-poster="img/04_2v2_quad_splitscreen_multiplayer.png"
+            data-poster="img/v050_splitscreen_4p.png"
             data-title="CH 01 // QUAD SPLIT (4 ATHLETES)"
             data-desc="4-Player 2v2 Synced Perspectives · 0 Latency Quad-Feed"
           >
@@ -1618,7 +1618,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             aria-selected="false"
             data-channel="ch2"
             data-src="img/video_cam_broadcast.mp4"
-            data-poster="img/06_2v2_broadcast_big_ball_rally.png"
+            data-poster="img/v050_hero_classic_valley.png"
             data-title="CH 02 // STADIUM BROADCAST"
             data-desc="Elevation 28.4M · Full Court Broadcast Tracking"
           >
@@ -1673,64 +1673,78 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
       <div class="shots">
         <!-- Wide 2v2 Quad Splitscreen Shot -->
         <figure class="shot shot--wide">
-          <span class="badge-live-gif" style="color:var(--spec-cyan);border-color:rgba(0,229,255,.4)">v0.4.3 Quad Split-Screen</span>
-          <img src="img/04_2v2_quad_splitscreen_multiplayer.png" alt="Valleyball Versus v0.4.3 4-player 2v2 quad splitscreen local multiplayer in real-time match" loading="lazy">
-          <figcaption>4-athlete 2v2 local multiplayer: synchronized quad perspectives, independent camera tracking, and zero latency.</figcaption>
+          <span class="badge-live-gif" style="color:var(--spec-cyan);border-color:rgba(0,229,255,.4)">v0.5.0 Poster Cel · 4P Quad Split-Screen</span>
+          <img src="img/v050_splitscreen_4p.png" width="1920" height="1080" alt="Valleyball Versus v0.5.0 4-player 2v2 quad splitscreen local multiplayer in Poster Cel mode" loading="lazy">
+          <figcaption>4-athlete 2v2 local multiplayer capped cleanly to 60 FPS and 1080p: synchronized quad perspectives and zero latency.</figcaption>
         </figure>
 
-        <!-- 2v2 Rim Scramble -->
+        <!-- Hero Classic Valley Rally -->
         <figure class="shot">
-          <span class="badge-live-gif">2v2 Rim Scramble</span>
-          <img src="img/05_2v2_hoop_contest_and_rim_play.png" alt="2v2 hoop contest and rim play with athletes battling for the ball above the sloped court ring" loading="lazy">
-          <figcaption>Mid-air team battles and clutch goal-line clearances at the elevated scoring hoop</figcaption>
+          <span class="badge-live-gif">Classic Valley · Poster Cel</span>
+          <img src="img/v050_hero_classic_valley.png" width="1920" height="1080" alt="2v2 Poster Cel rally in Classic Valley showing white outlined goal collars and high-contrast Black vs White athletes" loading="lazy">
+          <figcaption>Crisp Poster Cel shading, white outlined goal collars, and high-contrast Black vs White team readability</figcaption>
         </figure>
 
-        <!-- Dynamic Animated Gameplay Loop -->
+        <!-- 4-Arena Live Tour GIF -->
         <figure class="shot">
-          <span class="badge-live-gif">Continuous Momentum Loop</span>
-          <img src="img/gameplay_ring_duel.gif" alt="Live gameplay loop showing athlete driving uphill, jumping into aerial contest, and scoring through the ring" loading="lazy">
-          <figcaption>Live physics loop: uphill drive, aerial jump strike, and instant ring inversion</figcaption>
+          <span class="badge-live-gif">4 Arena Environments Loop</span>
+          <img src="img/v050_four_arenas.gif" width="560" height="315" alt="Live gameplay loop switching across Classic Valley, Arena of Frost, Sunset Coast, and Valley Farm" loading="lazy">
+          <figcaption>Switch live in Match Rules: Classic Valley, Arena of Frost, Sunset Coast, and Valley Farm</figcaption>
         </figure>
 
-        <!-- Broadcast Big Ball Rally -->
+        <!-- Arena of Frost -->
         <figure class="shot">
-          <span class="badge-live-gif">Broadcast Arena View</span>
-          <img src="img/06_2v2_broadcast_big_ball_rally.png" alt="Valleyball 2v2 broadcast camera view showing four athletes rallying with the 1.5m Big Ball across the sunken court" loading="lazy">
-          <figcaption>Full arena broadcast camera tracking a 4-athlete rally with the 1.5m Big Ball</figcaption>
+          <span class="badge-live-gif">Arena of Frost</span>
+          <img src="img/v050_arena_frost.png" width="1920" height="1080" alt="Valleyball 2v2 match in Arena of Frost with night aurora, snowy peaks, falling snow, and cheering winter crowd" loading="lazy">
+          <figcaption>Arena of Frost: night aurora, ridged icy peaks, falling snow, and cheering winter onlookers</figcaption>
         </figure>
 
-        <!-- Team Victory & Telemetry -->
+        <!-- Sunset Coast -->
         <figure class="shot">
-          <span class="badge-live-gif">Team Stats & Telemetry</span>
-          <img src="img/08_2v2_victory_team_and_player_stats.png" alt="2v2 Victory screen showing team scores, MVP performance, hits, and match telemetry" loading="lazy">
-          <figcaption>Post-match team scoreboard, individual hit counts, and in-depth hustle telemetry</figcaption>
+          <span class="badge-live-gif">Sunset Coast</span>
+          <img src="img/v050_arena_sunset_coast.png" width="1920" height="1080" alt="Valleyball 2v2 diving save in Sunset Coast with coral amber sunset sky, palms, and beach spectators" loading="lazy">
+          <figcaption>Sunset Coast: coral-amber sunset skyline, cel-shaded surf, palms, and boardwalk beach crowd</figcaption>
+        </figure>
+
+        <!-- Valley Farm -->
+        <figure class="shot">
+          <span class="badge-live-gif">Valley Farm</span>
+          <img src="img/v050_arena_valley_farm.png" width="1920" height="1080" alt="Valleyball 2v2 rally in Valley Farm featuring a red barn, spinning windmill, and cheering farm animal spectators" loading="lazy">
+          <figcaption>Valley Farm: sunlit rolling pastures, classic red barn, windmill, and cheering farm animals</figcaption>
+        </figure>
+
+        <!-- Exterior 2-Team Victory Showcase -->
+        <figure class="shot">
+          <span class="badge-live-gif">Exterior 2-Team Victory Showcase</span>
+          <img src="img/v050_victory_classic.png" width="1920" height="1080" alt="v0.5.0 exterior 2-team Victory showcase with winning-team pedestal, flapping team banners, procedural trophy, and flanking stats" loading="lazy">
+          <figcaption>12 scenic exterior victory vantages, winning-team pedestals, wind-animated banners, and dozens of procedural prizes</figcaption>
         </figure>
       </div>
 
       <!-- Redesigned 2x2 Desktop Feature Grid with Rainbow Spectral Accents -->
       <div class="beats-grid">
         <div class="beat-card beat-card--1">
-          <div class="beat-num">01 // 2v2 Team Play</div>
-          <h3>Four athletes. Infinite chaos.</h3>
-          <p>Valleyball v0.4.3 delivers full 4-athlete 2v2 multiplayer. Synchronize sets, aerial spikes, and goal-line saves with a teammate in quad split-screen or full broadcast arena camera modes with up to 4 local gamepads or arcade fight-sticks.</p>
+          <div class="beat-num">01 // Poster Cel &amp; 4 Arenas</div>
+          <h3>Bold art. Four worlds.</h3>
+          <p>Valleyball v0.5.0 introduces crisp Poster Cel shading (with a live Standard toggle in Settings), Poster Ink &amp; Chalk menus, and four selectable environments: Classic Valley, Arena of Frost, Sunset Coast, and Valley Farm.</p>
         </div>
 
         <div class="beat-card beat-card--2">
-          <div class="beat-num">02 // Arena Physics</div>
-          <h3>The arena fights back</h3>
-          <p>The sloped surface is your foundation, but gravity is a relentless defender of its own. Each attack forces you to launch the ball uphill, and misplayed rebounds slide right back into the danger zone.</p>
+          <div class="beat-num">02 // Spikes &amp; Buzzer Drama</div>
+          <h3>Hold, release, clear the circle</h3>
+          <p>Charge a hold-to-release Power Spike against quick Volleys and Kicks on reworked hip and ankle physics. When the clock hits 00:00, the Clear-the-Circle buzzer rule keeps play alive until the ball clears both scoring circles.</p>
         </div>
 
         <div class="beat-card beat-card--3">
-          <div class="beat-num">03 // Athlete Identity</div>
-          <h3>Your colors, your athlete</h3>
-          <p>High-contrast Home and Away kits ensure instant visual clarity mid-dive. Dial in your style with three athlete physiques and 10 vivid accent colorways to create an unmistakably personal athletic presence.</p>
+          <div class="beat-num">03 // 17 Headwear Styles &amp; 2v2</div>
+          <h3>Four athletes. Infinite chaos.</h3>
+          <p>Pair 10 team colorways and 17 purely cosmetic headwear styles across three builds, then jump into 60 FPS quad split-screen or broadcast camera matches with up to 4 USB gamepads or arcade fight-sticks.</p>
         </div>
 
         <div class="beat-card beat-card--4">
-          <div class="beat-num">04 // Hustle Telemetry</div>
-          <h3>Built to feel like a real sport</h3>
-          <p>This isn't a traditional sports game. Valleyball Versus is an athletic contest built on momentum, court positioning, and reflexes. In-game statistics track your impact on each match, and can be viewed on the in-game Hustle Board.</p>
+          <div class="beat-num">04 // Exterior Victory &amp; Telemetry</div>
+          <h3>Celebrate like a real sport</h3>
+          <p>Post-match celebrations sweep outside the arena to 12 scenic vantages with winning-team pedestals, flapping team banners, dozens of procedural prizes, 34 animations, and full Hustle Board match stats.</p>
         </div>
       </div>
 
@@ -1758,7 +1772,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         <a href="https://valleyball.org" target="_blank" rel="noopener">valleyball.org ↗</a>
         <a href="/privacy/">Privacy</a>
       </nav>
-      <div class="foot-meta">© 2026 Valleyball. All rights reserved. · Valleyball Versus v0.4.3 · Eugene, OR · Road to Dec 27 Championship</div>
+      <div class="foot-meta">© 2026 Valleyball. All rights reserved. · Valleyball Versus v0.5.0 · Eugene, OR · Road to Dec 27 Championship</div>
     </div>
   </footer>
 
