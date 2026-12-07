@@ -361,7 +361,7 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 }
 .score-swap-views{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--l-edge)}
 .score-view-pane{background:#06080E;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px}
-.score-view-pane img{border-radius:6px;border:1px solid rgba(255,255,255,.1);aspect-ratio:16/9;object-fit:cover}
+.score-view-pane img{width:100%;height:auto;border-radius:6px;border:1px solid rgba(255,255,255,.1);aspect-ratio:16/9;object-fit:cover}
 .pane-badge{
   font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
   padding:4px 8px;border-radius:4px;align-self:flex-start;
@@ -442,7 +442,8 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 }
 @media(min-width:840px){.athlete-detail-visual{border-bottom:none;border-right:1px solid var(--d-edge)}}
 .athlete-detail-visual img{
-  max-height:400px;width:auto;max-width:95%;object-fit:contain;
+  max-height:420px;width:auto;height:auto;max-width:95%;object-fit:contain;border-radius:10px;
+  border:1px solid rgba(255,255,255,.12);
   filter:drop-shadow(0 14px 28px rgba(0,0,0,.8));transition:transform .3s ease;
 }
 .athlete-detail-visual:hover img{transform:scale(1.03)}
@@ -504,15 +505,16 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 }
 .headgear-banner-img{width:100%;height:auto;display:block;border-bottom:1px solid var(--d-edge)}
 .headgear-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;padding:20px;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:12px;padding:20px;
 }
+@media(min-width:640px){.headgear-grid{grid-template-columns:repeat(4,1fr)}}
 .headgear-card{
   background:rgba(255,255,255,.02);border:1px solid var(--d-edge);border-radius:10px;
   padding:14px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;
   transition:transform .18s ease,border-color .18s ease;
 }
 .headgear-card:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.3)}
-.headgear-card-img{width:100%;aspect-ratio:1/1;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.6))}
+.headgear-card-img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:8px;border:1px solid rgba(255,255,255,.1);filter:drop-shadow(0 4px 10px rgba(0,0,0,.6))}
 .headgear-name{font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff}
 .headgear-tag{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--d-mute)}
 
@@ -1035,14 +1037,9 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <!-- ============================ HERO ============================ -->
   <section class="hero" data-track-section="hero">
     <div class="hero-bg">
-      <video id="hero-video" class="hero-video" autoplay loop muted playsinline width="1920" height="1080" poster="img/v050_hero_classic_valley.png" aria-hidden="true">
+      <video id="hero-video" class="hero-video" autoplay loop muted playsinline width="1280" height="720" poster="img/v050_hero_classic_valley.png" aria-hidden="true">
         <source src="img/video_hero_reel.mp4" type="video/mp4">
       </video>
-      <button id="hero-sound-toggle" class="hero-sound-toggle" type="button" aria-label="Toggle hero background video sound" aria-pressed="false">
-        <svg id="hero-sound-icon-muted" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
-        <svg id="hero-sound-icon-unmuted" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-        <span id="hero-sound-label">UNMUTE SOUND</span>
-      </button>
     </div>
     <div class="wrap hero-inner">
 
@@ -1203,7 +1200,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         </p>
         <p>
           No resets, no dead time, and no sitting on a lead. Five minutes of play is five minutes
-          of unbroken, breathless competition. Tied at 00:00? Jump straight into sudden-death Golden Goal overtime.
+          of unbroken, breathless competition. Still fighting in the scoring circle at 00:00? Clear-the-Circle keeps the buzzer live until the ball clears the zone, and ties jump straight into sudden-death Golden Goal overtime.
         </p>
       </div>
 
@@ -1358,54 +1355,84 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         <div class="headgear-showcase">
           <div class="headgear-grid">
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/white_headgear.png" alt="Manager Classic Cap" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/white_headgear.png" width="512" height="512" alt="Manager Classic Cap" loading="lazy">
               <div class="headgear-name">Manager Classic Cap</div>
               <div class="headgear-tag">White // John</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/black_headgear.png" alt="Sensor VISOR" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/black_headgear.png" width="512" height="512" alt="Sensor VISOR" loading="lazy">
               <div class="headgear-name">Sensor VISOR</div>
               <div class="headgear-tag">Black // Umpire Bot</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/blue_headgear.png" alt="Wicketkeeper Helmet" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/blue_headgear.png" width="512" height="512" alt="Wicketkeeper Helmet" loading="lazy">
               <div class="headgear-name">Wicketkeeper Helmet</div>
               <div class="headgear-tag">Blue // Bhavin</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/red_headgear.png" alt="Gridiron Horns" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/red_headgear.png" width="512" height="512" alt="Gridiron Horns" loading="lazy">
               <div class="headgear-name">Gridiron Horns</div>
               <div class="headgear-tag">Red // Malik</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/green_headgear.png" alt="Terrace Montera" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/green_headgear.png" width="512" height="512" alt="Terrace Montera" loading="lazy">
               <div class="headgear-name">Terrace Montera</div>
               <div class="headgear-tag">Green // Tupac</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/purple_headgear.png" alt="Silk Road Diadem" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/purple_headgear.png" width="512" height="512" alt="Silk Road Diadem" loading="lazy">
               <div class="headgear-name">Silk Road Diadem</div>
               <div class="headgear-tag">Purple // Parisa</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/teal_headgear.png" alt="Wayfinder Cord" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/teal_headgear.png" width="512" height="512" alt="Wayfinder Cord" loading="lazy">
               <div class="headgear-name">Wayfinder Cord</div>
               <div class="headgear-tag">Teal // Kahu</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/yellow_headgear.png" alt="Stadium Headset" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/yellow_headgear.png" width="512" height="512" alt="Stadium Headset" loading="lazy">
               <div class="headgear-name">Stadium Headset</div>
               <div class="headgear-tag">Yellow // Catarina</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/orange_headgear.png" alt="Winged Courier Cap" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/orange_headgear.png" width="512" height="512" alt="Winged Courier Cap" loading="lazy">
               <div class="headgear-name">Winged Courier Cap</div>
               <div class="headgear-tag">Orange // Vinny</div>
             </div>
             <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/pink_headgear.png" alt="Bleacher Hachimaki" loading="lazy">
+              <img class="headgear-card-img" src="img/roster/pink_headgear.png" width="512" height="512" alt="Bleacher Hachimaki" loading="lazy">
               <div class="headgear-name">Bleacher Hachimaki</div>
               <div class="headgear-tag">Pink // Kimi</div>
+            </div>
+            <div class="headgear-card">
+              <img class="headgear-card-img" src="img/roster/v050_beanie_headgear.png" width="512" height="512" alt="Club Beanie" loading="lazy">
+              <div class="headgear-name">Club Beanie</div>
+              <div class="headgear-tag">v0.5.0 // Open Rack</div>
+            </div>
+            <div class="headgear-card">
+              <img class="headgear-card-img" src="img/roster/v050_regal_crown_headgear.png" width="512" height="512" alt="Regal Crown" loading="lazy">
+              <div class="headgear-name">Regal Crown</div>
+              <div class="headgear-tag">v0.5.0 // Open Rack</div>
+            </div>
+            <div class="headgear-card">
+              <img class="headgear-card-img" src="img/roster/v050_crystal_crown_headgear.png" width="512" height="512" alt="Crystal Crown" loading="lazy">
+              <div class="headgear-name">Crystal Crown</div>
+              <div class="headgear-tag">v0.5.0 // Open Rack</div>
+            </div>
+            <div class="headgear-card">
+              <img class="headgear-card-img" src="img/roster/v050_sunset_aviators_headgear.png" width="512" height="512" alt="Sunset Aviators" loading="lazy">
+              <div class="headgear-name">Sunset Aviators</div>
+              <div class="headgear-tag">v0.5.0 // Open Rack</div>
+            </div>
+            <div class="headgear-card">
+              <img class="headgear-card-img" src="img/roster/v050_cap_aviators_headgear.png" width="512" height="512" alt="Cap + Aviators" loading="lazy">
+              <div class="headgear-name">Cap + Aviators</div>
+              <div class="headgear-tag">v0.5.0 // Open Rack</div>
+            </div>
+            <div class="headgear-card">
+              <img class="headgear-card-img" src="img/roster/v050_cap_backward_aviators_headgear.png" width="512" height="512" alt="Backwards Cap + Aviators" loading="lazy">
+              <div class="headgear-name">Backwards Cap + Shades</div>
+              <div class="headgear-tag">v0.5.0 // Open Rack</div>
             </div>
           </div>
         </div>
@@ -1577,10 +1604,6 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
                   <span id="console-play-label">PLAY</span>
                 </button>
-                <button type="button" class="console-ctrl-btn" id="console-sound-toggle" aria-label="Unmute Console Audio">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
-                  <span id="console-sound-label">UNMUTE</span>
-                </button>
                 <button type="button" class="console-ctrl-btn" id="console-fullscreen-btn" aria-label="Toggle Fullscreen">
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
                   <span>FULLSCREEN</span>
@@ -1637,9 +1660,9 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             aria-selected="false"
             data-channel="ch3"
             data-src="img/video_cam_chase.mp4"
-            data-poster="img/03_1v1_chase_cam_aerial_strike.png"
+            data-poster="img/v050_cam_chase.png"
             data-title="CH 03 // PLAYER CHASE"
-            data-desc="Over-The-Shoulder Dynamic Chase · Strike Velocity 29.5 m/s"
+            data-desc="Over-The-Shoulder Dynamic Chase · Sunset Coast Arena"
           >
             <div class="switcher-header">
               <span class="switcher-tally"><span class="switcher-led"></span> CH 03</span>
@@ -1656,7 +1679,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             aria-selected="false"
             data-channel="ch4"
             data-src="img/video_cam_rim.mp4"
-            data-poster="img/05_2v2_hoop_contest_and_rim_play.png"
+            data-poster="img/v050_cam_rim.png"
             data-title="CH 04 // RIM CONTEST"
             data-desc="Overhead Torus Hoop Apex: 4.8M · Aerial Scramble Perspective"
           >
