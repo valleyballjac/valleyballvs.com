@@ -45,20 +45,20 @@
 <script defer fetchpriority="low" src="vb-analytics.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Valleyball Versus (v0.5.0): 2v2 team play and 1v1 duels in bold Poster Cel visuals across 4 arena environments. Real physics, zero referees, hold-to-release Power Spikes, and Clear-the-Circle buzzer drama. Download free for Windows, macOS, and Linux or play in your browser.">
-<meta property="og:title" content="Valleyball Versus (v0.5.0): 2v2 Ragdoll Physics Sport & Dec 27 Championship">
-<meta property="og:description" content="Four players, one screen, real physics, Poster Cel visuals, and 4 arenas. Download free for Windows, macOS, and Linux, play in your browser, or RSVP for the Dec 27 Inaugural Championship.">
+<meta name="description" content="A new physics sport for 1 to 4 players on one screen. Free on Windows, Mac, Linux and browser. Inaugural Championship Sun, Dec 27 in Eugene.">
+<meta property="og:title" content="Valleyball Versus: A Brand-New Sport, Free to Play">
+<meta property="og:description" content="A new physics sport for 1 to 4 players on one screen. Free on Windows, Mac, Linux and browser. Inaugural Championship Sun, Dec 27 in Eugene.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://valleyballvs.com/">
 <meta property="og:image" content="https://valleyballvs.com/img/v050_hero_classic_valley.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Valleyball Versus (v0.5.0): 2v2 Ragdoll Physics Sport & Dec 27 Championship">
-<meta name="twitter:description" content="Four players, one screen, real physics, Poster Cel visuals, and 4 arenas. Download free for Windows, macOS, and Linux, play in your browser, or RSVP for Dec 27.">
+<meta name="twitter:title" content="Valleyball Versus: A Brand-New Sport, Free to Play">
+<meta name="twitter:description" content="A new physics sport for 1 to 4 players on one screen. Free on Windows, Mac, Linux and browser. Inaugural Championship Sun, Dec 27 in Eugene.">
 <meta name="twitter:image" content="https://valleyballvs.com/img/v050_hero_classic_valley.png">
 <link rel="icon" href="mark-sm.png">
 <link rel="canonical" href="https://valleyballvs.com/">
 <link rel="preload" as="image" href="img/v050_hero_classic_valley.png" fetchpriority="high">
-<title>Valleyball Versus (v0.5.0) | 2v2 Physics Sport & Dec 27 Championship</title>
+<title>Valleyball Versus | A Brand-New Sport, Free to Play</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;700&family=Syncopate:wght@400;700&display=swap">
@@ -346,157 +346,24 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 
 .play-meta{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8FA0B0;margin-top:16px}
 
-/* ============================== THE ONE RULE (LIGHT) ============================== */
-.two{display:grid;gap:clamp(30px,4.5vw,54px);grid-template-columns:1fr;align-items:center}
-@media(min-width:960px){.two{grid-template-columns:1fr 1.15fr}}
-
-.score-swap-card{
-  background:var(--l-raise);border:1px solid var(--l-edge2);border-radius:14px;
-  overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08);
-}
-.score-swap-header{
-  padding:12px 18px;background:var(--l-deep);border-bottom:1px solid var(--l-edge);
-  font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;
-  display:flex;justify-content:space-between;color:var(--l-ink);
-}
-.score-swap-views{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--l-edge)}
-.score-view-pane{background:#06080E;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px}
-.score-view-pane img{width:100%;height:auto;border-radius:6px;border:1px solid rgba(255,255,255,.1);aspect-ratio:16/9;object-fit:cover}
-.pane-badge{
-  font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
-  padding:4px 8px;border-radius:4px;align-self:flex-start;
-}
-.pane-badge--goal{background:rgba(255,42,66,.2);color:#FF6B7A;border:1px solid rgba(255,42,66,.4)}
-.pane-badge--swap{background:rgba(0,229,255,.15);color:#00E5FF;border:1px solid rgba(0,229,255,.4)}
-.pane-desc{font-family:var(--mono);font-size:10.5px;color:#A5A8B2;line-height:1.4;margin:0}
-
-.score-swap-caption{
-  padding:14px 18px;background:var(--l-raise);font-family:var(--mono);font-size:11px;
-  letter-spacing:.1em;text-transform:uppercase;color:var(--l-sub);line-height:1.6;
-  border-top:1px solid var(--l-edge);
-}
-
-/* ============================== CUSTOMIZATION SECTION (NEW) ============================== */
+/* ============================== CUSTOMIZATION ============================== */
 .custom-lobby-card{
   background:var(--d-raise);border:1px solid var(--d-edge2);border-radius:14px;
   overflow:hidden;margin-top:clamp(28px,3.8vw,42px);box-shadow:0 14px 40px rgba(0,0,0,.6);
 }
-.custom-lobby-img{
-  width:100%;height:auto;aspect-ratio:16/7.8;object-fit:cover;display:block;
-}
+.custom-lobby-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .custom-grid{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;
   padding:24px;border-top:1px solid var(--d-edge);background:rgba(0,0,0,.3);
 }
 .custom-item{display:flex;flex-direction:column;gap:8px}
 .custom-item-title{
   font-family:var(--display);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;
-  color:#fff;display:flex;align-items:center;gap:8px;
+  color:#fff;line-height:1.5;
 }
-.custom-item-desc{font-size:13px;color:var(--d-sub);line-height:1.55;margin:0}
-
-/* Swatch Palette Row */
-.swatch-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.custom-item-desc{font-size:13.5px;color:var(--d-sub);line-height:1.55;margin:0}
+.swatch-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}
 .swatch{width:22px;height:22px;border-radius:5px;border:1px solid rgba(255,255,255,.18);flex-shrink:0}
-/* ============================== ROSTER & ATHLETES ============================== */
-.roster-wall-card{
-  border:1px solid var(--d-edge2);border-radius:16px;overflow:hidden;background:var(--d-raise);
-  margin-top:clamp(28px,3.8vw,42px);box-shadow:0 14px 40px rgba(0,0,0,.6);position:relative;
-}
-.roster-wall-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--spectral);z-index:2}
-.roster-wall-img-wrap{width:100%;aspect-ratio:16/9;max-height:520px;position:relative;overflow:hidden;background:#050509}
-.roster-wall-img-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.roster-wall-meta{
-  padding:16px 24px;background:rgba(255,255,255,.02);border-top:1px solid var(--d-edge);
-  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;
-}
-
-/* Interactive Roster Selector */
-.roster-selector{margin-top:clamp(36px,4.5vw,50px)}
-.roster-pills-wrap{
-  display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;scrollbar-width:thin;
-  margin-bottom:24px;
-}
-.roster-pill{
-  background:var(--d-raise);border:1px solid var(--d-edge);border-radius:8px;
-  padding:10px 14px;display:flex;align-items:center;gap:10px;cursor:pointer;
-  transition:all .18s ease;white-space:nowrap;font-family:var(--mono);font-size:11px;
-  letter-spacing:.08em;text-transform:uppercase;color:var(--d-sub);flex-shrink:0;
-}
-.roster-pill:hover{background:#1B1B26;border-color:rgba(255,255,255,.3);color:#fff;transform:translateY(-1px)}
-.roster-pill.active{background:#222230;border-color:var(--pill-color,#fff);color:#fff;box-shadow:0 0 14px rgba(255,255,255,.15)}
-.roster-pill-dot{width:10px;height:10px;border-radius:50%;background:var(--pill-color);box-shadow:0 0 6px var(--pill-color)}
-
-/* Athlete Detail Card */
-.athlete-detail{
-  background:var(--d-raise);border:1px solid var(--d-edge2);border-radius:16px;
-  overflow:hidden;display:grid;grid-template-columns:1fr;position:relative;
-  box-shadow:0 12px 36px rgba(0,0,0,.5);
-}
-@media(min-width:840px){.athlete-detail{grid-template-columns:42% 58%}}
-
-.athlete-detail-visual{
-  position:relative;background:radial-gradient(circle at 50% 60%,rgba(255,255,255,.06) 0%,rgba(5,5,9,.9) 80%);
-  display:flex;align-items:center;justify-content:center;padding:24px;min-height:440px;overflow:hidden;
-  border-bottom:1px solid var(--d-edge);
-}
-@media(min-width:840px){.athlete-detail-visual{border-bottom:none;border-right:1px solid var(--d-edge)}}
-.athlete-detail-visual img{
-  max-height:420px;width:auto;height:auto;max-width:95%;object-fit:contain;border-radius:10px;
-  border:1px solid rgba(255,255,255,.12);
-  filter:drop-shadow(0 14px 28px rgba(0,0,0,.8));transition:transform .3s ease;
-}
-.athlete-detail-visual:hover img{transform:scale(1.03)}
-.athlete-color-glow{
-  position:absolute;inset:0;pointer-events:none;opacity:.25;
-  background:radial-gradient(circle at 50% 50%,var(--active-color,#fff) 0%,transparent 70%);
-  transition:background .3s ease;
-}
-
-.athlete-detail-info{
-  padding:clamp(24px,3.5vw,36px);display:flex;flex-direction:column;gap:16px;
-  justify-content:center;
-}
-.athlete-tagline{
-  font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--active-color,#fff);display:flex;align-items:center;gap:8px;
-}
-.athlete-title-main{
-  font-family:var(--display);font-size:clamp(22px,3vw,32px);font-weight:700;
-  letter-spacing:.06em;text-transform:uppercase;color:#fff;margin:0;line-height:1.2;
-}
-.athlete-role-badge{
-  font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
-  background:rgba(255,255,255,.05);padding:4px 10px;border-radius:4px;border-left:3px solid var(--active-color,#fff);
-  color:var(--d-sub);display:inline-block;width:fit-content;
-}
-.athlete-metrics-row{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;
-  padding-block:12px;border-top:1px solid var(--d-edge);border-bottom:1px solid var(--d-edge);
-}
-.metric-box{display:flex;flex-direction:column;gap:3px}
-.metric-label{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--d-mute)}
-.metric-val{font-family:var(--mono);font-size:12px;font-weight:700;color:#fff}
-
-.athlete-tech-block{
-  background:rgba(255,255,255,.03);border:1px solid var(--d-edge);border-radius:8px;
-  padding:14px 16px;
-}
-.tech-label{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--active-color,#fff);display:block;margin-bottom:4px}
-.tech-desc{font-size:13px;color:var(--d-sub);line-height:1.55;margin:0}
-
-.athlete-quote-box{
-  font-style:italic;font-size:13px;color:#E0E0EA;line-height:1.5;
-  border-left:2px solid var(--active-color,#fff);padding-left:14px;margin:0;
-}
-.athlete-cta-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
-.btn-athlete-lore{
-  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
-  text-decoration:none;padding:10px 18px;border-radius:6px;border:1px solid var(--active-color,#fff);
-  color:#fff;background:rgba(255,255,255,.04);transition:all .18s ease;display:inline-flex;align-items:center;gap:8px;
-}
-.btn-athlete-lore:hover{background:var(--active-color,#fff);color:#000;box-shadow:0 0 16px var(--active-color,#fff)}
-
 /* ============================== LOCKER PREVIEW ============================== */
 .locker-section{margin-top:clamp(44px,6vw,72px);border-top:1px solid var(--d-edge);padding-top:clamp(40px,5vw,60px)}
 .headgear-showcase{
@@ -518,16 +385,6 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 .headgear-name{font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff}
 .headgear-tag{font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--d-mute)}
 
-.locker-commitments{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:28px;
-}
-.commitment-card{
-  background:rgba(255,255,255,.02);border:1px solid var(--d-edge);border-radius:12px;
-  padding:20px;display:flex;flex-direction:column;gap:8px;
-}
-.commitment-title{font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff}
-.commitment-desc{font-size:13px;color:var(--d-sub);line-height:1.55;margin:0}
-
 /* ============================== GAMEPLAY SHOTS ============================== */
 .shots{display:grid;gap:clamp(14px,1.8vw,18px);grid-template-columns:1fr;margin-top:clamp(26px,3.4vw,34px)}
 @media(min-width:720px){.shots{grid-template-columns:1fr 1fr}}
@@ -546,61 +403,6 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
   color:#7FE3B0;border:1px solid rgba(127,227,176,.4);padding:3px 8px;border-radius:4px;
   z-index:3;
 }
-
-/* ============================== 4 FEATURE BEATS ============================== */
-.beats-grid{
-  display:grid;
-  gap:clamp(20px,2.8vw,28px);
-  grid-template-columns:1fr;
-  margin-top:clamp(36px,4.8vw,52px);
-}
-@media(min-width:768px){
-  .beats-grid{grid-template-columns:1fr 1fr}
-}
-.beat-card{
-  background:var(--d-raise);
-  border:1px solid var(--d-edge2);
-  border-radius:14px;
-  padding:clamp(24px,3.2vw,34px);
-  display:flex;
-  flex-direction:column;
-  position:relative;
-  overflow:hidden;
-  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
-}
-.beat-card::before{
-  content:"";position:absolute;top:0;left:0;right:0;height:3px;
-}
-.beat-card--1::before{background:var(--spec-red)}
-.beat-card--2::before{background:var(--spec-yellow)}
-.beat-card--3::before{background:var(--spec-cyan)}
-.beat-card--4::before{background:var(--spec-magenta)}
-
-.beat-card:hover{
-  transform:translateY(-2px);
-  border-color:rgba(255,255,255,.32);
-  box-shadow:0 8px 24px rgba(0,0,0,.4);
-}
-.beat-num{
-  font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
-  margin-bottom:12px;display:flex;align-items:center;gap:8px;
-}
-.beat-num::before{
-  content:"";width:6px;height:6px;border-radius:50%;display:inline-block;
-}
-.beat-card--1 .beat-num{color:var(--spec-red)}
-.beat-card--1 .beat-num::before{background:var(--spec-red);box-shadow:0 0 8px var(--spec-red)}
-
-.beat-card--2 .beat-num{color:var(--spec-yellow)}
-.beat-card--2 .beat-num::before{background:var(--spec-yellow);box-shadow:0 0 8px var(--spec-yellow)}
-
-.beat-card--3 .beat-num{color:var(--spec-cyan)}
-.beat-card--3 .beat-num::before{background:var(--spec-cyan);box-shadow:0 0 8px var(--spec-cyan)}
-
-.beat-card--4 .beat-num{color:var(--spec-magenta)}
-.beat-card--4 .beat-num::before{background:var(--spec-magenta);box-shadow:0 0 8px var(--spec-magenta)}
-.beat-card h3{font-size:15px;line-height:1.35;margin-bottom:12px;color:#fff}
-.beat-card p{font-size:14px;line-height:1.65;margin:0;color:var(--d-sub);max-width:none}
 
 /* ============================== SIGNUP DISPATCH ============================== */
 .band--signup{background:radial-gradient(ellipse 90% 70% at 50% 30%,rgba(19,19,27,0.95) 0%,var(--d-ground) 100%)}
@@ -983,6 +785,17 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 }
 .switcher-btn.active .switcher-sub{color:#B8C4D4}
 
+/* ============================== REFRESH ADDITIONS ============================== */
+.champ-countdown{font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--spec-yellow)}
+.championship-desc + .champ-rsvp-actions{margin-top:18px}
+.feature-chips{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.feature-chips li{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  padding:7px 12px;border-radius:999px;border:1px solid var(--d-edge2);background:rgba(255,255,255,.04);color:#fff}
+.headgear-showcase{margin-top:clamp(18px,2.4vw,24px)}
+.shot figcaption{padding-top:28px}
+.champ-playtests[hidden]{display:none}
+.join-card{margin-top:clamp(22px,3vw,30px)}
+
 /* ============================== FOOTER ============================== */
 footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
        border-top:2px solid rgba(255,255,255,.22)}
@@ -1021,12 +834,12 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <a class="nav-brand" href="/">
     <span class="nav-logo-text">Valleyball</span>
     <span class="nav-vs-badge">VERSUS</span>
-    <span class="nav-vs-badge" style="background:rgba(16,229,106,.15);color:var(--spec-green);border-color:rgba(16,229,106,.35)">v0.5.0 · 2v2</span>
+    <span class="nav-vs-badge" style="background:rgba(16,229,106,.15);color:var(--spec-green);border-color:rgba(16,229,106,.35)">v0.5.0</span>
   </a>
   <nav class="nav-links" aria-label="Primary">
     <a class="nav-link" href="#championship" data-cta="nav_dec27">Dec 27</a>
-    <a class="nav-link" href="#the-game">The Rule</a>
     <a class="nav-link" href="#gameplay">Gameplay</a>
+    <a class="nav-link" href="https://valleyball.org/#rules" data-cta="nav_rules">Rules</a>
     <a class="nav-link" href="how-to-play.html" data-cta="nav_how_to_play" style="color:var(--spec-cyan);font-weight:700">How To Play</a>
     <a class="nav-btn" href="https://cascadiajac.itch.io/valleyball-versus" data-cta-loc="nav_bar">Download / Play</a>
   </nav>
@@ -1034,7 +847,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
 
 <main id="main-content" tabindex="-1">
 
-  <!-- ============================ HERO ============================ -->
+  <!-- ============================ HERO: what it is, and the two things to do ============================ -->
   <section class="hero" data-track-section="hero">
     <div class="hero-bg">
       <video id="hero-video" class="hero-video" autoplay loop muted playsinline width="1280" height="720" poster="img/v050_hero_classic_valley.png" aria-hidden="true">
@@ -1042,44 +855,29 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
       </video>
     </div>
     <div class="wrap hero-inner">
-
-      <!-- Distinct Textless Versus Ball Mark - NO halo/border ring -->
       <div class="hero-mark-wrap">
         <img src="mark.png" width="160" height="160" fetchpriority="high" alt="Valleyball Versus Match Ball">
       </div>
 
       <div class="wordmark hero-word">Valleyball</div>
       <div class="hero-versus">VERSUS</div>
-      <div class="hero-release-pill">v0.5.0 Live · Poster Cel · 4 Arenas · Win, Mac, Linux &amp; Browser</div>
+      <div class="hero-release-pill">v0.5.0 · Free on Windows, Mac, Linux &amp; Browser</div>
 
       <h1 class="hero-thesis">Compete In A Brand-New Sport</h1>
-      <p class="hero-sub">
-        Four players on one screen, real active-ragdoll physics, sloped walls, zero referees, and a ball that never leaves play. Version 0.5.0 brings bold Poster Cel visuals, 4 arena environments, hold-to-release Power Spikes, and Clear-the-Circle buzzer drama free on Windows, macOS, Linux, and browser.
-      </p>
+      <p class="hero-sub">One to four players on one screen. Real physics, no referees, and a ball that never leaves play.</p>
 
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#rsvp" data-cta="hero_rsvp" data-cta-loc="hero">RSVP: Dec 27 &amp; Mondays</a>
-        <a class="btn btn-guide" href="https://cascadiajac.itch.io/valleyball-versus" data-cta-loc="hero">Download &amp; Play Free on itch.io</a>
+        <a class="btn btn-primary" href="#rsvp" data-cta="hero_rsvp" data-cta-loc="hero">RSVP: Dec 27</a>
+        <a class="btn btn-guide" href="https://cascadiajac.itch.io/valleyball-versus" data-cta-loc="hero">Play Free</a>
         <a class="btn btn-guide" href="how-to-play.html" data-cta="hero_how_to_play" data-cta-loc="hero">How to Play</a>
       </div>
-      <span class="play-meta">v0.5.0 Playtester Overhaul · Windows, macOS, Linux &amp; Web · 1v1 &amp; 2v2 Up to 4 Controllers</span>
     </div>
   </section>
 
-  <!-- ==================== ROAD TO CHAMPIONSHIP (DEC 27 & MONDAYS FIRST) ==================== -->
+  <!-- ==================== DEC 27 CHAMPIONSHIP ==================== -->
   <section class="band band--championship" id="championship">
     <div class="wrap">
       <div class="championship-card">
-        <!-- Monday playtests: Dec 7 at The Wetlands; Dec 14 & Dec 21 venues TBA (evaluating Claim 52 & all-ages spots) -->
-        <div class="champ-playtests" id="playtests">
-          <span class="champ-playtests-dot" aria-hidden="true"></span>
-          <div class="champ-playtests-text">
-            <span class="champ-stat-label">Free Weekly Playtests · Mondays in Eugene</span>
-            <strong>Next Playtest: Mon, Dec 7 at 7 PM at The Wetlands Brew Pub (21+)</strong>
-            <span>922 Garfield St. Drop in, grab a controller, and play a few matches. Dec 14 and Dec 21 Eugene playtest venues will be posted via RSVP (including all-ages options). No experience needed: nobody has years of practice yet.</span>
-          </div>
-          <a class="champ-link" href="#rsvp" data-cta="playtests_rsvp" data-cta-loc="playtests">RSVP for Mondays</a>
-        </div>
 
         <div class="championship-hero-row">
           <div>
@@ -1088,51 +886,296 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
                 <span style="width:6px;height:6px;border-radius:50%;background:var(--spec-yellow);box-shadow:0 0 6px var(--spec-yellow)" aria-hidden="true"></span>
                 Sunday · Dec 27, 2026
               </span>
-              <span style="font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:var(--d-mute);text-transform:uppercase">
-                Claim 52 Brewing · 232 Lincoln St, Eugene · 1:00 to 7:00 PM PST
-              </span>
+              <strong class="champ-countdown" data-champ-countdown="short"></strong>
             </div>
             <h2 class="championship-title">The Inaugural Valleyball Championship</h2>
-            <p class="championship-desc">
-              <strong data-champ-countdown></strong> Hosted at <strong>Claim 52 Brewing</strong> (<code>232 Lincoln St, Eugene, OR 97401</code>) in the <strong>upstairs mezzanine with 3 TVs</strong> on <strong>Sunday, December 27, 2026, from 1 to 7 PM</strong> (doors and warm-ups open at 12:30 PM PST). Features 2 local PC match stations plus 1 free-play showcase display for 1v1 and 2v2 duos competitions (up to 16 entries each, solo 2v2 signups welcome) on the brand-new Valleyball Versus v0.5.0 build: 5-minute matches, Clear-the-Circle buzzer extension, sudden-death Golden Goal overtime, Standard assist, and 1.0m Medium Ball. USB gamepads, arcade fight-sticks, and loaner controllers are ready on site. All ages welcome (13+ to compete; players under 18 require parent/guardian permission), with full Claim 52 food and craft drink menu available and live music starting at 2:00 PM. Competitor entry is <strong>$10 suggested</strong> (payable at check-in on site); <strong>spectator admission is free</strong>, or watch live online.
-            </p>
+            <p class="championship-desc">1v1 and 2v2 brackets, solo 2v2 signups welcome. Controllers provided. All ages (13+ to compete). Free to watch in person or on stream.</p>
+            <div class="champ-rsvp-actions">
+              <a class="champ-link champ-link-primary" href="https://www.start.gg/tournament/the-inaugural-valleyball-championship/register" target="_blank" rel="noopener noreferrer" data-cta="startgg_register" data-cta-loc="championship">
+                Register on start.gg <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in new tab)</span>
+              </a>
+              <a class="champ-link" href="#rsvp" data-cta="champ_rsvp" data-cta-loc="championship">RSVP Free</a>
+            </div>
           </div>
 
           <div class="championship-spec-grid">
             <div class="champ-stat">
-              <span class="champ-stat-label">Competitions</span>
-              <span class="champ-stat-val">1v1 + 2v2 Duos</span>
-              <span class="champ-stat-sub">Suggested $10 · Up to 16 Each</span>
-            </div>
-            <div class="champ-stat">
-              <span class="champ-stat-label">Match Rules</span>
-              <span class="champ-stat-val">5 Min + Golden Goal</span>
-              <span class="champ-stat-sub">Standard Assist · 1.0m Ball</span>
+              <span class="champ-stat-label">When</span>
+              <span class="champ-stat-val">1 to 7 PM</span>
+              <span class="champ-stat-sub">Doors 12:30 · Live music 2 PM</span>
             </div>
             <div class="champ-stat">
               <span class="champ-stat-label">Where</span>
               <span class="champ-stat-val">Claim 52 Brewing</span>
-              <span class="champ-stat-sub">232 Lincoln St, Eugene · Mezzanine</span>
+              <span class="champ-stat-sub">232 Lincoln St, Eugene</span>
             </div>
             <div class="champ-stat">
-              <span class="champ-stat-label">Live Stream</span>
-              <span class="champ-stat-val">Twitch &amp; YouTube</span>
-              <span class="champ-stat-sub">Free to Watch Online</span>
+              <span class="champ-stat-label">Brackets</span>
+              <span class="champ-stat-val">1v1 + 2v2</span>
+              <span class="champ-stat-sub">Up to 16 each · $10 at check-in</span>
+            </div>
+            <div class="champ-stat">
+              <span class="champ-stat-label">Format</span>
+              <span class="champ-stat-val">5 Min + Golden Goal</span>
+              <span class="champ-stat-sub">1.0 m ball · Standard assist</span>
             </div>
           </div>
+        </div>
+
+        <div class="championship-links-bar">
+          <div class="champ-stream-links">
+            <span class="champ-links-label">Watch live:</span>
+            <a class="champ-link" href="https://www.twitch.tv/valleyballsport" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
+              Twitch
+            </a>
+            <a class="champ-link" href="https://www.youtube.com/@valleyballwc" target="_blank" rel="noopener noreferrer">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              YouTube
+            </a>
+          </div>
+          <div class="champ-bar-actions">
+            <a class="champ-link" href="#dispatch" data-cta="not_local_dispatch" data-cta-loc="championship">Not local? Get updates</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GAMEPLAY (features) ==================== -->
+  <section class="band" id="gameplay">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--green">Gameplay</p>
+      <h2>Real Physics. Four Arenas.</h2>
+      <p class="lede" style="max-width:58ch">No canned animations. Every spike, slide, and save is a live physics collision.</p>
+      <ul class="feature-chips">
+        <li>1v1 or 2v2 on one screen</li>
+        <li>Gamepad, fight-stick or keyboard</li>
+        <li>Humans or AI in any slot</li>
+        <li>4 arenas</li>
+        <li>3 ball sizes</li>
+      </ul>
+
+      <!-- Multi-Camera Broadcast Console (Interactive 60fps Channel Switcher) -->
+      <div class="console-wrapper" id="broadcast-console">
+        <div class="console-topbar">
+          <div class="console-brand">
+            <span class="tally-dot"></span>
+            <span>MULTI-CAMERA PREVIEW // 60FPS</span>
+          </div>
+          <div class="console-status-group">
+            <div class="console-status-item">
+              <span class="tally-dot tally-dot--green"></span>
+              <span>UNSCRIPTED GAMEPLAY</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="console-monitor">
+          <video
+            id="console-video"
+            class="console-video"
+            loop
+            muted
+            playsinline
+            preload="none"
+            width="1920"
+            height="1080"
+            poster="img/v050_splitscreen_4p.png"
+          >
+            <source id="console-video-src" src="img/video_2v2_quad.mp4" type="video/mp4">
+          </video>
+
+          <div class="console-osd">
+            <div class="osd-top">
+              <span class="osd-tag osd-tag--live">IN-ENGINE CAPTURE</span>
+              <span class="osd-tag" id="osd-res-tag">1080P60</span>
+            </div>
+            <div class="osd-bottom">
+              <div class="osd-channel-meta">
+                <span class="osd-channel-title" id="osd-ch-title">CH 01 // QUAD SPLIT</span>
+                <span class="osd-channel-desc" id="osd-ch-desc">2v2 · Four players, one screen</span>
+              </div>
+              <div class="console-controls">
+                <button type="button" class="console-ctrl-btn" id="console-play-toggle" aria-label="Play Video">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                  <span id="console-play-label">PLAY</span>
+                </button>
+                <button type="button" class="console-ctrl-btn" id="console-fullscreen-btn" aria-label="Toggle Fullscreen">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+                  <span>FULLSCREEN</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Channel Production Switcher -->
+        <div class="console-switcher" role="tablist" aria-label="Broadcast Cameras">
+          <button type="button" class="switcher-btn active" role="tab" aria-selected="true" data-channel="ch1" data-src="img/video_2v2_quad.mp4" data-poster="img/v050_splitscreen_4p.png" data-title="CH 01 // QUAD SPLIT" data-desc="2v2 · Four players, one screen">
+            <div class="switcher-header">
+              <span class="switcher-tally"><span class="switcher-led"></span> CH 01</span>
+              <span class="switcher-keycap">KEY 1</span>
+            </div>
+            <span class="switcher-label">Quad Split</span>
+          </button>
+          <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-channel="ch2" data-src="img/video_cam_broadcast.mp4" data-poster="img/v050_hero_classic_valley.png" data-title="CH 02 // BROADCAST" data-desc="Full-court broadcast camera">
+            <div class="switcher-header">
+              <span class="switcher-tally"><span class="switcher-led"></span> CH 02</span>
+              <span class="switcher-keycap">KEY 2</span>
+            </div>
+            <span class="switcher-label">Broadcast</span>
+          </button>
+          <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-channel="ch3" data-src="img/video_cam_chase.mp4" data-poster="img/v050_cam_chase.png" data-title="CH 03 // PLAYER CHASE" data-desc="Over the shoulder · Sunset Coast">
+            <div class="switcher-header">
+              <span class="switcher-tally"><span class="switcher-led"></span> CH 03</span>
+              <span class="switcher-keycap">KEY 3</span>
+            </div>
+            <span class="switcher-label">Player Chase</span>
+          </button>
+          <button type="button" class="switcher-btn" role="tab" aria-selected="false" data-channel="ch4" data-src="img/video_cam_rim.mp4" data-poster="img/v050_cam_rim.png" data-title="CH 04 // RIM CAM" data-desc="Looking down through the ring">
+            <div class="switcher-header">
+              <span class="switcher-tally"><span class="switcher-led"></span> CH 04</span>
+              <span class="switcher-keycap">KEY 4</span>
+            </div>
+            <span class="switcher-label">Rim Cam</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="shots">
+        <figure class="shot">
+          <img src="img/v050_arena_frost.png" width="1920" height="1080" alt="A 2v2 match in Arena of Frost under a night aurora with falling snow" loading="lazy">
+          <figcaption>Arena of Frost</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/v050_arena_sunset_coast.png" width="1920" height="1080" alt="A diving save in Sunset Coast with palms and a beach crowd" loading="lazy">
+          <figcaption>Sunset Coast</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/v050_arena_valley_farm.png" width="1920" height="1080" alt="A 2v2 rally in Valley Farm with a red barn, a windmill and farm animals watching" loading="lazy">
+          <figcaption>Valley Farm</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/v050_victory_classic.png" width="1920" height="1080" alt="The winning team on the victory pedestal outside the arena with team banners and a trophy" loading="lazy">
+          <figcaption>Victory celebrations</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== THE DISPATCH: email updates ==================== -->
+  <section class="band band--signup" id="dispatch">
+    <div class="wrap">
+      <div class="signup-card">
+        <div class="signup-content">
+          <h2 id="dispatch-heading">Get Playtest &amp; Tournament Updates</h2>
+          <p>New builds, event dates, and stream alerts. No spam.</p>
+        </div>
+        <form class="signup-form" id="signup-dispatch" aria-labelledby="dispatch-heading" novalidate>
+          <div class="signup-input-wrap">
+            <label for="signup-email" class="visually-hidden">Email address</label>
+            <input type="email" id="signup-email" name="email" placeholder="you@example.com" required autocomplete="email" inputmode="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-describedby="dispatch-error">
+            <button type="submit" class="btn-signup">Sign Up</button>
+          </div>
+          <div class="signup-feedback signup-feedback--success" role="status">
+            ✓ You're on the list.
+          </div>
+          <div class="signup-feedback signup-feedback--error" id="dispatch-error" role="alert">
+            Please enter a valid email address.
+          </div>
+          <span class="signup-subnote">Ages 13+ · Unsubscribe anytime · <a href="/privacy/">Privacy</a></span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CUSTOMIZATION (no named characters: the roster stays internal for now) ==================== -->
+  <section class="band" id="customize">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--yellow">Customization</p>
+      <h2>Your Colors. Your Build. Your Hat.</h2>
+      <p class="lede">Every look plays exactly the same. Pick yours and let timing decide the match.</p>
+
+      <div class="custom-lobby-card">
+        <img class="custom-lobby-img" src="img/v050_menu_player_setup.png" width="1920" height="1080" alt="The 2v2 team setup screen: four athletes in team colors, each with a hat, build and controller slot" loading="lazy">
+        <div class="custom-grid">
+          <div class="custom-item">
+            <div class="custom-item-title"><span style="color:var(--spec-red)">01 //</span> 10 Team Colors</div>
+            <div class="swatch-row">
+              <div class="swatch" style="background:#D90429" title="Red"></div>
+              <div class="swatch" style="background:#1D4ED8" title="Blue"></div>
+              <div class="swatch" style="background:#FFD60A" title="Yellow"></div>
+              <div class="swatch" style="background:#15803D" title="Green"></div>
+              <div class="swatch" style="background:#8B5CF6" title="Purple"></div>
+              <div class="swatch" style="background:#EA580C" title="Orange"></div>
+              <div class="swatch" style="background:#06B6D4" title="Teal"></div>
+              <div class="swatch" style="background:#EC4899" title="Pink"></div>
+              <div class="swatch" style="background:#F8FAFC" title="White"></div>
+              <div class="swatch" style="background:#0F172A;border-color:rgba(255,255,255,.35)" title="Black"></div>
+            </div>
+          </div>
+          <div class="custom-item">
+            <div class="custom-item-title"><span style="color:var(--spec-cyan)">02 //</span> Home &amp; Away Kits</div>
+            <p class="custom-item-desc">Dark home or light away, so every rally stays readable.</p>
+          </div>
+          <div class="custom-item">
+            <div class="custom-item-title"><span style="color:var(--spec-green)">03 //</span> 3 Builds</div>
+            <p class="custom-item-desc">Classic, Masculine, or Feminine. Same speed, jump, and reach.</p>
+          </div>
+          <div class="custom-item">
+            <div class="custom-item-title"><span style="color:var(--spec-magenta)">04 //</span> 16 Hats</div>
+            <p class="custom-item-desc">Any hat with any color. None of them change your reach.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="headgear-showcase">
+        <div class="headgear-grid">
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/white_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Manager Classic Cap</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/black_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Sensor Visor</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/blue_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Wicketkeeper Helmet</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/red_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Gridiron Horns</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/green_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Terrace Montera</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/purple_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Silk Road Diadem</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/teal_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Wayfinder Cord</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/yellow_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Stadium Headset</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/orange_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Winged Courier Cap</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/pink_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Bleacher Hachimaki</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/v050_beanie_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Club Beanie</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/v050_regal_crown_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Regal Crown</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/v050_crystal_crown_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Crystal Crown</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/v050_sunset_aviators_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Sunset Aviators</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/v050_cap_aviators_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Cap + Aviators</div></div>
+          <div class="headgear-card"><img class="headgear-card-img" src="img/roster/v050_cap_backward_aviators_headgear.png" width="512" height="512" alt="" loading="lazy"><div class="headgear-name">Backwards Cap + Aviators</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PLAY IN PERSON: Monday playtests + RSVP ==================== -->
+  <section class="band band--championship" id="join">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--yellow">RSVP</p>
+      <h2>Come Play In Person</h2>
+      <div class="championship-card join-card">
+        <!-- Monday playtests: text is the Dec 7 default; initPlaytestSchedule shows the next one that has not ended -->
+        <div class="champ-playtests" id="playtests">
+          <span class="champ-playtests-dot" aria-hidden="true"></span>
+          <div class="champ-playtests-text">
+            <span class="champ-stat-label">Next Free Monday Playtest</span>
+            <strong data-pt-when>Mon, Dec 7 · 7 PM · The Wetlands Brew Pub (21+)</strong>
+            <span data-pt-detail>922 Garfield St, Eugene. Drop in and grab a controller. Dec 14 and Dec 21 venues coming soon.</span>
+          </div>
+          <a class="champ-link" href="#rsvp" data-cta="playtests_rsvp" data-cta-loc="playtests">RSVP for Mondays</a>
         </div>
 
         <!-- RSVP: posts to the "Valleyball Championship RSVP" Google Form (owned by valleyballdev@gmail.com). Field IDs are in initChampionshipRsvp below. -->
         <div class="champ-rsvp" id="rsvp">
           <div class="champ-rsvp-intro">
-            <span class="champ-stat-label">Registration &amp; Free RSVP</span>
+            <span class="champ-stat-label">Free RSVP</span>
             <h3 id="rsvp-heading">Coming to play or watch?</h3>
-            <p>Entering the Dec 27 1v1 or 2v2 brackets? Register on start.gg ($10 suggested competitor entry payable on site at check-in; select Pay at Venue with no card required online), and use the free RSVP form for spectators and Monday playtests.</p>
-            <div class="champ-rsvp-actions">
-              <a class="champ-link champ-link-primary" href="https://www.start.gg/tournament/the-inaugural-valleyball-championship/register" target="_blank" rel="noopener noreferrer" data-cta="startgg_register" data-cta-loc="championship_rsvp">
-                Register on start.gg <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in new tab)</span>
-              </a>
-            </div>
+            <p>Tell us what you're coming to. Bracket players still register on start.gg.</p>
           </div>
           <form class="champ-rsvp-form" id="rsvp-form" aria-labelledby="rsvp-heading" novalidate>
             <fieldset class="rsvp-roles" tabindex="-1" aria-describedby="rsvp-error">
@@ -1160,617 +1203,11 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             <div class="rsvp-actions-row">
               <button type="submit" class="btn-signup">RSVP Free</button>
             </div>
-            <div class="signup-feedback signup-feedback--success" role="status">You're on the list. Claim 52 Brewing (232 Lincoln St, Eugene, upstairs mezzanine) doors open at 12:30 PM PST on Sun, Dec 27.</div>
-            <p class="rsvp-note">All ages upstairs mezzanine at Claim 52 Brewing (13+ to compete; 232 Lincoln St, Eugene; Mon Dec 7 playtest at The Wetlands is 21+, Dec 14 and Dec 21 venues TBA). <a href="https://docs.google.com/forms/d/e/1FAIpQLSeI0lpm6mKgoU4tcKOp4piAQjMT7dfA45ASzIBizbM5y297zQ/viewform" target="_blank" rel="noopener noreferrer">Open direct RSVP form ↗</a> · <a href="/privacy/">Privacy</a></p>
+            <div class="signup-feedback signup-feedback--success" role="status">You're on the list. Doors open at 12:30 PM on Sun, Dec 27 at Claim 52 Brewing.</div>
+            <p class="rsvp-note"><a href="https://docs.google.com/forms/d/e/1FAIpQLSeI0lpm6mKgoU4tcKOp4piAQjMT7dfA45ASzIBizbM5y297zQ/viewform" target="_blank" rel="noopener noreferrer">Open the RSVP form directly ↗</a> · <a href="/privacy/">Privacy</a></p>
           </form>
         </div>
-
-        <div class="championship-links-bar">
-          <div class="champ-stream-links">
-            <span class="champ-links-label">Follow &amp; Watch Live:</span>
-            <a class="champ-link" href="https://www.twitch.tv/valleyballsport" target="_blank" rel="noopener noreferrer">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
-              Twitch
-            </a>
-            <a class="champ-link" href="https://www.youtube.com/@valleyballwc" target="_blank" rel="noopener noreferrer">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-              YouTube
-            </a>
-            <a class="champ-link" href="https://valleyball.org/links" target="_blank" rel="noopener noreferrer" data-cta="all_links" data-cta-loc="championship">All Links <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in new tab)</span></a>
-          </div>
-          <div class="champ-bar-actions">
-            <a class="champ-link champ-link-primary" href="https://www.start.gg/tournament/the-inaugural-valleyball-championship" target="_blank" rel="noopener noreferrer" data-cta="startgg_register" data-cta-loc="championship">
-              Register on start.gg <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in new tab)</span>
-            </a>
-            <a class="champ-link" href="#dispatch" data-cta="not_local_dispatch" data-cta-loc="championship">Not local? Join the Dispatch</a>
-          </div>
-        </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ==================== THE ONE RULE: LIGHT ==================== -->
-  <section class="band band--light" id="the-game">
-    <div class="wrap two">
-      <div>
-        <p class="eyebrow" style="color:#C14E4F">The Game // Unbroken Play</p>
-        <h2>Score, Swap, Keep Playing</h2>
-        <p class="lede">
-          Every goal counts, and nobody stops the clock. The moment the ball drops through the ring, target goals swap in real time. Momentum never breaks, and your opponent gets an immediate chance to answer back.
-        </p>
-        <p>
-          No resets, no dead time, and no sitting on a lead. Five minutes of play is five minutes
-          of unbroken, breathless competition. Still fighting in the scoring circle at 00:00? Clear-the-Circle keeps the buzzer live until the ball clears the zone, and ties jump straight into sudden-death Golden Goal overtime.
-        </p>
-      </div>
-
-      <!-- In-Engine Scoreboard Swap Telemetry Display -->
-      <div class="score-swap-card">
-        <div class="score-swap-header">
-          <span>Match Flow // Live Goal Swap</span>
-          <span style="color:#C14E4F">Zero Clock Stoppage</span>
-        </div>
-        <div class="score-swap-views">
-          <div class="score-view-pane">
-            <div class="pane-badge pane-badge--goal">01 // Goal In North</div>
-            <img src="sb_celebration.png" width="640" height="360" loading="lazy" alt="In-game goal clearance with the ball sailing through the goal arch and scoreboard advancing to 1 to 0">
-            <p class="pane-desc">Ball passes through the ring. Point awarded instantly without whistle or reset.</p>
-          </div>
-          <div class="score-view-pane">
-            <div class="pane-badge pane-badge--swap">02 // Instant Swap</div>
-            <img src="sb_end_close.png" width="640" height="360" loading="lazy" alt="In-game digital scoreboards inverting target indicator to Away Attacking Goal South without clock stoppage">
-            <p class="pane-desc">Target ends invert the same second. The hoop you scored in is now yours to defend.</p>
-          </div>
-        </div>
-        <div class="score-swap-caption">
-          Score in the ring and it immediately becomes yours to defend, without the ball ever leaving play.
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== PLAYABLE ROSTER & VALLEYBALL LOCKER ==================== -->
-  <section class="band" id="roster">
-    <div class="wrap">
-      <p class="eyebrow eyebrow--yellow">Playable Athletes // The 10 Colorways</p>
-      <h2>10 Athletes. 10 Accents. Identical Physics.</h2>
-      <p class="lede">
-        In Valleyball Versus, timing and court positioning decide every rally. All 10 kits share identical weight, sprint speed, jump height, and hitboxes, with zero stat tiers or pay-to-win perks.
-      </p>
-
-      <!-- Rainbow Lineup Banner -->
-      <div class="roster-wall-card">
-        <div class="roster-wall-img-wrap">
-          <img src="img/roster/group_rainbow_home.png" alt="The 10 Athletes of the Valleyball Rainbow assembled in spectral order on the arena court" loading="lazy">
-        </div>
-        <div class="roster-wall-meta">
-          <div style="display:flex;align-items:center;gap:10px">
-            <span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#10E56A;box-shadow:0 0 8px #10E56A"></span>
-            <span style="font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fff">10 Athlete Identities · 10 Accent Colorways</span>
-          </div>
-          <span style="font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--d-mute);text-transform:uppercase">100% Deterministic Rapier Physics · Uniform Mass</span>
-        </div>
-      </div>
-
-      <!-- Interactive Athlete Selector -->
-      <div class="roster-selector" id="athlete-selector">
-        <div class="roster-pills-wrap" role="tablist" aria-label="Select Athlete">
-          <button class="roster-pill active" role="tab" aria-selected="true" data-athlete="white" style="--pill-color:#F8FAFC">
-            <span class="roster-pill-dot"></span>
-            <span>01 White // John</span>
-          </button>
-          <button class="roster-pill" role="tab" aria-selected="false" data-athlete="black" style="--pill-color:#94A3B8">
-            <span class="roster-pill-dot"></span>
-            <span>02 Black // Umpire</span>
-          </button>
-          <button class="roster-pill" role="tab" aria-selected="false" data-athlete="blue" style="--pill-color:#1D4ED8">
-            <span class="roster-pill-dot"></span>
-            <span>03 Blue // Bhavin</span>
-          </button>
-          <button class="roster-pill" role="tab" aria-selected="false" data-athlete="red" style="--pill-color:#D90429">
-            <span class="roster-pill-dot"></span>
-            <span>04 Red // Malik</span>
-          </button>
-          <button class="roster-pill" role="tab" aria-selected="false" data-athlete="green" style="--pill-color:#15803D">
-            <span class="roster-pill-dot"></span>
-            <span>05 Green // Tupac</span>
-          </button>
-          <button class="roster-pill" role="tab" aria-selected="false" data-athlete="purple" style="--pill-color:#8B5CF6">
-            <span class="roster-pill-dot"></span>
-            <span>06 Purple // Parisa</span>
-          </button>
-          <button class="roster-pill" role="tab" aria-selected="false" data-athlete="teal" style="--pill-color:#06B6D4">
-            <span class="roster-pill-dot"></span>
-            <span>07 Teal // Kahu</span>
-          </button>
-          <button class="roster-pill" role="tab" aria-selected="false" data-athlete="yellow" style="--pill-color:#FFD60A">
-            <span class="roster-pill-dot"></span>
-            <span>08 Yellow // Catarina</span>
-          </button>
-          <button class="roster-pill" role="tab" aria-selected="false" data-athlete="orange" style="--pill-color:#EA580C">
-            <span class="roster-pill-dot"></span>
-            <span>09 Orange // Vinny</span>
-          </button>
-          <button class="roster-pill" role="tab" aria-selected="false" data-athlete="pink" style="--pill-color:#EC4899">
-            <span class="roster-pill-dot"></span>
-            <span>10 Pink // Kimi</span>
-          </button>
-        </div>
-
-        <!-- Detail Card Display -->
-        <div class="athlete-detail" id="athlete-card" style="--active-color:#F8FAFC">
-          <div class="athlete-detail-visual">
-            <div class="athlete-color-glow" id="athlete-glow"></div>
-            <img id="athlete-img" src="img/roster/white_action.png" alt="John Valleyball Action Pose in Game Engine" loading="lazy">
-          </div>
-          <div class="athlete-detail-info">
-            <div class="athlete-tagline" id="athlete-tagline">
-              <span>01 // White Accent Kit</span>
-            </div>
-            <h3 class="athlete-title-main" id="athlete-name">John Valleyball</h3>
-            <div class="athlete-role-badge" id="athlete-role">#1 VALLEYBALL // Home Dark Kit (#383B42)</div>
-
-            <div class="athlete-metrics-row">
-              <div class="metric-box">
-                <span class="metric-label">Physics Balance</span>
-                <span class="metric-val">100% Equal Speed &amp; Bounce</span>
-              </div>
-              <div class="metric-box">
-                <span class="metric-label">Hitbox &amp; Reach</span>
-                <span class="metric-val">100% Uniform Regulation</span>
-              </div>
-              <div class="metric-box">
-                <span class="metric-label">Default Silhouette</span>
-                <span class="metric-val" id="athlete-lineage">Classic Silhouette</span>
-              </div>
-            </div>
-
-            <div class="athlete-tech-block">
-              <span class="tech-label" id="athlete-tech-title">Signature Headwear // Manager Classic Cap</span>
-              <p class="tech-desc" id="athlete-tech-desc">Six-panel white cap with curved bill, league globe mark, and dark trim. Purely visual with zero hitbox change.</p>
-            </div>
-
-            <blockquote class="athlete-quote-box" id="athlete-quote">
-              Classic pickup captain look built for sharp contrast against the dark home jersey.
-            </blockquote>
-
-            <div class="athlete-cta-actions">
-              <a class="btn-athlete-lore" id="athlete-lore-link" href="https://valleyball.org/athletes.html#athlete-white" target="_blank" rel="noopener" data-cta="athlete_lore" data-cta-loc="roster">
-                View All 10 Athlete Kits on valleyball.org ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ==================== THE VALLEYBALL LOCKER (LIVE IN v0.5.0) ==================== -->
-      <div class="locker-section">
-        <p class="eyebrow eyebrow--cyan">Live in v0.5.0 // The Valleyball Locker</p>
-        <h2>17 Headwear Styles. Zero Collision Impact.</h2>
-        <p class="lede" style="max-width:62ch">
-          Customize your athlete in the lobby with all 10 signature headwear pieces plus 7 expanded favorites including Club Beanie, Regal Crown, Crystal Crown, Sunset Aviators, and Cap + Aviators. Every hat is purely visual with zero impact on ball collisions or reach, keeping every match 100% fair.
-        </p>
-
-        <!-- Modular Headwear Highlightable Card Stack -->
-        <div class="headgear-showcase">
-          <div class="headgear-grid">
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/white_headgear.png" width="512" height="512" alt="Manager Classic Cap" loading="lazy">
-              <div class="headgear-name">Manager Classic Cap</div>
-              <div class="headgear-tag">White // John</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/black_headgear.png" width="512" height="512" alt="Sensor VISOR" loading="lazy">
-              <div class="headgear-name">Sensor VISOR</div>
-              <div class="headgear-tag">Black // Umpire Bot</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/blue_headgear.png" width="512" height="512" alt="Wicketkeeper Helmet" loading="lazy">
-              <div class="headgear-name">Wicketkeeper Helmet</div>
-              <div class="headgear-tag">Blue // Bhavin</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/red_headgear.png" width="512" height="512" alt="Gridiron Horns" loading="lazy">
-              <div class="headgear-name">Gridiron Horns</div>
-              <div class="headgear-tag">Red // Malik</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/green_headgear.png" width="512" height="512" alt="Terrace Montera" loading="lazy">
-              <div class="headgear-name">Terrace Montera</div>
-              <div class="headgear-tag">Green // Tupac</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/purple_headgear.png" width="512" height="512" alt="Silk Road Diadem" loading="lazy">
-              <div class="headgear-name">Silk Road Diadem</div>
-              <div class="headgear-tag">Purple // Parisa</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/teal_headgear.png" width="512" height="512" alt="Wayfinder Cord" loading="lazy">
-              <div class="headgear-name">Wayfinder Cord</div>
-              <div class="headgear-tag">Teal // Kahu</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/yellow_headgear.png" width="512" height="512" alt="Stadium Headset" loading="lazy">
-              <div class="headgear-name">Stadium Headset</div>
-              <div class="headgear-tag">Yellow // Catarina</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/orange_headgear.png" width="512" height="512" alt="Winged Courier Cap" loading="lazy">
-              <div class="headgear-name">Winged Courier Cap</div>
-              <div class="headgear-tag">Orange // Vinny</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/pink_headgear.png" width="512" height="512" alt="Bleacher Hachimaki" loading="lazy">
-              <div class="headgear-name">Bleacher Hachimaki</div>
-              <div class="headgear-tag">Pink // Kimi</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/v050_beanie_headgear.png" width="512" height="512" alt="Club Beanie" loading="lazy">
-              <div class="headgear-name">Club Beanie</div>
-              <div class="headgear-tag">v0.5.0 // Open Rack</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/v050_regal_crown_headgear.png" width="512" height="512" alt="Regal Crown" loading="lazy">
-              <div class="headgear-name">Regal Crown</div>
-              <div class="headgear-tag">v0.5.0 // Open Rack</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/v050_crystal_crown_headgear.png" width="512" height="512" alt="Crystal Crown" loading="lazy">
-              <div class="headgear-name">Crystal Crown</div>
-              <div class="headgear-tag">v0.5.0 // Open Rack</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/v050_sunset_aviators_headgear.png" width="512" height="512" alt="Sunset Aviators" loading="lazy">
-              <div class="headgear-name">Sunset Aviators</div>
-              <div class="headgear-tag">v0.5.0 // Open Rack</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/v050_cap_aviators_headgear.png" width="512" height="512" alt="Cap + Aviators" loading="lazy">
-              <div class="headgear-name">Cap + Aviators</div>
-              <div class="headgear-tag">v0.5.0 // Open Rack</div>
-            </div>
-            <div class="headgear-card">
-              <img class="headgear-card-img" src="img/roster/v050_cap_backward_aviators_headgear.png" width="512" height="512" alt="Backwards Cap + Aviators" loading="lazy">
-              <div class="headgear-name">Backwards Cap + Shades</div>
-              <div class="headgear-tag">v0.5.0 // Open Rack</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 3 Competitive Integrity Commitments -->
-        <div class="locker-commitments">
-          <div class="commitment-card" style="border-left:3px solid var(--spec-cyan)">
-            <span style="font-family:var(--mono);font-size:10px;color:var(--spec-cyan);letter-spacing:.2em;text-transform:uppercase">01 // Purely Cosmetic</span>
-            <div class="commitment-title">Zero Hitbox Change</div>
-            <p class="commitment-desc">Headwear is purely visual. Equipping a visor, helmet, or cap never changes your reach, bounce, or collision shape.</p>
-          </div>
-          <div class="commitment-card" style="border-left:3px solid var(--spec-yellow)">
-            <span style="font-family:var(--mono);font-size:10px;color:var(--spec-yellow);letter-spacing:.2em;text-transform:uppercase">02 // Fair Competition</span>
-            <div class="commitment-title">Tournament Legal Always</div>
-            <p class="commitment-desc">Every kit and headwear option plays identically on court, so you pick what looks best without giving up an edge.</p>
-          </div>
-          <div class="commitment-card" style="border-left:3px solid var(--spec-magenta)">
-            <span style="font-family:var(--mono);font-size:10px;color:var(--spec-magenta);letter-spacing:.2em;text-transform:uppercase">03 // Visual Variety</span>
-            <div class="commitment-title">17 Hats &amp; 10 Kits</div>
-            <p class="commitment-desc">Mix any of the 10 colorways and 17 headwear styles with Home Dark or Away Light uniforms across all three athlete builds.</p>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ==================== THE DISPATCH // PLAYTEST & RELEASE SIGNUP ==================== -->
-  <section class="band band--signup" id="dispatch">
-    <div class="wrap">
-      <div class="signup-card">
-        <div class="signup-content">
-          <p class="eyebrow eyebrow--cyan" style="justify-content:center">The Valleyball Dispatch // Updates &amp; Tournaments</p>
-          <h2 id="dispatch-heading">Get Playtest &amp; Tournament Updates</h2>
-          <p>
-            Get tournament stream alerts, new build drops, and playtest dates in your inbox. No spam, unsubscribe anytime.
-          </p>
-        </div>
-        <form class="signup-form" id="signup-dispatch" aria-labelledby="dispatch-heading" novalidate>
-          <div class="signup-input-wrap">
-            <label for="signup-email" class="visually-hidden">Email address</label>
-            <input type="email" id="signup-email" name="email" placeholder="athlete@example.com" required autocomplete="email" inputmode="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="send" aria-describedby="dispatch-error">
-            <button type="submit" class="btn-signup">Join Dispatch</button>
-          </div>
-          <div class="signup-feedback signup-feedback--success" role="status">
-            ✓ You're on the roster. Next major playtest and build drop lands in your inbox.
-          </div>
-          <div class="signup-feedback signup-feedback--error" id="dispatch-error" role="alert">
-            Please enter a valid email address.
-          </div>
-          <span class="signup-subnote">No marketing spam · Only major playtest and tournament announcements · Ages 13+ · <a href="/privacy/">Privacy</a></span>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== TEAM & ATHLETE CUSTOMIZATION ==================== -->
-  <section class="band" id="customization">
-    <div class="wrap">
-      <p class="eyebrow eyebrow--cyan">Poster Ink &amp; Chalk Menus // 2v2 Team Loadouts &amp; 4 Arenas</p>
-      <h2>Your Squad. Your Colors. Your Arena.</h2>
-      <p class="lede" style="max-width:60ch">
-        Configure 1v1 duels or full 2v2 squads right from the redesigned Poster Ink &amp; Chalk Setup Lobby. High-contrast Home and Away kits keep every rally readable, with 17 headwear styles, 4 arena environments, 4-controller assignment, fighting-pad D-Pad mode, and selectable ball sizes.
-      </p>
-
-      <!-- Match Lobby Visual -->
-      <div class="custom-lobby-card">
-        <img class="custom-lobby-img" src="img/v050_menu_player_setup.png" width="1920" height="1080" alt="Valleyball Versus v0.5.0 Poster Ink and Chalk 2v2 Player Setup Lobby showing 4 cel-shaded athletes, team colorways, headwear, and controller slots" loading="lazy">
-        <div class="custom-grid">
-          <div class="custom-item">
-            <div class="custom-item-title">
-              <span style="color:var(--spec-cyan)">01 //</span> 2v2 Team Formations
-            </div>
-            <p class="custom-item-desc">Assemble 4-athlete rosters across Team 1 (Home) and Team 2 (Away), assigning human controllers or configurable AI difficulty per slot.</p>
-          </div>
-
-          <div class="custom-item">
-            <div class="custom-item-title">
-              <span style="color:var(--spec-yellow)">02 //</span> 10 Team Colorways
-            </div>
-            <p class="custom-item-desc">Pick from 10 athlete accent colors (Red, Blue, Yellow, Green, Purple, Orange, Teal, Pink, White, Black):</p>
-            <div class="swatch-row">
-              <div class="swatch" style="background:#D90429" title="Red"></div>
-              <div class="swatch" style="background:#1D4ED8" title="Blue"></div>
-              <div class="swatch" style="background:#FFD60A" title="Yellow"></div>
-              <div class="swatch" style="background:#15803D" title="Green"></div>
-              <div class="swatch" style="background:#8B5CF6" title="Purple"></div>
-              <div class="swatch" style="background:#EA580C" title="Orange"></div>
-              <div class="swatch" style="background:#06B6D4" title="Teal"></div>
-              <div class="swatch" style="background:#EC4899" title="Pink"></div>
-              <div class="swatch" style="background:#F8FAFC" title="White"></div>
-              <div class="swatch" style="background:#0F172A;border-color:rgba(255,255,255,.35)" title="Black"></div>
-            </div>
-          </div>
-
-          <div class="custom-item">
-            <div class="custom-item-title">
-              <span style="color:var(--spec-green)">03 //</span> 3 Athletic Silhouettes
-            </div>
-            <p class="custom-item-desc">Pick Classic, Masculine, or Feminine builds. All three share 100% identical speed, jump height, hitboxes, and collision physics.</p>
-          </div>
-
-          <div class="custom-item">
-            <div class="custom-item-title">
-              <span style="color:var(--spec-magenta)">04 //</span> 4 Arenas &amp; 3 Ball Specs
-            </div>
-            <p class="custom-item-desc">Switch live between Classic Valley, Arena of Frost, Sunset Coast, and Valley Farm, and choose the 1.0m Medium Ball, 0.4m Foot Ball, or 1.5m Big Ball.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== WHAT IT LOOKS LIKE: DARK ==================== -->
-  <section class="band" id="gameplay">
-    <div class="wrap">
-      <p class="eyebrow eyebrow--green">Poster Cel Visuals // v0.5.0 in action</p>
-      <h2>Real Physics. Honest Momentum. Four Distinct Arenas.</h2>
-      <p class="lede" style="max-width:58ch">
-        Traditional sports games rely on canned animations and magnetic ball-snapping. Valleyball strips all of that away. Every hold-to-release Power Spike, slide tackle, and diving save is a live 60 Hz physics collision, now rendered in crisp Poster Cel across four selectable environments.
-      </p>
-
-      <!-- Multi-Camera Broadcast Console (Interactive 60fps Channel Switcher) -->
-      <div class="console-wrapper" id="broadcast-console">
-        <div class="console-topbar">
-          <div class="console-brand">
-            <span class="tally-dot"></span>
-            <span>MULTI-CAMERA PREVIEW // 60FPS MATCH FEED</span>
-          </div>
-          <div class="console-status-group">
-            <div class="console-status-item">
-              <span class="tally-dot tally-dot--green"></span>
-              <span>REAL-TIME PHYSICS · 60HZ</span>
-            </div>
-            <div class="console-status-item">
-              <span>UNSCRIPTED GAMEPLAY</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="console-monitor">
-          <video
-            id="console-video"
-            class="console-video"
-            loop
-            muted
-            playsinline
-            preload="none"
-            width="1920"
-            height="1080"
-            poster="img/v050_splitscreen_4p.png"
-          >
-            <source id="console-video-src" src="img/video_2v2_quad.mp4" type="video/mp4">
-          </video>
-
-          <div class="console-osd">
-            <div class="osd-top">
-              <span class="osd-tag osd-tag--live">IN-ENGINE CAPTURE</span>
-              <span class="osd-tag" id="osd-res-tag">1080P60 · REAL PHYSICS</span>
-            </div>
-            <div class="osd-bottom">
-              <div class="osd-channel-meta">
-                <span class="osd-channel-title" id="osd-ch-title">CH 01 // QUAD SPLIT (4 ATHLETES)</span>
-                <span class="osd-channel-desc" id="osd-ch-desc">4-Player 2v2 Synced Perspectives · Shared Screen</span>
-              </div>
-              <div class="console-controls">
-                <button type="button" class="console-ctrl-btn" id="console-play-toggle" aria-label="Play Video">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-                  <span id="console-play-label">PLAY</span>
-                </button>
-                <button type="button" class="console-ctrl-btn" id="console-fullscreen-btn" aria-label="Toggle Fullscreen">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
-                  <span>FULLSCREEN</span>
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4-Channel Production Switcher -->
-        <div class="console-switcher" role="tablist" aria-label="Broadcast Cameras">
-          <button
-            type="button"
-            class="switcher-btn active"
-            role="tab"
-            aria-selected="true"
-            data-channel="ch1"
-            data-src="img/video_2v2_quad.mp4"
-            data-poster="img/v050_splitscreen_4p.png"
-            data-title="CH 01 // QUAD SPLIT (4 ATHLETES)"
-            data-desc="4-Player 2v2 Synced Perspectives · 0 Latency Quad-Feed"
-          >
-            <div class="switcher-header">
-              <span class="switcher-tally"><span class="switcher-led"></span> CH 01</span>
-              <span class="switcher-keycap">KEY 1</span>
-            </div>
-            <span class="switcher-label">Quad Split-Screen</span>
-            <span class="switcher-sub">All 4 athletes rendered in synchronized split-view with zero latency.</span>
-          </button>
-
-          <button
-            type="button"
-            class="switcher-btn"
-            role="tab"
-            aria-selected="false"
-            data-channel="ch2"
-            data-src="img/video_cam_broadcast.mp4"
-            data-poster="img/v050_hero_classic_valley.png"
-            data-title="CH 02 // STADIUM BROADCAST"
-            data-desc="Elevation 28.4M · Full Court Broadcast Tracking"
-          >
-            <div class="switcher-header">
-              <span class="switcher-tally"><span class="switcher-led"></span> CH 02</span>
-              <span class="switcher-keycap">KEY 2</span>
-            </div>
-            <span class="switcher-label">Stadium Broadcast</span>
-            <span class="switcher-sub">Wide-angle dynamic tracking camera showing full-arena court flow.</span>
-          </button>
-
-          <button
-            type="button"
-            class="switcher-btn"
-            role="tab"
-            aria-selected="false"
-            data-channel="ch3"
-            data-src="img/video_cam_chase.mp4"
-            data-poster="img/v050_cam_chase.png"
-            data-title="CH 03 // PLAYER CHASE"
-            data-desc="Over-The-Shoulder Dynamic Chase · Sunset Coast Arena"
-          >
-            <div class="switcher-header">
-              <span class="switcher-tally"><span class="switcher-led"></span> CH 03</span>
-              <span class="switcher-keycap">KEY 3</span>
-            </div>
-            <span class="switcher-label">Player Chase Cam</span>
-            <span class="switcher-sub">Tight over-the-shoulder perspective during high-velocity dives & spikes.</span>
-          </button>
-
-          <button
-            type="button"
-            class="switcher-btn"
-            role="tab"
-            aria-selected="false"
-            data-channel="ch4"
-            data-src="img/video_cam_rim.mp4"
-            data-poster="img/v050_cam_rim.png"
-            data-title="CH 04 // RIM CONTEST"
-            data-desc="Overhead Torus Hoop Apex: 4.8M · Aerial Scramble Perspective"
-          >
-            <div class="switcher-header">
-              <span class="switcher-tally"><span class="switcher-led"></span> CH 04</span>
-              <span class="switcher-keycap">KEY 4</span>
-            </div>
-            <span class="switcher-label">Rim Contest Cam</span>
-            <span class="switcher-sub">Overhead ring camera looking straight down into aerial clearances & goals.</span>
-          </button>
-        </div>
-      </div>
-
-      <div class="shots">
-        <!-- Wide 2v2 Quad Splitscreen Shot -->
-        <figure class="shot shot--wide">
-          <span class="badge-live-gif" style="color:var(--spec-cyan);border-color:rgba(0,229,255,.4)">v0.5.0 Poster Cel · 4P Quad Split-Screen</span>
-          <img src="img/v050_splitscreen_4p.png" width="1920" height="1080" alt="Valleyball Versus v0.5.0 4-player 2v2 quad splitscreen local multiplayer in Poster Cel mode" loading="lazy">
-          <figcaption>4-athlete 2v2 local multiplayer capped cleanly to 60 FPS and 1080p: synchronized quad perspectives and zero latency.</figcaption>
-        </figure>
-
-        <!-- Hero Classic Valley Rally -->
-        <figure class="shot">
-          <span class="badge-live-gif">Classic Valley · Poster Cel</span>
-          <img src="img/v050_hero_classic_valley.png" width="1920" height="1080" alt="2v2 Poster Cel rally in Classic Valley showing white outlined goal collars and high-contrast Black vs White athletes" loading="lazy">
-          <figcaption>Crisp Poster Cel shading, white outlined goal collars, and high-contrast Black vs White team readability</figcaption>
-        </figure>
-
-        <!-- 4-Arena Live Tour GIF -->
-        <figure class="shot">
-          <span class="badge-live-gif">4 Arena Environments Loop</span>
-          <img src="img/v050_four_arenas.gif" width="560" height="315" alt="Live gameplay loop switching across Classic Valley, Arena of Frost, Sunset Coast, and Valley Farm" loading="lazy">
-          <figcaption>Switch live in Match Rules: Classic Valley, Arena of Frost, Sunset Coast, and Valley Farm</figcaption>
-        </figure>
-
-        <!-- Arena of Frost -->
-        <figure class="shot">
-          <span class="badge-live-gif">Arena of Frost</span>
-          <img src="img/v050_arena_frost.png" width="1920" height="1080" alt="Valleyball 2v2 match in Arena of Frost with night aurora, snowy peaks, falling snow, and cheering winter crowd" loading="lazy">
-          <figcaption>Arena of Frost: night aurora, ridged icy peaks, falling snow, and cheering winter onlookers</figcaption>
-        </figure>
-
-        <!-- Sunset Coast -->
-        <figure class="shot">
-          <span class="badge-live-gif">Sunset Coast</span>
-          <img src="img/v050_arena_sunset_coast.png" width="1920" height="1080" alt="Valleyball 2v2 diving save in Sunset Coast with coral amber sunset sky, palms, and beach spectators" loading="lazy">
-          <figcaption>Sunset Coast: coral-amber sunset skyline, cel-shaded surf, palms, and boardwalk beach crowd</figcaption>
-        </figure>
-
-        <!-- Valley Farm -->
-        <figure class="shot">
-          <span class="badge-live-gif">Valley Farm</span>
-          <img src="img/v050_arena_valley_farm.png" width="1920" height="1080" alt="Valleyball 2v2 rally in Valley Farm featuring a red barn, spinning windmill, and cheering farm animal spectators" loading="lazy">
-          <figcaption>Valley Farm: sunlit rolling pastures, classic red barn, windmill, and cheering farm animals</figcaption>
-        </figure>
-
-        <!-- Exterior 2-Team Victory Showcase -->
-        <figure class="shot">
-          <span class="badge-live-gif">Exterior 2-Team Victory Showcase</span>
-          <img src="img/v050_victory_classic.png" width="1920" height="1080" alt="v0.5.0 exterior 2-team Victory showcase with winning-team pedestal, flapping team banners, procedural trophy, and flanking stats" loading="lazy">
-          <figcaption>12 scenic exterior victory vantages, winning-team pedestals, wind-animated banners, and dozens of procedural prizes</figcaption>
-        </figure>
-      </div>
-
-      <!-- Redesigned 2x2 Desktop Feature Grid with Rainbow Spectral Accents -->
-      <div class="beats-grid">
-        <div class="beat-card beat-card--1">
-          <div class="beat-num">01 // Poster Cel &amp; 4 Arenas</div>
-          <h3>Bold art. Four worlds.</h3>
-          <p>Valleyball v0.5.0 introduces crisp Poster Cel shading (with a live Standard toggle in Settings), Poster Ink &amp; Chalk menus, and four selectable environments: Classic Valley, Arena of Frost, Sunset Coast, and Valley Farm.</p>
-        </div>
-
-        <div class="beat-card beat-card--2">
-          <div class="beat-num">02 // Spikes &amp; Buzzer Drama</div>
-          <h3>Hold, release, clear the circle</h3>
-          <p>Charge a hold-to-release Power Spike against quick Volleys and Kicks on reworked hip and ankle physics. When the clock hits 00:00, the Clear-the-Circle buzzer rule keeps play alive until the ball clears both scoring circles.</p>
-        </div>
-
-        <div class="beat-card beat-card--3">
-          <div class="beat-num">03 // 17 Headwear Styles &amp; 2v2</div>
-          <h3>Four athletes. Infinite chaos.</h3>
-          <p>Pair 10 team colorways and 17 purely cosmetic headwear styles across three builds, then jump into 60 FPS quad split-screen or broadcast camera matches with up to 4 USB gamepads or arcade fight-sticks.</p>
-        </div>
-
-        <div class="beat-card beat-card--4">
-          <div class="beat-num">04 // Exterior Victory &amp; Telemetry</div>
-          <h3>Celebrate like a real sport</h3>
-          <p>Post-match celebrations sweep outside the arena to 12 scenic vantages with winning-team pedestals, flapping team banners, dozens of procedural prizes, 34 animations, and full Hustle Board match stats.</p>
-        </div>
-      </div>
-
     </div>
   </section>
 
@@ -1785,17 +1222,17 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         </div>
       </div>
       <nav class="foot-links" aria-label="Footer">
-        <a href="https://valleyball.org/#principles" target="_blank" rel="noopener">Principles ↗</a>
-        <a href="https://www.reddit.com/r/valleyballversus/" target="_blank" rel="noopener">Reddit r/valleyballversus ↗</a>
+        <a href="https://valleyball.org/#rules" target="_blank" rel="noopener">Rules ↗</a>
+        <a href="https://www.reddit.com/r/valleyballversus/" target="_blank" rel="noopener">Reddit ↗</a>
         <a href="https://www.youtube.com/@valleyballwc" target="_blank" rel="noopener">YouTube ↗</a>
         <a href="https://www.twitch.tv/valleyballsport" target="_blank" rel="noopener">Twitch ↗</a>
         <a href="https://www.tiktok.com/@valleyballthesport" target="_blank" rel="noopener">TikTok ↗</a>
         <a href="https://www.instagram.com/valleyballsport/" target="_blank" rel="noopener">Instagram ↗</a>
         <a href="https://bsky.app/profile/valleyball.bsky.social" target="_blank" rel="noopener">Bluesky ↗</a>
-        <a href="https://valleyball.org" target="_blank" rel="noopener">valleyball.org ↗</a>
+        <a href="https://valleyball.org/links" target="_blank" rel="noopener">All Links ↗</a>
         <a href="/privacy/">Privacy</a>
       </nav>
-      <div class="foot-meta">© 2026 Valleyball. All rights reserved. · Valleyball Versus v0.5.0 · Eugene, OR · Road to Dec 27 Championship</div>
+      <div class="foot-meta">© 2026 Valleyball. All rights reserved. · Valleyball Versus v0.5.0</div>
     </div>
   </footer>
 
@@ -2087,180 +1524,22 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   });
 })();
 
-// ==================== ROSTER ATHLETE SELECTOR ====================
-(function initRosterSelector() {
-  const athletes = {
-    white: {
-      color: '#F8FAFC',
-      tag: '01 // White Accent Kit',
-      name: 'John Valleyball',
-      role: '#1 VALLEYBALL // Home Dark Kit (#383B42)',
-      lineage: 'Classic Silhouette',
-      img: 'img/roster/white_action.png',
-      techTitle: 'Signature Headwear // Manager Classic Cap',
-      techDesc: 'Six-panel white cap with curved bill, league globe mark, and dark trim. Purely visual with zero hitbox change.',
-      quote: 'Classic pickup captain look built for sharp contrast against the dark home jersey.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-white'
-    },
-    black: {
-      color: '#94A3B8',
-      tag: '02 // Black Accent Kit',
-      name: 'Umpire Bot',
-      role: '#0 UMPIRE // Away Light Kit (#FFFFFF)',
-      lineage: 'Classic Silhouette',
-      img: 'img/roster/black_action.png',
-      techTitle: 'Signature Headwear // Sensor VISOR',
-      techDesc: 'Slim matte-black eye band with a glowing cool-white scanner slit and brow mark. Purely visual with zero hitbox change.',
-      quote: 'Monochrome officiating kit with zero whistles, suited up for full-contact court play.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-black'
-    },
-    blue: {
-      color: '#1D4ED8',
-      tag: '03 // Blue Accent Kit',
-      name: 'Bhavin Bhasin',
-      role: '#3 BHASIN // Away Light Kit (#FFFFFF)',
-      lineage: 'Masculine Silhouette',
-      img: 'img/roster/blue_action.png',
-      techTitle: 'Signature Headwear // Wicketkeeper Helmet',
-      techDesc: 'Royal-blue cricket helmet tilted back off the brow with ear marks and chin grille. Purely visual with zero hitbox change.',
-      quote: 'Inspired by cricket wicketkeeping, pairing bold cobalt trim with the white away uniform.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-blue'
-    },
-    red: {
-      color: '#D90429',
-      tag: '04 // Red Accent Kit',
-      name: 'Malik Modou',
-      role: '#10 MODOU // Home Dark Kit (#383B42)',
-      lineage: 'Masculine Silhouette',
-      img: 'img/roster/red_action.png',
-      techTitle: 'Signature Headwear // Gridiron Horns',
-      techDesc: 'Open-face crimson football helmet with twin stripes, double-bar guard, and short ear horns. Purely visual with zero hitbox change.',
-      quote: 'Full-contact gridiron helmet paired with bright crimson club hands and cleats.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-red'
-    },
-    green: {
-      color: '#15803D',
-      tag: '05 // Green Accent Kit',
-      name: 'Tupac Quispe',
-      role: '#5 QUISPE // Home Dark Kit (#383B42)',
-      lineage: 'Classic Silhouette',
-      img: 'img/roster/green_action.png',
-      techTitle: 'Signature Headwear // Terrace Montera',
-      techDesc: 'Forest-green Andean montera hat with flat upturned brim, beaded trim, and league mark. Purely visual with zero hitbox change.',
-      quote: 'Andean highland hat inspiration paired with clean forest-green trim on the dark home jersey.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-green'
-    },
-    purple: {
-      color: '#8B5CF6',
-      tag: '06 // Purple Accent Kit',
-      name: 'Parisa Shirin',
-      role: '#8 SHIRIN // Away Light Kit (#FFFFFF)',
-      lineage: 'Feminine Silhouette',
-      img: 'img/roster/purple_action.png',
-      techTitle: 'Signature Headwear // Silk Road Diadem',
-      techDesc: 'Slim metallic band with three rounded petals, pearl details, and violet jewels. Purely visual with zero hitbox change.',
-      quote: 'Sharp violet trim on the white away kit, easy to spot across long airborne rallies.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-purple'
-    },
-    teal: {
-      color: '#06B6D4',
-      tag: '07 // Teal Accent Kit',
-      name: 'Kahu Manaaki',
-      role: '#6 MANAAKI // Home Dark Kit (#383B42)',
-      lineage: 'Masculine Silhouette',
-      img: 'img/roster/teal_action.png',
-      techTitle: 'Signature Headwear // Wayfinder Cord',
-      techDesc: 'Wide teal headband with twin trailing cords knotted at the back and a jade toki pendant. Purely visual with zero hitbox change.',
-      quote: 'Pacific wayfinding style with bright cyan-teal accents and a greenstone toki toggle.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-teal'
-    },
-    yellow: {
-      color: '#FFD60A',
-      tag: '08 // Yellow Accent Kit',
-      name: 'Doña Catarina Sol',
-      role: '#7 SOL // Home Dark Kit (#383B42)',
-      lineage: 'Feminine Silhouette',
-      img: 'img/roster/yellow_action.png',
-      techTitle: 'Signature Headwear // Stadium Headset',
-      techDesc: 'Golden broadcast headset with league-marked ear cups, boom mic, and marigold accent. Purely visual with zero hitbox change.',
-      quote: 'Bright gold announcer headphones with a marigold flower accent that pop against the dark home kit.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-yellow'
-    },
-    orange: {
-      color: '#EA580C',
-      tag: '09 // Orange Accent Kit',
-      name: 'Vinny Valerius',
-      role: '#9 VALERIUS // Away Light Kit (#FFFFFF)',
-      lineage: 'Classic Silhouette',
-      img: 'img/roster/orange_action.png',
-      techTitle: 'Signature Headwear // Winged Courier Cap',
-      techDesc: 'Low runner cap worn backwards with flipped bill, swept side fins, and league mark. Purely visual with zero hitbox change.',
-      quote: 'High-visibility orange runner kit built around a reversed cap on the light away uniform.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-orange'
-    },
-    pink: {
-      color: '#EC4899',
-      tag: '10 // Pink Accent Kit',
-      name: 'Kimi Kizuna',
-      role: '#2 KIZUNA // Away Light Kit (#FFFFFF)',
-      lineage: 'Feminine Silhouette',
-      img: 'img/roster/pink_action.png',
-      techTitle: 'Signature Headwear // Bleacher Hachimaki',
-      techDesc: 'Bright pink headband with a canted league-marked front panel and knotted back. Purely visual with zero hitbox change.',
-      quote: 'Inspired by Japanese stadium cheering sections, pairing vivid pink trim with the white away kit.',
-      loreUrl: 'https://valleyball.org/athletes.html#athlete-pink'
-    }
-  };
-
-  const pills = document.querySelectorAll('.roster-pill');
-  const card = document.getElementById('athlete-card');
-  const img = document.getElementById('athlete-img');
-  const tagline = document.getElementById('athlete-tagline');
-  const name = document.getElementById('athlete-name');
-  const role = document.getElementById('athlete-role');
-  const lineage = document.getElementById('athlete-lineage');
-  const techTitle = document.getElementById('athlete-tech-title');
-  const techDesc = document.getElementById('athlete-tech-desc');
-  const quote = document.getElementById('athlete-quote');
-  const loreLink = document.getElementById('athlete-lore-link');
-
-  if (!pills.length || !card) return;
-
-  function selectAthlete(key) {
-    const data = athletes[key];
-    if (!data) return;
-
-    pills.forEach(p => {
-      const isActive = p.dataset.athlete === key;
-      p.classList.toggle('active', isActive);
-      p.setAttribute('aria-selected', isActive ? 'true' : 'false');
-    });
-
-    card.style.setProperty('--active-color', data.color);
-    img.src = data.img;
-    img.alt = `${data.name} Action Pose in Game Engine`;
-    tagline.textContent = data.tag;
-    name.textContent = data.name;
-    role.textContent = data.role;
-    lineage.textContent = data.lineage;
-    techTitle.textContent = data.techTitle;
-    techDesc.textContent = data.techDesc;
-    quote.textContent = data.quote;
-    loreLink.href = data.loreUrl;
-    if (typeof window.vbTrack === 'function') {
-      window.vbTrack('roster_athlete_select', { athlete_id: key, interaction_type: 'select' });
-    }
-  }
-
-  pills.forEach(p => {
-    p.addEventListener('click', () => selectAthlete(p.dataset.athlete));
-    p.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        selectAthlete(p.dataset.athlete);
-      }
-    });
-  });
+// ==================== MONDAY PLAYTEST SCHEDULE ====================
+// Shows the next Monday playtest that has not ended (each ends at midnight Pacific).
+// When a venue is booked, put it in that entry's `when` and `detail`.
+(function initPlaytestSchedule() {
+  const strip = document.getElementById('playtests');
+  if (!strip) return;
+  const PLAYTESTS = [
+    { ends: Date.UTC(2026, 11, 8, 8),  when: 'Mon, Dec 7 · 7 PM · The Wetlands Brew Pub (21+)', detail: '922 Garfield St, Eugene. Drop in and grab a controller. Dec 14 and Dec 21 venues coming soon.' },
+    { ends: Date.UTC(2026, 11, 15, 8), when: 'Mon, Dec 14 · 7 PM · Venue coming soon', detail: "RSVP and we'll send you the venue." },
+    { ends: Date.UTC(2026, 11, 22, 8), when: 'Mon, Dec 21 · 7 PM · Venue coming soon', detail: "RSVP and we'll send you the venue." }
+  ];
+  const now = Date.now();
+  const next = PLAYTESTS.find(function(p) { return now < p.ends; });
+  if (!next) { strip.hidden = true; return; }
+  strip.querySelector('[data-pt-when]').textContent = next.when;
+  strip.querySelector('[data-pt-detail]').textContent = next.detail;
 })();
 
 // ==================== REDUCED MOTION SAFEGUARD ====================
