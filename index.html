@@ -826,7 +826,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     <span class="eb-wide">Eugene, OR</span>
     <span class="eb-count" data-champ-countdown="short"></span>
   </span>
-  <span class="event-banner-cta">RSVP →</span>
+  <span class="event-banner-cta">Free Drop-In →</span>
 </a>
 
 <!-- Navigation Bar -->
@@ -867,7 +867,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
       <p class="hero-sub">One to four players on one screen. Real physics, no referees, and a ball that never leaves play.</p>
 
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#rsvp" data-cta="hero_rsvp" data-cta-loc="hero">RSVP: Dec 27</a>
+        <a class="btn btn-primary" href="#rsvp" data-cta="hero_rsvp" data-cta-loc="hero">Dec 27: Free Drop-In</a>
         <a class="btn btn-guide" href="https://cascadiajac.itch.io/valleyball-versus" data-cta-loc="hero">Play Free</a>
         <a class="btn btn-guide" href="how-to-play.html" data-cta="hero_how_to_play" data-cta-loc="hero">How to Play</a>
       </div>
@@ -894,7 +894,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
               <a class="champ-link champ-link-primary" href="https://www.start.gg/tournament/the-inaugural-valleyball-championship/register" target="_blank" rel="noopener noreferrer" data-cta="startgg_register" data-cta-loc="championship">
                 Register on start.gg <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in new tab)</span>
               </a>
-              <a class="champ-link" href="#rsvp" data-cta="champ_rsvp" data-cta-loc="championship">RSVP Free</a>
+              <a class="champ-link" href="#rsvp" data-cta="champ_rsvp" data-cta-loc="championship">Free Drop-In / RSVP</a>
             </div>
           </div>
 
@@ -1156,26 +1156,26 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <!-- ==================== PLAY IN PERSON: Monday playtests + RSVP ==================== -->
   <section class="band band--championship" id="join">
     <div class="wrap">
-      <p class="eyebrow eyebrow--yellow">RSVP</p>
+      <p class="eyebrow eyebrow--yellow">Free, All Ages, Drop In</p>
       <h2>Come Play In Person</h2>
       <div class="championship-card join-card">
-        <!-- Monday playtests: text is the Dec 14 default; initPlaytestSchedule shows the next one that has not ended -->
+        <!-- Monday playtests: text is the Dec 21 default; initPlaytestSchedule shows the next one that has not ended -->
         <div class="champ-playtests" id="playtests">
           <span class="champ-playtests-dot" aria-hidden="true"></span>
           <div class="champ-playtests-text">
             <span class="champ-stat-label">Next Free Monday Playtest</span>
-            <strong data-pt-when>Mon, Dec 14 · 6:30 to 8:45 PM · Claim 52 Brewing (All Ages)</strong>
-            <span data-pt-detail>232 Lincoln St, Eugene (upstairs mezzanine). Drop in and grab a controller. Dec 21 venue coming soon.</span>
+            <strong data-pt-when>Mon, Dec 21 · 6:30 to 8:45 PM · Claim 52 Brewing (All Ages)</strong>
+            <span data-pt-detail>232 Lincoln St, Eugene (upstairs mezzanine). Free, all ages, drop in and grab a controller.</span>
           </div>
-          <a class="champ-link" href="#rsvp" data-cta="playtests_rsvp" data-cta-loc="playtests">RSVP for Mondays</a>
+          <a class="champ-link" href="#rsvp" data-cta="playtests_rsvp" data-cta-loc="playtests">Drop In or RSVP</a>
         </div>
 
         <!-- RSVP: posts to the "Valleyball Championship RSVP" Google Form (owned by valleyballdev@gmail.com). Field IDs are in initChampionshipRsvp below. -->
         <div class="champ-rsvp" id="rsvp">
           <div class="champ-rsvp-intro">
-            <span class="champ-stat-label">Free RSVP</span>
-            <h3 id="rsvp-heading">Coming to play or watch?</h3>
-            <p>Tell us what you're coming to. Bracket players still register on start.gg.</p>
+            <span class="champ-stat-label">Free, All Ages, Drop In</span>
+            <h3 id="rsvp-heading">Drop in Dec 27 or Mon Dec 21</h3>
+            <p>No ticket or advance signup needed to watch or playtest. Optional RSVP sends a reminder; bracket players still register on start.gg.</p>
           </div>
           <form class="champ-rsvp-form" id="rsvp-form" aria-labelledby="rsvp-heading" novalidate>
             <fieldset class="rsvp-roles" tabindex="-1" aria-describedby="rsvp-error">
@@ -1201,7 +1201,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             </div>
             <div class="signup-feedback signup-feedback--error" id="rsvp-error" role="alert">Enter a valid email address and pick at least one option above.</div>
             <div class="rsvp-actions-row">
-              <button type="submit" class="btn-signup">RSVP Free</button>
+              <button type="submit" class="btn-signup">Send Optional RSVP</button>
             </div>
             <div class="signup-feedback signup-feedback--success" role="status">You're on the list. Doors open at 12:30 PM on Sun, Dec 27 at Claim 52 Brewing.</div>
             <p class="rsvp-note"><a href="https://docs.google.com/forms/d/e/1FAIpQLSeI0lpm6mKgoU4tcKOp4piAQjMT7dfA45ASzIBizbM5y297zQ/viewform" target="_blank" rel="noopener noreferrer">Open the RSVP form directly ↗</a> · <a href="/privacy/">Privacy</a></p>
@@ -1533,7 +1533,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   const PLAYTESTS = [
     { ends: Date.UTC(2026, 11, 8, 8),  when: 'Mon, Dec 7 · 7 PM · The Wetlands Brew Pub (21+)', detail: '922 Garfield St, Eugene. Drop in and grab a controller. Dec 14 and Dec 21 venues coming soon.' },
     { ends: Date.UTC(2026, 11, 15, 8), when: 'Mon, Dec 14 · 6:30 to 8:45 PM · Claim 52 Brewing (All Ages)', detail: '232 Lincoln St, Eugene (upstairs mezzanine). Drop in and grab a controller. Dec 21 venue coming soon.' },
-    { ends: Date.UTC(2026, 11, 22, 8), when: 'Mon, Dec 21 · 7 PM · Venue coming soon', detail: "RSVP and we'll send you the venue." }
+    { ends: Date.UTC(2026, 11, 22, 8), when: 'Mon, Dec 21 · 6:30 to 8:45 PM · Claim 52 Brewing (All Ages)', detail: '232 Lincoln St, Eugene (upstairs mezzanine). Free, all ages, drop in and grab a controller.' }
   ];
   const now = Date.now();
   const next = PLAYTESTS.find(function(p) { return now < p.ends; });
