@@ -35,6 +35,8 @@
     if (h.indexOf('reddit.com') !== -1) return 'reddit';
     if (h.indexOf('discord.gg') !== -1 || h.indexOf('discord.com') !== -1) return 'discord';
     if (h.indexOf('instagram.com') !== -1) return 'instagram';
+    if (h.indexOf('bsky.app') !== -1) return 'bluesky';
+    if (h.indexOf('start.gg') !== -1) return 'startgg';
     return null;
   }
 
@@ -63,8 +65,12 @@
         return;
       }
       var host = url.hostname.toLowerCase();
-      if (host !== 'valleyballvs.com' && host !== 'www.valleyballvs.com' &&
-          host !== 'valleyball.org' && host !== 'www.valleyball.org') {
+      var isAllowedHost =
+        host === 'valleyballvs.com' || host === 'www.valleyballvs.com' ||
+        host === 'valleyball.org' || host === 'www.valleyball.org' ||
+        host === 'cascadiajac.itch.io' ||
+        host === 'start.gg' || host === 'www.start.gg';
+      if (!isAllowedHost) {
         return;
       }
       if (url.searchParams.has('utm_source')) return;
@@ -81,6 +87,7 @@
 
       var href = link.href || '';
       var isItch = href.toLowerCase().indexOf('itch.io') !== -1;
+      var isStartGg = href.toLowerCase().indexOf('start.gg') !== -1;
       var explicitCta = link.getAttribute('data-cta');
       var socialTarget = detectSocialTarget(href);
 
@@ -93,6 +100,16 @@
           });
         });
         return;
+      }
+
+      if (isStartGg) {
+        link.addEventListener('click', function () {
+          vbTrack('startgg_click', {
+            cta_location: inferLocation(link),
+            link_url: link.href,
+            transport_type: 'beacon'
+          });
+        });
       }
 
       if (explicitCta || socialTarget) {
@@ -139,9 +156,9 @@
   function initSectionVisibility() {
     if (!('IntersectionObserver' in window)) return;
     var defaultIds = [
-      'championship', 'playtests', 'rsvp', 'the-game', 'roster',
-      'dispatch', 'customization', 'gameplay', 'broadcast-console',
-      'principles', 'arena', 'equipment', 'athletes', 'roadmap',
+      'championship', 'playtests', 'rsvp', 'join', 'the-game', 'roster',
+      'dispatch', 'customize', 'gameplay', 'broadcast-console',
+      'principles', 'arena', 'equipment', 'athletes', 'roadmap', 'history', 'play',
       'gamepad', 'keyboard', 'matrix', 'team-play', 'combat', 'balls', 'strategy'
     ];
     var targets = [];

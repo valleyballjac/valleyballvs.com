@@ -59,6 +59,91 @@
 <link rel="canonical" href="https://valleyballvs.com/">
 <link rel="preload" as="image" href="img/v050_hero_classic_valley.png" fetchpriority="high">
 <title>Valleyball Versus | A Brand-New Sport, Free to Play</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://valleyball.org/#org",
+      "name": "Valleyball",
+      "url": "https://valleyball.org/",
+      "logo": "https://valleyballvs.com/mark-sm.png",
+      "email": "valleyballdev@gmail.com",
+      "sameAs": [
+        "https://valleyballvs.com/",
+        "https://cascadiajac.itch.io/valleyball-versus",
+        "https://www.youtube.com/@ValleyballWC",
+        "https://www.twitch.tv/valleyballsport",
+        "https://www.tiktok.com/@valleyballthesport",
+        "https://www.instagram.com/valleyballsport/",
+        "https://bsky.app/profile/valleyball.bsky.social",
+        "https://www.reddit.com/r/ValleyballVersus/"
+      ]
+    },
+    {
+      "@type": "VideoGame",
+      "name": "Valleyball Versus",
+      "url": "https://valleyballvs.com/",
+      "image": "https://valleyballvs.com/img/v050_hero_classic_valley.png",
+      "description": "A sloped-court 3D physics sport for 1 to 4 players on one screen. Real collisions, no referees, no clock stoppages, and a ball that never leaves play.",
+      "genre": ["Sports", "Indie", "Local Multiplayer"],
+      "gamePlatform": ["Windows", "macOS", "Linux", "Web Browser"],
+      "playMode": ["SinglePlayer", "MultiPlayer", "CoOp"],
+      "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 4 },
+      "softwareVersion": "0.5.0",
+      "author": { "@id": "https://valleyball.org/#org" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://cascadiajac.itch.io/valleyball-versus"
+      }
+    },
+    {
+      "@type": "SportsEvent",
+      "name": "The Inaugural Valleyball Championship",
+      "startDate": "2026-12-27T13:00:00-08:00",
+      "endDate": "2026-12-27T19:00:00-08:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "url": "https://valleyballvs.com/#championship",
+      "image": "https://valleyballvs.com/img/v050_hero_classic_valley.png",
+      "description": "First official Valleyball Championship featuring 1v1 Singles and 2v2 Duos brackets. Free to watch, all ages (13+ to compete), controllers provided, live music at 2 PM.",
+      "location": {
+        "@type": "Place",
+        "name": "Claim 52 Brewing (Upstairs Mezzanine)",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "232 Lincoln St",
+          "addressLocality": "Eugene",
+          "addressRegion": "OR",
+          "addressCountry": "US"
+        }
+      },
+      "organizer": { "@id": "https://valleyball.org/#org" },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Spectator Entry",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://valleyballvs.com/#rsvp"
+        },
+        {
+          "@type": "Offer",
+          "name": "Bracket Player Entry (Suggested at Check-In)",
+          "price": "10",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://www.start.gg/tournament/the-inaugural-valleyball-championship/register"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;700&family=Syncopate:wght@400;700&display=swap">
@@ -115,7 +200,7 @@ a{color:inherit}
   background:#fff;color:#06070B;border-radius:6px;font-family:var(--mono);font-size:13px;
   font-weight:700;text-decoration:none;outline:3px solid var(--spec-cyan);outline-offset:2px;
 }
-#roster,#customization,#gameplay{content-visibility:auto;contain-intrinsic-size:auto 760px}
+#customize,#gameplay{content-visibility:auto;contain-intrinsic-size:auto 760px}
 
 /* Top rainbow accent bar */
 .top-spectral-bar{height:3px;width:100%;background:var(--spectral);position:sticky;top:0;z-index:100}
@@ -124,12 +209,12 @@ a{color:inherit}
 .event-banner{
   display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;
   padding:9px var(--gutter);text-decoration:none;color:#fff;
-  background:linear-gradient(90deg,rgba(255,208,0,.14) 0%,rgba(255,42,109,.10) 50%,rgba(0,229,255,.12) 100%);
+  background:linear-gradient(90deg,rgba(255,208,0,.14) 0%,rgba(255,42,66,.10) 50%,rgba(0,229,255,.12) 100%);
   border-bottom:1px solid rgba(255,208,0,.3);
   font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
   transition:background .18s ease;
 }
-.event-banner:hover{background:linear-gradient(90deg,rgba(255,208,0,.22) 0%,rgba(255,42,109,.16) 50%,rgba(0,229,255,.18) 100%)}
+.event-banner:hover{background:linear-gradient(90deg,rgba(255,208,0,.22) 0%,rgba(255,42,66,.16) 50%,rgba(0,229,255,.18) 100%)}
 .event-banner[hidden]{display:none}
 .event-banner-dot{
   flex:none;width:7px;height:7px;border-radius:50%;background:var(--spec-yellow);
@@ -247,7 +332,7 @@ h3{font-family:var(--display);font-weight:700;font-size:13.5px;letter-spacing:.1
 p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 .lede{font-size:clamp(17px,2vw,20px);line-height:1.6;font-weight:300}
 
-.wordmark{font-family:var(--display);font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+.wordmark{font-family:var(--display);font-weight:700;letter-spacing:.08em;text-transform:uppercase;
           background:var(--spectral);-webkit-background-clip:text;background-clip:text;
           -webkit-text-fill-color:transparent;color:transparent}
 
@@ -261,39 +346,14 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
     radial-gradient(ellipse 85% 65% at 50% 25%,rgba(3,3,8,.84) 0%,rgba(3,3,8,.38) 64%,transparent 100%),
     linear-gradient(180deg,rgba(5,5,9,.50) 0%,rgba(5,5,9,.68) 50%,var(--d-ground) 100%)}
 
-.hero-live-badge{
-  position:absolute;top:20px;right:var(--gutter);z-index:10;
-  display:inline-flex;align-items:center;gap:8px;padding:6px 14px;
-  border-radius:20px;background:rgba(5,5,9,.84);backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
-  border:1px solid rgba(255,255,255,.18);font-family:var(--mono);font-size:10px;
-  letter-spacing:.18em;text-transform:uppercase;color:#fff;
-}
-.hero-live-badge .live-dot{
-  width:7px;height:7px;border-radius:50%;background:var(--spec-red);
-  box-shadow:0 0 10px var(--spec-red);animation:pulse-red 2s infinite ease-in-out;
-}
 @keyframes pulse-red{
   0%,100%{opacity:1;transform:scale(1)}
   50%{opacity:.4;transform:scale(.85)}
 }
-.hero-sound-toggle{
-  position:absolute;bottom:24px;right:var(--gutter);z-index:10;
-  display:inline-flex;align-items:center;gap:8px;padding:8px 14px;
-  border-radius:6px;background:rgba(5,5,9,.84);backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
-  border:1px solid rgba(255,255,255,.24);color:#fff;font-family:var(--mono);
-  font-size:10px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;
-  transition:all .18s ease;
-}
-.hero-sound-toggle:hover{
-  background:rgba(255,255,255,.14);border-color:#fff;transform:translateY(-1px);
-}
 .hero-inner{position:relative;z-index:2;padding-block:clamp(50px,7vw,85px) clamp(64px,7.5vw,92px);
             display:flex;flex-direction:column;align-items:center;text-align:center}
 @media(max-width:760px){
-  .hero-inner{padding-bottom:84px}
-  .hero-sound-toggle{bottom:16px;right:16px}
+  .hero-inner{padding-bottom:64px}
 }
 
 /* Clean hero mark - NO halo/border ring */
@@ -468,41 +528,6 @@ p{margin:0 0 16px;color:var(--sub);max-width:64ch}
 .signup-form.is-success .signup-input-wrap,.signup-form.is-success .signup-subnote{display:none}
 .signup-form.is-success .signup-feedback--success{display:block}
 .signup-form.is-error .signup-feedback--error{display:block}
-
-/* ============================== HERO SIGNUP ============================== */
-.hero-signup-wrap{
-  margin-top:clamp(22px,3.2vw,30px);
-  width:100%;
-  max-width:480px;
-}
-.hero-divider{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  margin-bottom:12px;
-  width:100%;
-}
-.hero-divider::before,
-.hero-divider::after{
-  content:"";
-  flex:1;
-  height:1px;
-  background:rgba(255,255,255,.14);
-}
-.hero-divider span{
-  font-family:var(--mono);
-  font-size:10px;
-  letter-spacing:.14em;
-  text-transform:uppercase;
-  color:var(--d-mute);
-  white-space:nowrap;
-}
-.hero-signup-form input[type=email]{
-  background:rgba(8,8,14,.75);
-  backdrop-filter:blur(8px);
-  -webkit-backdrop-filter:blur(8px);
-  border-color:rgba(255,255,255,.24);
-}
 
 /* ============================== ROAD TO CHAMPIONSHIP ============================== */
 .band--championship{
@@ -832,6 +857,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
 <!-- Navigation Bar -->
 <header class="nav-bar">
   <a class="nav-brand" href="/">
+    <img src="mark-sm.png" width="26" height="26" alt="" aria-hidden="true" style="width:26px;height:26px;border-radius:50%;flex:none">
     <span class="nav-logo-text">Valleyball</span>
     <span class="nav-vs-badge">VERSUS</span>
     <span class="nav-vs-badge" style="background:rgba(16,229,106,.15);color:var(--spec-green);border-color:rgba(16,229,106,.35)">v0.5.0</span>
@@ -850,13 +876,13 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <!-- ============================ HERO: what it is, and the two things to do ============================ -->
   <section class="hero" data-track-section="hero">
     <div class="hero-bg">
-      <video id="hero-video" class="hero-video" autoplay loop muted playsinline width="1280" height="720" poster="img/v050_hero_classic_valley.png" aria-hidden="true">
+      <video id="hero-video" class="hero-video" autoplay loop muted playsinline preload="metadata" width="1280" height="720" poster="img/v050_hero_classic_valley.png" aria-hidden="true">
         <source src="img/video_hero_reel.mp4" type="video/mp4">
       </video>
     </div>
     <div class="wrap hero-inner">
       <div class="hero-mark-wrap">
-        <img src="mark.png" width="160" height="160" fetchpriority="high" alt="Valleyball Versus Match Ball">
+        <img src="mark-sm.png" width="160" height="160" fetchpriority="high" alt="Valleyball Versus Match Ball">
       </div>
 
       <div class="wordmark hero-word">Valleyball</div>
@@ -912,7 +938,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             <div class="champ-stat">
               <span class="champ-stat-label">Brackets</span>
               <span class="champ-stat-val">1v1 + 2v2</span>
-              <span class="champ-stat-sub">Up to 16 each · $10 at check-in</span>
+              <span class="champ-stat-sub">Free to watch · $10 suggested (players)</span>
             </div>
             <div class="champ-stat">
               <span class="champ-stat-label">Format</span>
@@ -998,7 +1024,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
               </div>
               <div class="console-controls">
                 <button type="button" class="console-ctrl-btn" id="console-play-toggle" aria-label="Play Video">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+                  <svg id="console-play-icon" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>
                   <span id="console-play-label">PLAY</span>
                 </button>
                 <button type="button" class="console-ctrl-btn" id="console-fullscreen-btn" aria-label="Toggle Fullscreen">
@@ -1203,7 +1229,12 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             <div class="rsvp-actions-row">
               <button type="submit" class="btn-signup">Send Optional RSVP</button>
             </div>
-            <div class="signup-feedback signup-feedback--success" role="status">You're on the list. Doors open at 12:30 PM on Sun, Dec 27 at Claim 52 Brewing.</div>
+            <div class="signup-feedback signup-feedback--success" id="rsvp-success" role="status">
+              You're on the list. Doors open at 12:30 PM on Sun, Dec 27 at Claim 52 Brewing (232 Lincoln St, Eugene, OR, upstairs mezzanine).
+              <br><a href="https://maps.google.com/?q=Claim+52+Brewing+232+Lincoln+St+Eugene+OR" target="_blank" rel="noopener noreferrer" style="color:#fff;text-decoration:underline;text-underline-offset:2px">Open in Google Maps ↗</a>
+              · <a id="rsvp-ics-link" download="valleyball-championship-dec27.ics" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0AVERSION%3A2.0%0APRODID%3A-//Valleyball//Championship//EN%0ABEGIN%3AVEVENT%0AUID%3Adec27-2026%40valleyballvs.com%0ADTSTART%3A20261227T210000Z%0ADTEND%3A20261228T030000Z%0ASUMMARY%3AThe%20Inaugural%20Valleyball%20Championship%0ALOCATION%3AClaim%2052%20Brewing%2C%20232%20Lincoln%20St%2C%20Eugene%2C%20OR%0ADESCRIPTION%3AFree%20to%20watch%2C%20all%20ages.%20Doors%2012%3A30%20PM.%20Live%20music%202%20PM.%20https%3A%2F%2Fvalleyballvs.com%2F%0AEND%3AVEVENT%0AEND%3AVCALENDAR" style="color:#fff;text-decoration:underline;text-underline-offset:2px">Add to Calendar (.ics)</a>
+              <span id="rsvp-startgg-followup" hidden><br>Playing in a bracket? <a href="https://www.start.gg/tournament/the-inaugural-valleyball-championship/register" target="_blank" rel="noopener noreferrer" style="color:#FFD000;text-decoration:underline;text-underline-offset:2px;font-weight:700">Finish bracket signup on start.gg ↗</a></span>
+            </div>
             <p class="rsvp-note"><a href="https://docs.google.com/forms/d/e/1FAIpQLSeI0lpm6mKgoU4tcKOp4piAQjMT7dfA45ASzIBizbM5y297zQ/viewform" target="_blank" rel="noopener noreferrer">Open the RSVP form directly ↗</a> · <a href="/privacy/">Privacy</a></p>
           </form>
         </div>
@@ -1230,6 +1261,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         <a href="https://www.instagram.com/valleyballsport/" target="_blank" rel="noopener">Instagram ↗</a>
         <a href="https://bsky.app/profile/valleyball.bsky.social" target="_blank" rel="noopener">Bluesky ↗</a>
         <a href="https://valleyball.org/links" target="_blank" rel="noopener">All Links ↗</a>
+        <a href="mailto:valleyballdev@gmail.com">Contact</a>
         <a href="/privacy/">Privacy</a>
       </nav>
       <div class="foot-meta">© 2026 Valleyball. All rights reserved. · Valleyball Versus v0.5.0</div>
@@ -1251,9 +1283,9 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     const input = form.querySelector('input[type="email"]');
     const btn = form.querySelector('button[type="submit"]');
     const originalText = btn.textContent;
-    const isHero = form.id === 'signup-hero';
-    const sourceLabel = isHero ? 'hero' : 'bottom_card';
+    const sourceLabel = 'bottom_card';
     let started = false;
+    let isSubmitting = false;
 
     function trackStart() {
       if (started) return;
@@ -1272,6 +1304,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
 
     form.addEventListener('submit', async function(e) {
       e.preventDefault();
+      if (isSubmitting || form.classList.contains('is-success')) return;
       form.classList.remove('is-error');
       input.removeAttribute('aria-invalid');
       const email = (input.value || '').trim();
@@ -1286,6 +1319,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         return;
       }
 
+      isSubmitting = true;
       btn.disabled = true;
       btn.textContent = 'Joining…';
 
@@ -1302,7 +1336,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
           body: formData.toString()
         });
 
-        // Fire conversion event to Google Analytics
+        // Fire conversion event to Google Analytics (no-cors yields opaque response)
         if (typeof window.vbTrack === 'function') {
           window.vbTrack('newsletter_signup', {
             signup_source: sourceLabel,
@@ -1315,6 +1349,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         btn.disabled = false;
         btn.textContent = originalText;
         form.classList.add('is-error');
+        isSubmitting = false;
         if (typeof window.vbTrack === 'function') {
           window.vbTrack('dispatch_form_error', { signup_source: sourceLabel, error_reason: 'network' });
         }
@@ -1349,6 +1384,36 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         window.vbTrack('event_banner_click', { cta_location: 'top_banner', cta_target: 'rsvp' });
       }
     });
+  }
+
+  // Gentle post-event evergreen state after Dec 27, 2026 7:00 PM PST so the site stays fresh
+  if (now >= end) {
+    const heroRsvpBtn = document.querySelector('.hero-actions a[data-cta="hero_rsvp"]');
+    if (heroRsvpBtn) {
+      heroRsvpBtn.href = 'https://cascadiajac.itch.io/valleyball-versus';
+      heroRsvpBtn.textContent = 'Play Free Now';
+      heroRsvpBtn.removeAttribute('data-cta');
+    }
+    const navDec = document.querySelector('.nav-link[data-cta="nav_dec27"]');
+    if (navDec) navDec.textContent = 'Watch';
+    const champPill = document.querySelector('.championship-pill');
+    if (champPill) champPill.textContent = 'Dec 27, 2026 · Complete';
+    const champTitle = document.querySelector('.championship-title');
+    if (champTitle) champTitle.textContent = 'Inaugural Championship Recap';
+    const champDesc = document.querySelector('.championship-desc');
+    if (champDesc) champDesc.textContent = 'Thanks to everyone who played and watched in Eugene. Catch VODs and highlights on Twitch and YouTube, or sign up below for future event news.';
+    const startggBtn = document.querySelector('.champ-rsvp-actions a[data-cta="startgg_register"]');
+    if (startggBtn) {
+      startggBtn.href = 'https://www.youtube.com/@valleyballwc';
+      startggBtn.textContent = 'Watch on YouTube';
+    }
+    const champRsvpBtn = document.querySelector('.champ-rsvp-actions a[data-cta="champ_rsvp"]');
+    if (champRsvpBtn) {
+      champRsvpBtn.href = '#dispatch';
+      champRsvpBtn.textContent = 'Get Updates';
+    }
+    const joinSection = document.getElementById('join');
+    if (joinSection) joinSection.hidden = true;
   }
 })();
 
@@ -1506,6 +1571,8 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         });
       }
 
+      const startggFollowup = document.getElementById('rsvp-startgg-followup');
+      if (startggFollowup) startggFollowup.hidden = !(is1v1 || is2v2);
       form.classList.add('is-success');
     } catch (err) {
       btn.disabled = false;
@@ -1537,7 +1604,14 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   ];
   const now = Date.now();
   const next = PLAYTESTS.find(function(p) { return now < p.ends; });
-  if (!next) { strip.hidden = true; return; }
+  if (!next) {
+    strip.hidden = true;
+    const rsvpHeading = document.getElementById('rsvp-heading');
+    if (rsvpHeading) rsvpHeading.textContent = 'Drop in Sun, Dec 27';
+    const mondayChip = document.querySelector('.rsvp-chip input[value="Coming to a Monday playtest"]');
+    if (mondayChip && mondayChip.closest('label')) mondayChip.closest('label').hidden = true;
+    return;
+  }
   strip.querySelector('[data-pt-when]').textContent = next.when;
   strip.querySelector('[data-pt-detail]').textContent = next.detail;
 })();
@@ -1558,36 +1632,6 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   reducedMotionQuery.addEventListener('change', (e) => syncReducedMotion(e.matches));
 })();
 
-// ==================== HERO VIDEO AUDIO TOGGLE ====================
-(function initHeroAudio() {
-  const video = document.getElementById('hero-video');
-  const btn = document.getElementById('hero-sound-toggle');
-  const iconMuted = document.getElementById('hero-sound-icon-muted');
-  const iconUnmuted = document.getElementById('hero-sound-icon-unmuted');
-  const label = document.getElementById('hero-sound-label');
-
-  if (!video || !btn) return;
-
-  btn.addEventListener('click', () => {
-    video.muted = !video.muted;
-    btn.setAttribute('aria-pressed', String(!video.muted));
-    if (typeof window.vbTrack === 'function') {
-      window.vbTrack('video_interact', { video_channel: 'hero', video_action: video.muted ? 'mute' : 'unmute' });
-    }
-    if (video.muted) {
-      if (iconMuted) iconMuted.style.display = 'block';
-      if (iconUnmuted) iconUnmuted.style.display = 'none';
-      if (label) label.textContent = 'UNMUTE SOUND';
-    } else {
-      if (iconMuted) iconMuted.style.display = 'none';
-      if (iconUnmuted) iconUnmuted.style.display = 'block';
-      if (label) label.textContent = 'MUTE SOUND';
-      // User gesture allows playing with audio
-      video.play().catch(() => {});
-    }
-  });
-})();
-
 // ==================== MULTI-CAMERA BROADCAST CONSOLE ====================
 (function initBroadcastConsole() {
   const video = document.getElementById('console-video');
@@ -1595,9 +1639,8 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   const chTitle = document.getElementById('osd-ch-title');
   const chDesc = document.getElementById('osd-ch-desc');
   const playBtn = document.getElementById('console-play-toggle');
+  const playIcon = document.getElementById('console-play-icon');
   const playLabel = document.getElementById('console-play-label');
-  const soundBtn = document.getElementById('console-sound-toggle');
-  const soundLabel = document.getElementById('console-sound-label');
   const fsBtn = document.getElementById('console-fullscreen-btn');
   const switcherBtns = document.querySelectorAll('.switcher-btn');
 
@@ -1607,6 +1650,11 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     const isPlaying = !video.paused && !video.ended;
     if (playLabel) playLabel.textContent = isPlaying ? 'PAUSE' : 'PLAY';
     if (playBtn) playBtn.setAttribute('aria-label', isPlaying ? 'Pause Video' : 'Play Video');
+    if (playIcon) {
+      playIcon.innerHTML = isPlaying
+        ? '<rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/>'
+        : '<polygon points="6,4 20,12 6,20"/>';
+    }
   }
 
   video.addEventListener('play', syncPlayState);
@@ -1657,9 +1705,11 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     btn.addEventListener('click', () => switchChannel(btn));
   });
 
-  // Numeric keyboard hotkeys 1, 2, 3, 4
+  // Numeric keyboard hotkeys 1, 2, 3, 4 (ignore modified or form keystrokes)
   window.addEventListener('keydown', (e) => {
-    if (['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) return;
+    if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+    const active = document.activeElement;
+    if (active && (['INPUT', 'TEXTAREA', 'SELECT'].includes(active.tagName) || active.isContentEditable)) return;
     const keyNum = parseInt(e.key, 10);
     if (keyNum >= 1 && keyNum <= switcherBtns.length) {
       const target = switcherBtns[keyNum - 1];
@@ -1684,18 +1734,6 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         }
         video.pause();
         syncPlayState();
-      }
-    });
-  }
-
-  // Audio Toggle
-  if (soundBtn) {
-    soundBtn.addEventListener('click', () => {
-      video.muted = !video.muted;
-      soundBtn.setAttribute('aria-pressed', String(!video.muted));
-      if (soundLabel) soundLabel.textContent = video.muted ? 'UNMUTE' : 'MUTE';
-      if (typeof window.vbTrack === 'function') {
-        window.vbTrack('video_interact', { video_channel: activeChannel, video_action: video.muted ? 'mute' : 'unmute' });
       }
     });
   }
