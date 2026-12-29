@@ -45,15 +45,15 @@
 <script defer fetchpriority="low" src="vb-analytics.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A new physics sport for 1 to 4 players on one screen. Free on Windows, Mac, Linux and browser. Inaugural Championship Sun, Dec 27 in Eugene.">
+<meta name="description" content="A new physics sport for 1 to 4 players on one screen. Free on Windows, Mac, Linux and browser. Inaugural Championship completed Dec 27, 2026.">
 <meta property="og:title" content="Valleyball Versus: A Brand-New Sport, Free to Play">
-<meta property="og:description" content="A new physics sport for 1 to 4 players on one screen. Free on Windows, Mac, Linux and browser. Inaugural Championship Sun, Dec 27 in Eugene.">
+<meta property="og:description" content="A new physics sport for 1 to 4 players on one screen. Free on Windows, Mac, Linux and browser. Inaugural Championship completed Dec 27, 2026.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://valleyballvs.com/">
 <meta property="og:image" content="https://valleyballvs.com/img/v050_hero_classic_valley.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Valleyball Versus: A Brand-New Sport, Free to Play">
-<meta name="twitter:description" content="A new physics sport for 1 to 4 players on one screen. Free on Windows, Mac, Linux and browser. Inaugural Championship Sun, Dec 27 in Eugene.">
+<meta name="twitter:description" content="A new physics sport for 1 to 4 players on one screen. Free on Windows, Mac, Linux and browser. Inaugural Championship completed Dec 27, 2026.">
 <meta name="twitter:image" content="https://valleyballvs.com/img/v050_hero_classic_valley.png">
 <link rel="icon" href="mark-sm.png">
 <link rel="canonical" href="https://valleyballvs.com/">
@@ -109,7 +109,7 @@
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
       "url": "https://valleyballvs.com/#championship",
       "image": "https://valleyballvs.com/img/v050_hero_classic_valley.png",
-      "description": "First official Valleyball Championship featuring 1v1 Singles and 2v2 Duos brackets. Free to watch, all ages (13+ to compete), controllers provided, live music at 2 PM.",
+      "description": "First official Valleyball Championship featuring 1v1 Singles and 2v2 Duos round-robin brackets. Completed December 27, 2026.",
       "location": {
         "@type": "Place",
         "name": "Claim 52 Brewing (Upstairs Mezzanine)",
@@ -121,25 +121,7 @@
           "addressCountry": "US"
         }
       },
-      "organizer": { "@id": "https://valleyball.org/#org" },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Spectator Entry",
-          "price": "0",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "url": "https://valleyballvs.com/#rsvp"
-        },
-        {
-          "@type": "Offer",
-          "name": "Bracket Player Entry (Suggested at Check-In)",
-          "price": "10",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.start.gg/tournament/the-inaugural-valleyball-championship/register"
-        }
-      ]
+      "organizer": { "@id": "https://valleyball.org/#org" }
     }
   ]
 }
@@ -839,8 +821,8 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
 <a href="#main-content" class="skip-link visually-hidden">Skip to content</a>
 <div class="top-spectral-bar" aria-hidden="true"></div>
 
-<!-- Championship announcement banner: links to the RSVP form; hidden by initChampionshipCountdown once the event ends -->
-<a class="event-banner" id="event-banner" href="#rsvp">
+<!-- Post-event: banner hidden after the Dec 27, 2026 Inaugural Championship -->
+<a class="event-banner" id="event-banner" href="#championship" hidden>
   <span class="event-banner-dot" aria-hidden="true"></span>
   <span class="event-banner-text">
     <strong class="eb-wide">The Inaugural Valleyball Championship</strong>
@@ -863,7 +845,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     <span class="nav-vs-badge" style="background:rgba(16,229,106,.15);color:var(--spec-green);border-color:rgba(16,229,106,.35)">v0.5.1</span>
   </a>
   <nav class="nav-links" aria-label="Primary">
-    <a class="nav-link" href="#championship" data-cta="nav_dec27">Dec 27</a>
+    <a class="nav-link" href="#championship" data-cta="nav_recap">Recap</a>
     <a class="nav-link" href="#gameplay">Gameplay</a>
     <a class="nav-link" href="https://valleyball.org/#rules" data-cta="nav_rules">Rules</a>
     <a class="nav-link" href="how-to-play.html" data-cta="nav_how_to_play" style="color:var(--spec-cyan);font-weight:700">How To Play</a>
@@ -887,20 +869,20 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
 
       <div class="wordmark hero-word">Valleyball</div>
       <div class="hero-versus">VERSUS</div>
-      <div class="hero-release-pill">v0.5.1 · Free on Windows, Mac, Linux &amp; Browser</div>
+      <div class="hero-release-pill">v0.5.1 · All Ages · Free on Windows, Mac, Linux &amp; Browser</div>
 
       <h1 class="hero-thesis">Compete In A Brand-New Sport</h1>
       <p class="hero-sub">One to four players on one screen. Real physics, no referees, and a ball that never leaves play.</p>
 
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#rsvp" data-cta="hero_rsvp" data-cta-loc="hero">Dec 27: Free Drop-In</a>
-        <a class="btn btn-guide" href="https://cascadiajac.itch.io/valleyball-versus" data-cta-loc="hero">Play Free</a>
+        <a class="btn btn-primary" href="https://cascadiajac.itch.io/valleyball-versus" data-cta="hero_play_free" data-cta-loc="hero">Play Free Now</a>
+        <a class="btn btn-guide" href="#championship" data-cta="hero_recap" data-cta-loc="hero">Inaugural Recap</a>
         <a class="btn btn-guide" href="how-to-play.html" data-cta="hero_how_to_play" data-cta-loc="hero">How to Play</a>
       </div>
     </div>
   </section>
 
-  <!-- ==================== DEC 27 CHAMPIONSHIP ==================== -->
+  <!-- ==================== INAUGURAL CHAMPIONSHIP RECAP ==================== -->
   <section class="band band--championship" id="championship">
     <div class="wrap">
       <div class="championship-card">
@@ -909,48 +891,47 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
           <div>
             <div class="championship-badge-row">
               <span class="championship-pill">
-                <span style="width:6px;height:6px;border-radius:50%;background:var(--spec-yellow);box-shadow:0 0 6px var(--spec-yellow)" aria-hidden="true"></span>
-                Sunday · Dec 27, 2026
+                <span style="width:6px;height:6px;border-radius:50%;background:var(--spec-green);box-shadow:0 0 6px var(--spec-green)" aria-hidden="true"></span>
+                Dec 27, 2026 · Complete
               </span>
-              <strong class="champ-countdown" data-champ-countdown="short"></strong>
             </div>
             <h2 class="championship-title">The Inaugural Valleyball Championship</h2>
-            <p class="championship-desc">1v1 and 2v2 brackets, solo 2v2 signups welcome. Controllers provided. All ages (13+ to compete). Free to watch in person or on stream.</p>
+            <p class="championship-desc">Our first official championship is in the books. Six-player round-robin brackets ran in both 1v1 Singles and 2v2 Duos at Claim 52 Brewing in Eugene, organized by the Commissioner (Jac's dad). Recap video, photos, and full match standings are on the way.</p>
             <div class="champ-rsvp-actions">
-              <a class="champ-link champ-link-primary" href="https://www.start.gg/tournament/the-inaugural-valleyball-championship/register" target="_blank" rel="noopener noreferrer" data-cta="startgg_register" data-cta-loc="championship">
-                Register on start.gg <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in new tab)</span>
+              <a class="champ-link champ-link-primary" href="https://www.youtube.com/@valleyballwc" target="_blank" rel="noopener noreferrer" data-cta="recap_youtube" data-cta-loc="championship">
+                Watch on YouTube <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in new tab)</span>
               </a>
-              <a class="champ-link" href="#rsvp" data-cta="champ_rsvp" data-cta-loc="championship">Free Drop-In / RSVP</a>
+              <a class="champ-link" href="#dispatch" data-cta="recap_updates" data-cta-loc="championship">Get Future Updates</a>
             </div>
           </div>
 
           <div class="championship-spec-grid">
             <div class="champ-stat">
-              <span class="champ-stat-label">When</span>
-              <span class="champ-stat-val">1 to 7 PM</span>
-              <span class="champ-stat-sub">Doors 12:30 · Live music 2 PM</span>
+              <span class="champ-stat-label">1v1 Champion</span>
+              <span class="champ-stat-val">Jac Thomas</span>
+              <span class="champ-stat-sub">Narrow round-robin win</span>
             </div>
             <div class="champ-stat">
-              <span class="champ-stat-label">Where</span>
+              <span class="champ-stat-label">2v2 Champions</span>
+              <span class="champ-stat-val">Lee &amp; Bryce</span>
+              <span class="champ-stat-sub">Dominant round-robin run</span>
+            </div>
+            <div class="champ-stat">
+              <span class="champ-stat-label">Venue</span>
               <span class="champ-stat-val">Claim 52 Brewing</span>
               <span class="champ-stat-sub">232 Lincoln St, Eugene</span>
             </div>
             <div class="champ-stat">
-              <span class="champ-stat-label">Brackets</span>
-              <span class="champ-stat-val">1v1 + 2v2</span>
-              <span class="champ-stat-sub">Free to watch · $10 suggested (players)</span>
-            </div>
-            <div class="champ-stat">
               <span class="champ-stat-label">Format</span>
-              <span class="champ-stat-val">5 Min + Golden Goal</span>
-              <span class="champ-stat-sub">1.0 m ball · Standard assist</span>
+              <span class="champ-stat-val">1v1 + 2v2</span>
+              <span class="champ-stat-sub">v0.5.1 · 5 min + Golden Goal</span>
             </div>
           </div>
         </div>
 
         <div class="championship-links-bar">
           <div class="champ-stream-links">
-            <span class="champ-links-label">Watch live:</span>
+            <span class="champ-links-label">Highlights &amp; replays:</span>
             <a class="champ-link" href="https://www.twitch.tv/valleyballsport" target="_blank" rel="noopener noreferrer">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
               Twitch
@@ -961,7 +942,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
             </a>
           </div>
           <div class="champ-bar-actions">
-            <a class="champ-link" href="#dispatch" data-cta="not_local_dispatch" data-cta-loc="championship">Not local? Get updates</a>
+            <a class="champ-link" href="#dispatch" data-cta="not_local_dispatch" data-cta-loc="championship">Get future event news</a>
           </div>
         </div>
       </div>
@@ -972,14 +953,15 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
   <section class="band" id="gameplay">
     <div class="wrap">
       <p class="eyebrow eyebrow--green">Gameplay</p>
-      <h2>Real Physics. Four Arenas.</h2>
+      <h2>Real Physics. Four Environments.</h2>
       <p class="lede" style="max-width:58ch">No canned animations. Every spike, slide, and save is a live physics collision.</p>
       <ul class="feature-chips">
         <li>1v1 or 2v2 on one screen</li>
         <li>Gamepad, fight-stick or keyboard</li>
         <li>Humans or AI in any slot</li>
-        <li>4 arenas</li>
+        <li>1 arena, 4 environments</li>
         <li>3 ball sizes</li>
+        <li>No ads · No chat</li>
       </ul>
 
       <!-- Multi-Camera Broadcast Console (Interactive 60fps Channel Switcher) -->
@@ -1179,8 +1161,8 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     </div>
   </section>
 
-  <!-- ==================== PLAY IN PERSON: Monday playtests + RSVP ==================== -->
-  <section class="band band--championship" id="join">
+  <!-- ==================== PLAY IN PERSON (archived after Dec 27, 2026) ==================== -->
+  <section class="band band--championship" id="join" hidden>
     <div class="wrap">
       <p class="eyebrow eyebrow--yellow">Free, All Ages, Drop In</p>
       <h2>Come Play In Person</h2>
@@ -1200,7 +1182,7 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
         <div class="champ-rsvp" id="rsvp">
           <div class="champ-rsvp-intro">
             <span class="champ-stat-label">Free, All Ages, Drop In</span>
-            <h3 id="rsvp-heading">Drop in Dec 27 or Mon Dec 21</h3>
+            <h3 id="rsvp-heading">Drop in Sun, Dec 27</h3>
             <p>No ticket or advance signup needed to watch or playtest. Optional RSVP sends a reminder; bracket players still register on start.gg.</p>
           </div>
           <form class="champ-rsvp-form" id="rsvp-form" aria-labelledby="rsvp-heading" novalidate>
@@ -1386,32 +1368,9 @@ footer{background:var(--d-deep);color:var(--d-ink);padding-block:38px 46px;
     });
   }
 
-  // Gentle post-event evergreen state after Dec 27, 2026 7:00 PM PST so the site stays fresh
+  // Post-event static HTML already holds the Inaugural Championship recap state.
+  // Keep this block as a harmless safeguard for the hidden banner and expired join section.
   if (now >= end) {
-    const heroRsvpBtn = document.querySelector('.hero-actions a[data-cta="hero_rsvp"]');
-    if (heroRsvpBtn) {
-      heroRsvpBtn.href = 'https://cascadiajac.itch.io/valleyball-versus';
-      heroRsvpBtn.textContent = 'Play Free Now';
-      heroRsvpBtn.removeAttribute('data-cta');
-    }
-    const navDec = document.querySelector('.nav-link[data-cta="nav_dec27"]');
-    if (navDec) navDec.textContent = 'Watch';
-    const champPill = document.querySelector('.championship-pill');
-    if (champPill) champPill.textContent = 'Dec 27, 2026 · Complete';
-    const champTitle = document.querySelector('.championship-title');
-    if (champTitle) champTitle.textContent = 'Inaugural Championship Recap';
-    const champDesc = document.querySelector('.championship-desc');
-    if (champDesc) champDesc.textContent = 'Thanks to everyone who played and watched in Eugene. Catch VODs and highlights on Twitch and YouTube, or sign up below for future event news.';
-    const startggBtn = document.querySelector('.champ-rsvp-actions a[data-cta="startgg_register"]');
-    if (startggBtn) {
-      startggBtn.href = 'https://www.youtube.com/@valleyballwc';
-      startggBtn.textContent = 'Watch on YouTube';
-    }
-    const champRsvpBtn = document.querySelector('.champ-rsvp-actions a[data-cta="champ_rsvp"]');
-    if (champRsvpBtn) {
-      champRsvpBtn.href = '#dispatch';
-      champRsvpBtn.textContent = 'Get Updates';
-    }
     const joinSection = document.getElementById('join');
     if (joinSection) joinSection.hidden = true;
   }
